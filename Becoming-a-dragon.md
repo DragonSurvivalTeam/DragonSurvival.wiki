@@ -1,7 +1,10 @@
 ■ Dragons are not born. People become dragons. There are several ways to become one:
-1.  **[Dragon Altar](https://dragons-survival.fandom.com/wiki/Dragon_altar)** - click on it block and you get a menu for turning into a dragon. **Craft:** elder dragon bone and stone.
-1. **Dragon Choice Menu**. This menu will appear at the start of a new game, unless you skip it and if your server config has `startWithDragonChoice = true`
-1. **Commands**. You can also become a dragon with the command `/dragon sea 1 true` (sea newborn dragon with wings and spin) or `/dragon forest 3 false` (forest adult dragon without wings). Alternate command: `/dragon-altar` and `/dragon-editor`. 
+-  **[Dragon Altar](https://dragons-survival.fandom.com/wiki/Dragon_altar)** 
+ click on it block and you get a menu for turning into a dragon. **Craft:** elder dragon bone and stone.
+- **Dragon Choice Menu**. 
+ This menu will appear at the start of a new game, unless you skip it and if your server config has `startWithDragonChoice = true`
+-  **Commands**. 
+You can also become a dragon with the command `/dragon sea 1 true` (sea newborn dragon with wings and spin) or `/dragon forest 3 false` (forest adult dragon without wings). Alternate command: `/dragon-altar` and `/dragon-editor`. 
 
 ■ You can return to human form at any time through all of these points above or the command `/dragon human`. You will lose all growth and magic progress if `saveAllAbilities = false` and `saveGrowthStage = false`. It is not recommended to change this - if you became a dragon, stay a dragon forever!
 
