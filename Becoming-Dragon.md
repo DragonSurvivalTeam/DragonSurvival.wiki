@@ -6,7 +6,7 @@
 -  **Commands**. 
 You can also become a dragon with the command `/dragon sea 1 true` (sea newborn dragon with wings and spin) or `/dragon forest 3 false` (forest adult dragon without wings). Alternate command: `/dragon-altar` and `/dragon-editor`. 
 
-■ You can return to human form at any time through all of these points above or the command `/dragon human`. You will lose all growth and magic progress if `saveAllAbilities = false` and `saveGrowthStage = false`. It is not recommended to change this - if you became a dragon, stay a dragon forever!
+■ You can return to human form at any time through all of these points above or the command `/dragon human`. You will lose all growth and magic progress if `saveAllAbilities = false` and `saveGrowthStage = false`. It is not recommended to change this - if you became a dragon, stay a dragon forever! This is not a werewolf mod :Р
 
 <p align="center">
   <img src="https://media.discordapp.net/attachments/615961261925990429/1062183658573807656/image.png" />
