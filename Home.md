@@ -4,8 +4,6 @@
 
 ■ **Important note:** What is written inside the game and in patchnotes takes precedence over what you find here. You can find the patch notes on Discord and in the version descriptions in CF.
 
-***
-
 # Links
 
 * ■ Patreon - https://www.patreon.com/blackaures
