@@ -4,6 +4,8 @@
 
 ■ **Important note:** What is written inside the game and in patchnotes takes precedence over what you find here. You can find the patch notes on Discord and in the version descriptions in CF.
 
+***
+
 # Links
 
 * ■ Patreon - https://www.patreon.com/blackaures
@@ -13,5 +15,7 @@
 * ■ Youtube - https://www.youtube.com/channel/UCasTlG0nSSQPPvk4mrmoWLw
 * ■ Github - https://github.com/DragonSurvivalTeam/DragonSurvival
 * ■ Twitter - https://twitter.com/BlackAures
+
+***
 
 ![](https://media.discordapp.net/attachments/615961261925990429/1062203571208192141/2022-0vayav8-12_21.png?width=1257&height=676)
