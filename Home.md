@@ -12,7 +12,7 @@
 * ■ Discord Server - http://discord.gg/8SsB8ar
 * ■ Youtube - https://www.youtube.com/channel/UCasTlG0nSSQPPvk4mrmoWLw
 * ■ Github - https://github.com/DragonSurvivalTeam/DragonSurvival
-* ■ Twitter - https://twitter.com/BlackAures(dead)
+* ■ Twitter - https://twitter.com/BlackAures  (dead)
 
 ***
 
