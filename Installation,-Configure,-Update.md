@@ -1,0 +1,111 @@
+■ When you've definitely decided to go to the light side of the dragons, it's time to **properly** install the modification!
+
+# ● Installation
+
+■ Curseforge automatically installs the necessary mods, but it's better to double-check everything yourself. Check the versions carefully. These instructions are valid for the latest versions of the mod. Before installing, be sure to read the descriptions of the last few patches. There may be important information there.
+
+### - 1.16.5
+1. Install [Forge 1.16.5](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.16.5.html) (**36.2.33+**). Just follow the installation instructions. It does not have to be a "stable version". Be sure to check this first.
+1. Check [Curseforge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files/all?filter-game-version=1738749986%3a70886) and download latest file DragonSurvival for 1.16.5. All updates are published by the developer only on this site and nowhere else.
+1. Download forge version of [GeckoLib](https://www.curseforge.com/minecraft/mc-mods/geckolib/files) (**3.0.93**) library for 1.16.5 to your computer. Your game will crash without this library. **Newer versions of Gecko will not work.**
+1. Move these two files (DragonSurvival and GeckoLib) to the "mods" folder, which is located in the game folder or create it file manually. This folder appears after Forge is installed.
+1. Launch the game and enjoy! If you have problems, read the instructions below.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/43911230/211746912-ddd5d946-9140-4ed5-a3cc-a3ae6557d1ec.png" />
+</p>
+
+### - 1.18.2
+1. Install [Forge 1.18.2](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.18.2.html) (**40.1.80+**). Just follow the installation instructions. It does not have to be a "stable version". Be sure to check the recommended version in parentheses.
+1. Check [Curseforge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files/all?filter-game-version=1738749986%3a73250) and download latest file DragonSurvival for 1.18.2. All updates are published by the developer only on this site and nowhere else.
+1. Download forge version of [GeckoLib](https://www.curseforge.com/minecraft/mc-mods/geckolib/files/all?filter-game-version=1738749986%3a73250) (**3.0.55+**). library for 1.18.2 to your computer. Your game will crash without this library.
+1. Move these two files (DragonSurvival and GeckoLib) to the "mods" folder, which is located in the game folder or create it file manually. This folder appears after Forge is installed.
+1. Launch the game and enjoy! If you have problems, read the instructions below.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/43911230/211746672-b868eabe-6f6e-4da4-9ff1-5b93ed784cc3.png" />
+</p>
+
+### - _"Mod doesn't work!"_
+
+■ If Dragons Survival isn't working for you, it's 90% likely you've made a mistake here:
+
+* Check that you have installed the **Forge version** of Geckolib. Please stop downloading Fabric/Quilt version!
+* The mod only works on the specified versions of Forge and Geckolib. The instruction above specifies which versions work with the latest version of the mod.
+* If you have a huge amount of mods, remove them and check on a clean version of the game. If everything is working, then look for what mod is causing a conflict. Below is a list of known incompatibilities with the DS.
+* Make sure that you delete old configuration files. You can read where they are in the section "Configuration".
+* Changed your config and now the game does not work? Make sure you didn't forget a ";" or "," somewhere.
+* When upgrading from very old versions of the DS to new ones, remove saved_customizations.json. Also if you go between 1.18 and 1.16 you also need to delete this file. It is located in the main game folder near the folder "config".
+* If that doesn't work for you, read what the crash file says (crash-reports folder). There may be an answer to the question "why isn't anything working", just read it carefully and pay attention to the references.
+* Use [Github form](https://github.com/DragonSurvivalTeam/DragonSurvival/issues) to report a problem that you have not been able to solve on your own. I will always do my best to help you solve your problem. If your game crashes and you think it's related to DS just send in this form crash-report/log files and tell us what you did at that moment. Any server/host/launcher **necessarily** have the folder named "logs" (latest.log) and "crash-reports" (like crash-2022-03-22_19.35.22-client.txt). Just open this folders, sort the files by date and send us all the latest files.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/43911230/211746219-84d6086b-48b6-46af-8f09-644fb327a13f.png" />
+</p>
+
+# ● Configuration
+
+■ Don't like the loss of growth after a species change, the cost of magic, want to hold objects in your mouth? Welcome to the configuration! You can customize almost anything in our mod. We've put a tremendous amount of effort into this so you can play the way you like.
+
+■ For a quick search use Ctrl + F in Notepad.
+
+### 1.16.5
+* "**dragonsurvival-server.toml**" - all dragon type settings and 95% of mod settings. Located here: /[mapname]/serverconfig (for a server) or .minecraft/saves/[worldname]/serverconfig (for single play).
+* "**dragonsurvival-common.toml**" - setting up magical predators and dragon hunters. Only exists for version 1.16, in 1.18 combined with the server config.
+* "**dragonsurvival-client.toml**" - first and third person settings.
+* "**saved_customizations.json**" - is responsible for all your saved appearance presets that you created in the Dragon Editor. Located in the ".minecraft\dragon-survival", not in the configs.
+
+■ Starting with patch **0.8** (Treasure Update), you now have the ability to edit configs in game. Just go to your dragon's inventory and click on the gears at the bottom right. But it is better to use the change of config directly in the file. 
+
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1062659523636105266/2023-01-11_12.07.14213123.png" />
+</p>
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1062661736047579207/2023-01-11_12.18.02.png" />
+</p>
+
+### 1.18.2
+* "**dragonsurvival-server.toml**" - all dragon type settings and 95% of mod settings. Located here: /[mapname]/serverconfig (for a server) or .minecraft/saves/[worldname]/serverconfig (for single play).
+* "**dragonsurvival-client.toml**" - first and third person settings.
+* "**saved_customizations.json**" - is responsible for all your saved appearance presets that you created in the Dragon Editor. Located in the ".minecraft\dragon-survival", not in the configs.
+■ Many points from dragonsurvival-common.toml have moved to dragonsurvival-server.toml.
+
+■ Don't be afraid to experiment and customize these configurations to your liking!
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/43911230/211765161-f8e4441b-caa1-46bb-ac63-ed8360f76a80.png" />
+</p>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/43911230/211765602-a7b3314c-8113-42b9-84a8-654afbed6445.png" />
+</p>
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1062662085844140062/image.png" />
+</p>
+
+# ● Update
+■ A few important things about updating the mod:
+
+* Try to keep up with regular updates on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files) or on [Discord](https://discord.com/invite/TZDyMyY). The CF Launcher sends notifications. All early versions appear in patreon discord first and if no bugs are seen, we add it to public access.
+* Don't forget to delete old configuration files after each DS update if it is written in the update description.
+* Make a backup of the save/server before upgrading. We try to check everything before we publish it, but there are still moments that we haven't had time to check.
+
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1062664294275231764/image.png" />
+</p>
+
+■ Always read the patchnotes (descriptions of updates) carefully before installing.
+
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1062664969600106577/image.png" />
+</p>
+
+# ● Moving appearance between saves
+■ If you want to transfer a texture created in the Dragon altar to other servers or to another world, you need to do the following steps.
+
+1. Close the game.
+1. Replace file "saved_customizations.json" (delete the new one and move the old one).
+1. Open the game and in the [altar](https://dragons-survival.fandom.com/wiki/Dragon_altar) select the slot with the correct appearance, save the result.
+
+■ Transferring from 1.16 to 1.18 will not work. Also the transfer from some old versions to new ones does not work either.
+
+![NewCanvas1121](https://user-images.githubusercontent.com/43911230/211762731-ca8c1624-84fe-4793-aa0a-74a7ccc75332.png)
