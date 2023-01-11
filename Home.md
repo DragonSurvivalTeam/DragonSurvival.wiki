@@ -64,3 +64,33 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 ***
 ![](https://media.discordapp.net/attachments/615961261925990429/1062618941916200970/2022-12-28_20.35.32.png?width=1275&height=676)
+
+■ **Owner and Art Lead**:
+- Black Aures
+
+■ **Lead Programmers**:
+- Horeak
+- Alexiy Orlov
+
+■ **Additional Programming**:
+- JackRaidenPH
+- Arcaryx
+- Claycorp
+
+■ **Additional Art**:
+- Nocube
+- Ais The Quiet
+
+■ **Localization**:
+- Chinese - Gairlading/ Ice flare-dragon ice/ Bei_kui
+- French - Shaenarys/ mol resa (Sundra)/ Zalec
+- Spanish - naanahstnil
+- Russian - Black Aures
+- English - Black Aures/ Contra
+- Polish - Blu'
+- Brazilian Portuguese - The DarkestFenix
+- Hebrew - yuvalyly
+- Ukrainian - GridExpert/ Veo
+- Korean - Loa
+
+![](https://media.discordapp.net/attachments/615961261925990429/1062622428242649138/2021-09-14_05.18.40.png?width=1275&height=676)
