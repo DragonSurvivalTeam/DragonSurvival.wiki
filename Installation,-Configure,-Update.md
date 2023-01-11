@@ -43,6 +43,31 @@
   <img src="https://user-images.githubusercontent.com/43911230/211746219-84d6086b-48b6-46af-8f09-644fb327a13f.png" />
 </p>
 
+# ● Incompatibility
+■ Make sure there are no conflicts with other mods. Not many mods have problems with the DS, but they do. This is not a complete list.
+
+### ● **Mods**
+
+* **Immersive Portals**  - dragon players become invisible in Nether.
+* **Pokecube AOI** - ticking world crash when entering The End. [Fix](https://github.com/DragonSurvivalTeam/DragonSurvival/issues/58).
+* **Dannys Expansion** - crash in altar.
+* **Solpotato** - dragon skin disappears.
+* **Tetra** - tools do not work with dragon claws.
+* **Better Combat** - crash on start.
+* **Waterlogged Redstone** - [crash](https://github.com/TheMillman/WaterloggedRedstone/issues/1)
+* **Corail Tombstone** - crash after death if there were items in the claws. Use this mod for [graves](https://www.curseforge.com/minecraft/mc-mods/gravestone-mod).
+
+### ●  **Optifine** 
+
+■ On **1.16.5** can create difficulties and visual bugs, which are solved by correct settings:
+
+* Set "Performance"/" rendering areas " to "off" (cave dragon);
+* Set "shaders" / "shader options" /"fog options"/ "underwater fog density" to 150-200 (sea dragon);
+* Also turn off soft lighting if you have black shadows on nest.
+* Lava Vision doesn't work on some shaders.
+
+■ Optifine on **1.18.2** completely doesn't work and crashes. Use [Oculus](https://www.curseforge.com/minecraft/mc-mods/oculus) for shaders.
+
 # ● Configuration
 
 ■ Don't like the loss of growth after a species change, the cost of magic, want to hold objects in your mouth? Welcome to the configuration! You can customize almost anything in our mod. We've put a tremendous amount of effort into this so you can play the way you like.
@@ -68,6 +93,7 @@
 * "**dragonsurvival-server.toml**" - all dragon type settings and 95% of mod settings. Located here: /[mapname]/serverconfig (for a server) or .minecraft/saves/[worldname]/serverconfig (for single play).
 * "**dragonsurvival-client.toml**" - first and third person settings.
 * "**saved_customizations.json**" - is responsible for all your saved appearance presets that you created in the Dragon Editor. Located in the ".minecraft\dragon-survival", not in the configs.
+
 ■ Many points from dragonsurvival-common.toml have moved to dragonsurvival-server.toml.
 
 ■ Don't be afraid to experiment and customize these configurations to your liking!
