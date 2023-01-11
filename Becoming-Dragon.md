@@ -1,6 +1,6 @@
 ■ Dragons are not born. People become dragons. There are several ways to become one.
 
-# ■ Dragon Altar
+# Dragon Altar
 
 ■ Click on it block and you get a menu for turning into a dragon. **Craft:**
 
@@ -18,7 +18,7 @@
   <img src="https://media.discordapp.net/attachments/615961261925990429/1062559071766581248/2023-01-11_05.29.46.png?width=1248&height=702" />
 </p>
 
-# ■ Dragon Choice Menu
+# Dragon Choice Menu
 ■ By default, at the start of the game you get the dragon selection menu about 5 seconds after connecting to the world. The game is paused when you are in this menu.
 
 ■ This menu will appear at the start of a new game, unless you skip it and if your server config has `startWithDragonChoice = true`.
@@ -28,9 +28,9 @@
 </p>
 
 
-# ■ Commands 
+# Commands 
 ■ You can also become a dragon with the command `/dragon sea 1 true` (sea newborn dragon with wings and spin) or `/dragon forest 3 false` (forest adult dragon without wings). Alternate command: `/dragon-altar` and `/dragon-editor`. 
 
-# ■ Back to Human
+# Back to Human
 
 ■ You can return to human form at any time through all of these points above or the command `/dragon human`. You will lose all growth and magic progress if `saveAllAbilities = false` and `saveGrowthStage = false`. It is not recommended to change this - if you became a dragon, stay a dragon forever! This is not a weredragon mod :Р
