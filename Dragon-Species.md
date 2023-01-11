@@ -4,7 +4,7 @@
 
 ![](https://media.discordapp.net/attachments/615961261925990429/1062296747205988453/2022-12-28_19.png?width=1275&height=676)
 
-# General Information
+# ■ General Information
 ■ All dragons have some features in common.
 
 * Each dragon has its own **diet**. If you eat the wrong food at the beginning you will get "Hunger" effect , and then "Poisoning" effect;
@@ -24,7 +24,7 @@
 
 ![](https://media.discordapp.net/attachments/891890211091513345/912428606549024819/5f42d184e5d962c5.png?width=1282&height=676)
 
-# Forest Dragon
+# ■ Forest Dragon
 ### Lore
 * **Elements**: skeleton - diamonds, the rest - water, poisons, vegetation.
 * **Habitat**: dense sunny forests, fields and mountain slopes.
@@ -56,7 +56,7 @@ _■ They do not have the habitual organs of animals. The entire inside of a dra
 
 ![](https://media.discordapp.net/attachments/891890211091513345/911330826187337758/d20ca5ce66fb3293.png?width=1344&height=676)
 
-# Cave Dragon
+# ■ Cave Dragon
 ### Lore
 * **Elements**: skeleton - Netherite, the rest - stones, lava, fire;
 * **Habitat**: hot lakes of the Nether, dry deserts, deep caves with lava;
@@ -88,7 +88,7 @@ _■ Newborns of this species are more vulnerable to cold than adults. Their fir
 
 ![](https://media.discordapp.net/attachments/891890211091513345/910575500735414272/64b488a5260b3e58.png?width=1354&height=675)
 
-# Sea Dragon
+# ■ Sea Dragon
 ### Lore
 * **Elements**: the skeleton - gold, the rest is water, organic matter.
 * **Habitat**: oceans, rivers, ice lakes, snow-covered forests and mountain slopes;
