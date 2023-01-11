@@ -49,7 +49,7 @@
 
 ■ For a quick search use Ctrl + F in Notepad.
 
-### 1.16.5
+### - 1.16.5
 * "**dragonsurvival-server.toml**" - all dragon type settings and 95% of mod settings. Located here: /[mapname]/serverconfig (for a server) or .minecraft/saves/[worldname]/serverconfig (for single play).
 * "**dragonsurvival-common.toml**" - setting up magical predators and dragon hunters. Only exists for version 1.16, in 1.18 combined with the server config.
 * "**dragonsurvival-client.toml**" - first and third person settings.
@@ -64,7 +64,7 @@
   <img src="https://media.discordapp.net/attachments/615961261925990429/1062661736047579207/2023-01-11_12.18.02.png" />
 </p>
 
-### 1.18.2
+### - 1.18.2
 * "**dragonsurvival-server.toml**" - all dragon type settings and 95% of mod settings. Located here: /[mapname]/serverconfig (for a server) or .minecraft/saves/[worldname]/serverconfig (for single play).
 * "**dragonsurvival-client.toml**" - first and third person settings.
 * "**saved_customizations.json**" - is responsible for all your saved appearance presets that you created in the Dragon Editor. Located in the ".minecraft\dragon-survival", not in the configs.
