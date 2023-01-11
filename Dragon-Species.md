@@ -93,7 +93,6 @@ _■ Newborns of this species are more vulnerable to cold than adults. Their fir
 * **Elements**: the skeleton - gold, the rest is water, organic matter.
 * **Habitat**: oceans, rivers, ice lakes, snow-covered forests and mountain slopes;
 * **Egg**: a huge iridescent pearl.
-* **Claws**: Shovel;
 
 _■ Sea dragons are closest to animals in terms of anatomy and are composed of a large amount of organic matter. Depending on the diet, they may have smooth or scaly skin. Those who ate fish swim fast, and those who eat shellfish can more effectively avoid strikes. The water component and the particularities of the skin do not allow them to freely explore all dimensions. Instead, sea dragons focus on and protect their own dimension. They are rarely aggressors and most often lead a peaceful life in the blue depths. It is there that sea dragons find numerous treasures that no one else can reach. In this they are helped by night vision, which is possessed by special eyes. One eye helps to see in the dark, while the other allows them not to go blind in the bright sun. For this reason they are different colors._
 
@@ -103,6 +102,7 @@ _■ Much of the living world is water, just like sea dragons. They know how to 
 * **Diet**: a variety of seafood;
 * **Skills**: electricity, experience increase and night vision.
 * **Weakness**: lack of water and dryness;
+* **Claws**: Shovel;
 
 ■ Sea dragons will begin to get damage from dry air. The amount of time a dragon can be on dry land is shown by the drops. The approach to drying is shown by the particles. Wet blocks can restore their well-being. Bottles of water, enchanted golden apples and snow can help them survive in Nether.
 
