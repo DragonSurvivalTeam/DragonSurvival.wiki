@@ -1,6 +1,6 @@
 ![](https://media.discordapp.net/attachments/891890211091513345/895303974251544636/3.png?width=1339&height=531)
 
-■ **Dragons** are creatures that can have a wide variety of appearance, behaviour, and intellectual abilities. They can engage in any kind of activity due to their adaptability, which has given them a significant advantage over other magical species. With levitation, dragons can create complex blueprints right in their inventory. Players can be one of three types of these magnificent creatures, but they will need to work hard in order to become one, and even harder to become fully grown. They differ in skills, diet, and appearance. In Dragon Survival you can become 1 of 3 kinds of dragons:
+■ **Dragons** are creatures that can have a wide variety of appearance, behaviour, and intellectual abilities. They can engage in any kind of activity due to their adaptability, which has given them a significant advantage over other magical species. With levitation, dragons can create complex blueprints right in their inventory. Players can be one of three types of these magnificent creatures, but they will need to work hard in order to become one, and even harder to become fully grown. They differ in skills, diet, and appearance. In Dragon Survival you can become 1 of 3 kinds of dragons.
 
 ![](https://media.discordapp.net/attachments/615961261925990429/1062296747205988453/2022-12-28_19.png?width=1275&height=676)
 
