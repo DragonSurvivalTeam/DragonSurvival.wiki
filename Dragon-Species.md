@@ -16,7 +16,7 @@
 * Dragons cannot use elytra, shields, tridents, bows and crossbows;
 * Dragons cannot ride other creatures;
 * Depending on their stage, all dragons have different biting power and harvest level;
-* Adult dragons have more health and stronger bites than humans;
+* Adult dragons have more health, higher jump and stronger bites than humans;
 * Dragon's collision box relative to blocks changes depending on stage. Newborns are able to get through holes the size of 1 block, while adults can only go through 3 blocks. However, the hitbox itself stays the same size of a player's at every stage.
 * When a dragon kills a villagers, he has a chance to get a random item from his trade list and a lot of experience;
 
