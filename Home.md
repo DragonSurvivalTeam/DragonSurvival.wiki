@@ -14,7 +14,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 # ● Versions
 
-* **Forge** - only version we use and plan to stay here
+* **[Forge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival?__cf_chl_tk=odXUvsVrxH16D4.05UYvzBG8fNLRiZpYfg81xnrxNhA-1673416710-0-gaNycGzND-U)** - only version we use and plan to stay here
 * **Fabric** - we had planned this porting, but alas, the plans did not come to fruition.
 
 ■ The mod is currently available for these versions:
