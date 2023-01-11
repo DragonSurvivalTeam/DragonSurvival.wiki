@@ -26,7 +26,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 # ● Links
 
-* [Patreon](https://www.patreon.com/blackaures) - a stable way of financial support in exchange for early access, videos, unique concepts and information you won't find anywhere else. All news is duplicated on the discord server for convenience. Blocked for Black Aures, so all money from Patreon goes to programmer Horeak.
+* [Patreon](https://www.patreon.com/blackaures) - a stable way of financial support in exchange for early access, videos, unique concepts and information you won't find anywhere else. All news is duplicated on the discord server for convenience. Since the developer lives in Russia the withdrawal of money is difficult, but still possible with the help of friends.
 
 * [Boosty](https://boosty.to/black_aures) - a platform for ordering a skin from the author and major financial support (100$). You can order a skin from the author of the mod and get a perpetual subscription without having to continue financial support. In discord you can see all the posts that are out there for patreon. Black Aures receives all financial support sent here.
 
@@ -43,3 +43,24 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 ***
 
 ![](https://media.discordapp.net/attachments/615961261925990429/1062203571208192141/2022-0vayav8-12_21.png?width=1257&height=676)
+
+# ● Other content
+### ● - Modpacks
+■ Black Aures keeps up to date and regularly updates the [Play as Dragon 1.18.2](https://www.curseforge.com/minecraft/modpacks/play-as-dragon) modpack. Other modpacks can be found [here](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/relations/dependents) and [here](https://www.modpackindex.com/modpack/finder?included_mods=23692).
+
+### ● - Servers
+■ The developers do not have an official server, but you can find a huge number of servers in the chat **#✎minecraft_servers** or leave your invitation there. [Discord](http://discord.gg/8SsB8ar).
+
+### ● - Addons
+- 1.16.5 - The Dragon Says - "Simple" small mod to allow players to play Ender Dragon roar, Cat Purr, Cat Hiss and Wolf Growl on demand by using a keybind" (c) Claycorp - [curseforge](https://www.curseforge.com/minecraft/mc-mods/the-dragon-says)
+- 1.16.5 - Food compatibility - "If you play a large modpack and need to quickly add food to your dragon's diet, this addon will help you quickly create the right text to add to the config file" (c) Claycorp - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f834425775620882432%252f882203507007029288)
+- 1.16.5 - Mohist servers - "fixes the problem for Mohist core that interferes with wings issue in End" (c) Contra - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f834425775620882432%252f853907150375616553)
+- 1.16.5 - Datapack for roar and purr (c) Rhaeloth - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f727053551641034853%252f888431700156227644)
+
+### ● - Resource Packs
+- NoCube's Dragons Survival Resource Pack (c) NoCube - [curseforge](https://www.curseforge.com/minecraft/texture-packs/nocubes-dragons-survival-resource-pack)
+- Emissive Dragon Survival (с) xxanvici - [curseforge](https://www.curseforge.com/minecraft/texture-packs/emissive-dragon-survival)
+- Dark gui for DS (c) Black Aures - [curseforge](https://www.curseforge.com/minecraft/texture-packs/dragon-dark-gui)
+
+***
+![](https://media.discordapp.net/attachments/615961261925990429/1062618941916200970/2022-12-28_20.35.32.png?width=1275&height=676)
