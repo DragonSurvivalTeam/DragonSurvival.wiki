@@ -46,7 +46,7 @@
 # ● Incompatibility
 ■ Make sure there are no conflicts with other mods. Not many mods have problems with the DS, but they do. This is not a complete list.
 
-### ● **Mods**
+### - **Mods**
 
 * **Immersive Portals**  - dragon players become invisible in Nether.
 * **Pokecube AOI** - ticking world crash when entering The End. [Fix](https://github.com/DragonSurvivalTeam/DragonSurvival/issues/58).
@@ -57,7 +57,7 @@
 * **Waterlogged Redstone** - [crash](https://github.com/TheMillman/WaterloggedRedstone/issues/1)
 * **Corail Tombstone** - crash after death if there were items in the claws. Use this mod for [graves](https://www.curseforge.com/minecraft/mc-mods/gravestone-mod).
 
-### ●  **Optifine** 
+### - **Optifine** 
 
 ■ On **1.16.5** can create difficulties and visual bugs, which are solved by correct settings:
 
