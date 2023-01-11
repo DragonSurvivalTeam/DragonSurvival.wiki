@@ -34,3 +34,5 @@
 # ● Back to Human
 
 ■ You can return to human form at any time through all of these points above or the command `/dragon human`. You will lose all growth and magic progress if `saveAllAbilities = false` and `saveGrowthStage = false`. It is not recommended to change this - if you became a dragon, stay a dragon forever! This is not a weredragon mod :Р
+
+![](https://media.discordapp.net/attachments/615961261925990429/1062622248202153994/7688945.png?width=1252&height=676)
