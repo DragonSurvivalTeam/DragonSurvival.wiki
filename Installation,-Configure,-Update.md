@@ -2,6 +2,8 @@
 
 # ● Installation
 
+■ **Required:** Geckolib Library, Forge.
+
 ■ Curseforge automatically installs the necessary mods, but it's better to double-check everything yourself. Check the versions carefully. These instructions are valid for the latest versions of the mod. Before installing, be sure to read the descriptions of the last few patches. There may be important information there.
 
 ### - 1.16.5
