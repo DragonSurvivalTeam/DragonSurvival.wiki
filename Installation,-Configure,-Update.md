@@ -56,6 +56,8 @@
 * **Better Combat** - crash on start.
 * **Waterlogged Redstone** - [crash](https://github.com/TheMillman/WaterloggedRedstone/issues/1)
 * **Corail Tombstone** - crash after death if there were items in the claws. Use this mod for [graves](https://www.curseforge.com/minecraft/mc-mods/gravestone-mod).
+* **So Many Enchantments** - noticeable lags with claws on the server.
+* **Ensorcellation** - noticeable lags with claws on the server.
 
 ### - **Optifine** 
 
