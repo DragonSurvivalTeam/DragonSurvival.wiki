@@ -138,4 +138,58 @@
 
 ■ Transferring from 1.16 to 1.18 will not work. Also the transfer from some old versions to new ones does not work either.
 
-![NewCanvas1121](https://user-images.githubusercontent.com/43911230/211762731-ca8c1624-84fe-4793-aa0a-74a7ccc75332.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/43911230/211762731-ca8c1624-84fe-4793-aa0a-74a7ccc75332.png" />
+</p>
+
+# ● How do I use Curseforge?
+■ **Curseforge** is the main official site for most of the mods you know. Almost all authors publish their mods [here](https://beta.curseforge.com/minecraft/search?gameId=432&index=0&pageSize=20&sortType=1&classId=6). The main language of the platform is English. Curseforge has its own launcher and it is very convenient for me personally for several reasons:
+1. Most of the necessary libraries for mods is downloaded automatically. 
+2. Easy switching between any version of the game and modpacks.
+3. Launcher automatically notifies you of updates to mods.
+4. Protection against accidental downloading of inappropriate versions of mods.
+5. Quick and quality tech support in discord. Honestly, in 2 years I haven't had a single situation where they didn't help me with some very specific issue. ~~I hope nothing will change after I write this!~~
+
+■ Of the minuses we can highlight the only lack of support for quick creation of the server and the fact that you can only play a **licensed copy** of the game (but download mods and modpack you can). You can install the Curseforge Launcher [here](https://download.curseforge.com/), and if you have problems with the installation, I suggest you look [here](https://support.curseforge.com/en/support/solutions/articles/9000196615-known-issues#install_launch). 
+
+■ So, instructions on how to download Dragon Survival when you have installed the launcher:
+1. When you open the launcher you will not have a modpack like I have in the screenshot. You will need to create a custom profile. The button at the top right.
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1063072044838830110/111111.png?width=1440&height=544" />
+</p>
+2. You will get a window where you can choose a profile name (any), Minecraft version and Forge version. 
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1063072046789177344/22222.png?width=633&height=676" />
+</p>
+3. This profile will appear in your list. Open it. There will be an "add content" button on the right. Click on it.
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1063072046407491624/333333.png?width=1195&height=676" />
+</p>
+4. In the search enter the id (420799) or name (Dragon Survival) of our mod.
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1063072046013235280/44444444.png?width=1078&height=676" />
+</p>
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1063072045623156796/55555.png?width=980&height=676" />
+</p>
+5. Go back to "My Modpacks", select your custom profile and click "Play". Curseforge Launcher will redirect you to the official Minecraft Launcher where you will need to log in (1 time). After that you are free to play! **Important:** The fact that Curseforge installs the libraries itself does not free you from having to check the installation instructions, because the CF installs the **latest** version of the library. Dragon Survival does not always work with the latest version.
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1063072045254062160/666666.png?width=1185&height=676" />
+</p>
+
+■ It is very important to know how to open the folder where all your "modpack" files are stored. This is where you can find the "mods" folder and all other useful things. This is also where the logs and crash-reports appear, which I love to ask users when someone breaks for whatever reason.
+
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1063075196812132493/4534534.png?width=1252&height=539" />
+</p>
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1063076032564961310/image.png?width=584&height=624" />
+</p>
+
+***
+
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1063077586437160971/2022-12-28_19.19.39.png?width=1275&height=676" />
+</p>
+
+***
