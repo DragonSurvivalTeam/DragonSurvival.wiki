@@ -1,0 +1,1 @@
+■ **Still have questions about Dragon Survival? Ask them in [Discord Server](http://discord.gg/8SsB8ar)! I always try to help everyone as much as I can.**
