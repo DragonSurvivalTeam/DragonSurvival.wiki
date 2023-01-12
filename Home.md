@@ -8,7 +8,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 ***
 
-■ This mod is being developed by a small group of people with the help of support on [Patreon](https://www.patreon.com/blackaures). The owner and main developer is BlackAures. This modification was created with great love and attention to detail. We all love dragons and are willing to do a lot to make our dream come true - to play as a real dragon in Minecraft. We are all adults and develop in our own free time. The DS owner realized his own dream of creating a mod with dragons and most of the content is created just to realize that dream, not to make money or to please the community. We have our own unique atmosphere here, which is unlike most other mods.
+■ The owner and main developer is **BlackAures**. This mod was created with great attention to detail. I'm a huge dragon fan and I put as much effort into making this mod as close to perfect as possible. We all love dragons and are willing to do a lot to make our dream come true - to play as a real dragon in Minecraft. We are all adults and develop in our own free time. The DS owner realized his own dream of creating a mod with dragons and most of the content is created just to realize that dream, not to make money or to please the community. We have our own unique atmosphere here, which is unlike most other mods.
 
 ■ The main modification language supported by the developers: **English** an **Russian**. The other translations are done by fans and may be not complete.
 
