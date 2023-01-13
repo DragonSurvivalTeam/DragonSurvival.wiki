@@ -264,7 +264,7 @@
   <img src="https://media.discordapp.net/attachments/615961261925990429/1063330488841932902/image.png?width=827&height=283" />
 </p>
 <p align="center">
-  <img src="https://media.discordapp.net/attachments/615961261925990429/1063330488841932902/image.png?width=827&height=283" />
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1063330432827011072/NewCanvas4123123.png?width=393&height=676" />
 </p>
 
 ***
