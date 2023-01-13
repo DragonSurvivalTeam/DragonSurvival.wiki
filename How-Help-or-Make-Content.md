@@ -27,6 +27,8 @@
 
 # ● Localization
 
+■ Required: [NotePad++](https://notepad-plus-plus.org/downloads/). Not required for Crowdin.
+
 ■ If you have a desire to help translate Dragons Survival into your native language, feel free to do so! Check out the currently available languages here: [Link](https://github.com/DragonSurvivalTeam/DragonSurvival/tree/v1.18.x/src/main/resources/assets/dragonsurvival/lang). Remember that we are constantly updating mods and localization will also require constant updates. We do not want to use automatic translation, because it leads to a large number of typos. If a translation has not been updated for a long time, we mark it as irrelevant and turn it off. Any help with this would be appreciated.
 
 1. Download any file from this [folder](https://github.com/DragonSurvivalTeam/DragonSurvival/tree/v1.18.x/src/main/resources/assets/dragonsurvival/lang). We advise you to use the Russian translation. This is the developer's native language.
@@ -40,14 +42,21 @@
 1. An [example](https://github.com/DragonSurvivalTeam/DragonSurvival/blob/v1.18.x/src/main/resources/assets/dragonsurvival/lang/ru_ru.json) of what a localization might look like.
 
 # ● Armor compatibility
+
+■ Required: [Blockbench](https://www.blockbench.net/), any graphic editor.
+
 ■ You can check existing compatibilities [here](https://github.com/DragonSurvivalTeam/DragonSurvival/tree/v1.18.x/src/main/resources/assets/dragonsurvival/textures/armor) 
 
 * Only for 1.18.2 - 1.4.30+ ds version 
 * Curios support
 
+***
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/32610465/198829627-8e376ad2-bed9-4095-bc2d-36a098a384b7.png" />
 </p>
+
+***
 
 ■ You have the ability to create a unique look for armor from other mods with texture packs. We can add your textures to the mod or you can just use it for your modpacks. An [example](https://drive.google.com/file/d/1kBFr7ZmngC64FyW8cvztjqkGgx24uPLL/view?usp=share_link) of a finished texture pack.
 
@@ -61,9 +70,13 @@
 1. In the game settings, move your texturepack to the right.
 1. Check in the game.
 
+***
+
 <p align="center">
   <img src="https://static.wikia.nocookie.net/dragons-survival/images/e/e5/How_armor.png/revision/latest/scale-to-width-down/1000?cb=20221101054301" />
 </p>
+
+***
 
 ■ "_How do I add my texture to the mod officially?_" Yes. Just contact BlackAures#7759. I will add your texture for all if it meets these parameters:
 
@@ -75,3 +88,69 @@
 <p align="center">
   <img src="https://media.discordapp.net/attachments/615961261925990429/1063099556339925062/unknown.png?width=569&height=466" />
 </p>
+
+***
+
+# ● Create a new emotion
+
+■ Required: [NotePad++](https://notepad-plus-plus.org/downloads/), [Blockbench](https://www.blockbench.net/), [Geckolib Plugin](https://www.blockbench.net/plugins/animation_utils)
+
+■ **Emotions** are an important part of player-roleplay. You can see emotions when you open chat (default is T). Your character will be stationary during the animation, but can eat, jump and fly. You can create your own emotes. All players with the same resourcepack will see these animations, because when you run an animation, the other player's computer checks for animations with the same name. This requires knowledge of resourcepacks and json. Let your imagination run wild! 
+
+■ The stages of creating a new emotion:
+
+1. The first thing you need to do is create the animation itself using BlockBench and Geckolib Plugin.
+1. After you save the animation, you need to register it in Emotes. Give it a name (you don't have to use localization, you can just write "Sit" instead of "ds.emote.sit"), choose the name you wrote in the animation file, specify whether it will be looped and whether the neck is fixed.
+1. Make a resource pack for these two files (dragon.animations.json + emotes.json) and send them to other players. You should all have a new emotion on your list.
+1. When both players have the same animation name, both players will see this animation, but the other players (without the resource pack) will not see it.
+
+■ Emotion creation consists of two files:
+
+*  [dragon animation](https://github.com/DragonSurvivalTeam/DragonSurvival/blob/v1.18.x/src/main/resources/assets/dragonsurvival/animations/dragon.animations.json) (main\resources\assets\dragonsurvival\animations\dragon.animations.json)
+*  [emotion registration](https://github.com/DragonSurvivalTeam/DragonSurvival/blob/v1.18.x/src/main/resources/assets/dragonsurvival/emotes.json) (main\resources\assets\dragonsurvival\emotes.json)
+
+***
+
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1063284675038171206/image.png?width=1249&height=676" />
+</p>
+
+***
+
+■ Most of the settings you see in the game are:
+
+* name - name that players see. You can just write "Sit" instead of "ds.emote.sit". Because the last option is required for localization.
+* animation - animation name from dragon.animations.json
+* loops - if true, plays indefinitely
+* locksHead - if true, the dragon's head will be strictly fixed and will not rotate. In some animations, the moving head looks extremely strange.
+* thirdPerson - if true, prohibit viewing first-person animations
+* [requerements] type - type of dragon that will be able to use this animation. Example: type
+* [requerements] age - growth stage that will be able to use this animation. Example:
+* duration - animation/sound duration. If empty, 1x multiplier will be used (standard animation speed)
+* blend - smooth blending between animations. To connect the two animations. For example tongue + sits.
+* mirror (xPos, yPos, zPos)
+
+■ Separate category for sound emotions:
+
+* key - sound name. If you create your own sound, it must be registered separately with a code.
+* interval - delay between two portions of sound
+* volume - just how loud this animation is heard by others.
+* pitch - sound modifier to make it more subtle or bassy
+
+***
+
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1063273901012025385/image.png?width=411&height=426" />
+</p>
+
+***
+
+■ To make your emotes public, send them to me and I will add them in the next patch if they are done correctly.
+
+***
+
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1063278334764662784/image.png" />
+</p>
+
+***
