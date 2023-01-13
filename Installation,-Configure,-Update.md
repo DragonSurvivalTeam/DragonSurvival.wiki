@@ -242,7 +242,7 @@
 
 # ● Installing the modpack
 
-■ In this case, I will write about Play As Dragon, but these tips are relevant to any modpack:
+■ In this case, I will write about [Play As Dragon](https://www.curseforge.com/minecraft/modpacks/play-as-dragon), but these tips are relevant to any modpack:
 
 * Installing the modpack in Curseforge works just like installing the mods in the text above. There are no special secrets here.
 * It is very important to know how to open the folder where all your "modpack" files are stored. This is where you can find the "mods" folder and all other useful things. This is also where the logs and crash-reports appear, which I love to ask users when someone breaks for whatever reason.
