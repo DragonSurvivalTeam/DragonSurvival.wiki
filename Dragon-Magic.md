@@ -82,6 +82,8 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 * When you right click on the block, it shows a unique gui.
 * Crouch + right click to use. It is better to use in the third person. Your dragon will sit and meditate. After 10 seconds it will get infinite mana effect for a certain period of time, which depends on what you threw into the source.
 * Dust and hearts can also be thrown on a block rather than placed with a gui. 
+* Each dragon species has its own source of magic. You cannot use someone else's. Deals damage to inappropriate dragon types.
+* They can be placed underwater. Cave Source creates bubbles under water.
 
 ***
 
@@ -108,6 +110,10 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 <p align="center">
   <img src="https://media.discordapp.net/attachments/615961261925990429/1063444256586477608/image.png?width=1449&height=438" />
+</p>
+
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1063445305514803200/image.png?width=1260&height=686" />
 </p>
 
 ***
