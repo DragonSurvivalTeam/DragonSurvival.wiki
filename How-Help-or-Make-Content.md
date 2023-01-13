@@ -29,7 +29,7 @@
 
 ■ Required: [NotePad++](https://notepad-plus-plus.org/downloads/). Not required for [Crowdin](https://dragonsurvivalteam.crowdin.com/dragonsurvival).
 
-■ If you have a desire to help translate Dragons Survival into your native language, feel free to do so! Check out the currently available languages here: [Link](https://github.com/DragonSurvivalTeam/DragonSurvival/tree/v1.18.x/src/main/resources/assets/dragonsurvival/lang). 
+■ **Main language**: Russian. English is updated worse and may have inaccuracies, but you can use this for basic translation. If you have a desire to help translate Dragons Survival into your native language, feel free to do so! Check out the currently available languages here: [Link](https://github.com/DragonSurvivalTeam/DragonSurvival/tree/v1.18.x/src/main/resources/assets/dragonsurvival/lang). 
 
 ■ Remember that we are constantly updating mods and localization will also require constant updates. We do not want to use automatic translation, because it leads to a large number of typos. If a translation has not been updated for a long time, we mark it as irrelevant and turn it off. Any help with this would be appreciated. Localization is very hard work! Get ready for the fact that you have to translate a lot of text.
 
