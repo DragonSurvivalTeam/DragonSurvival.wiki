@@ -172,7 +172,7 @@
 <p align="center">
   <img src="https://media.discordapp.net/attachments/615961261925990429/1063072045623156796/55555.png?width=980&height=676" />
 </p>
-5. Go back to "My Modpacks", select your custom profile and click "Play". Curseforge Launcher will redirect you to the official Minecraft Launcher where you will need to log in (1 time). After that you are free to play! **Important:** The fact that Curseforge installs the libraries itself does not free you from having to check the installation instructions, because the CF installs the **latest** version of the library. Dragon Survival does not always work with the latest version.
+5. Go back to "My Modpacks", select your custom profile and click "Play". Curseforge Launcher will redirect you to the official Minecraft Launcher where you will need to log in (1 time). After that you are free to play! **Important:** The fact that Curseforge installs the libraries itself does not free you from having to check the installation instructions, because the CF installs the latest version of the library. Dragon Survival does not always work with the latest version.
 <p align="center">
   <img src="https://media.discordapp.net/attachments/615961261925990429/1063072045254062160/666666.png?width=1185&height=676" />
 </p>
