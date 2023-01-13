@@ -21,7 +21,7 @@
 
 # ● Help from programmers
 
-■ At the moment we have no programmer and the "code" is handled by an artist. If you have any ideas and suggestions, you can send commits here with a detailed description of what you want to add. You might want to add something similar. You can also take care of fixing bugs. We always welcome this, but don't rewrite what already works.
+■ At the moment we have no programmer and the "code" is handled by an artist. If you have any ideas and suggestions, you can send commits here with a detailed description of what you want to add. I would be very grateful for help with fixing bugs and adding new features listed in [Trello](https://trello.com/b/TkWoD0V3) and [Issues](https://github.com/DragonSurvivalTeam/DragonSurvival/issues).
 
 ■ Porting - ask about it in private messages. The license does not allow any copies or ports without owner permission.
 
@@ -167,10 +167,10 @@
 
 ***
 
-■ You can check existing compatibilities [here](https://github.com/DragonSurvivalTeam/DragonSurvival/tree/v1.18.x/src/main/resources/assets/dragonsurvival/textures/armor) 
+■ You can check existing compatibilities [here](https://github.com/DragonSurvivalTeam/DragonSurvival/tree/v1.18.x/src/main/resources/assets/dragonsurvival/textures/armor).
 
-* Only for 1.18.2 - 1.4.30+ ds version 
-* Curios support
+* Only for 1.18.2 - 1.4.30+ ds version;
+* Curios support;
 
 ■ You have the ability to create a unique look for armor from other mods with texture packs. We can add your textures to the mod or you can just use it for your modpacks. An [example](https://drive.google.com/file/d/1kBFr7ZmngC64FyW8cvztjqkGgx24uPLL/view?usp=share_link) of a finished texture pack. For this, the same rules apply as for creating a skin.
 
