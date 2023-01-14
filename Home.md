@@ -96,3 +96,83 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 ***
 
 ![](https://media.discordapp.net/attachments/615961261925990429/1062622428242649138/2021-09-14_05.18.40.png?width=1275&height=676)
+
+***
+
+# ● FAQ
+
+■ **"Migration to version [...]?"**
+
+* No porting. No. Not at all.
+
+■ **"Where are the mobile versions?"**
+
+* - It don't interest the author and are never planned. On very powerful devices you can try to run mobile Minecraft java with Forge, but it will be very unstable and we advise against it.
+
+■ **"What are you planning to add?"**
+
+* - Plans are different, but if there's anything I want to tell you, you'll find out about it in discord or in patreon.
+
+■ **"What are you NOT planning to add?"**
+
+* - We have no plans to: increase the size of dragons, make dragons background monsters, free transformation from dragon to human, many weapons, change world generation, etc. I have a huge number of reasons not to do this, please stop writing with suggestions like this. You can change a lot of things in the configs.
+
+■ **"I have lots of ideas!"**
+* - The author has his own plan to work on a mod for a couple of years to come, and if your proposal is not fueled by own desire to work, with a high probability of this idea will not be implemented. We read all of your suggestions, but we very rarely respond to them. Even better if you implement your own ideas yourself, rather than shifting the work to others.
+
+■ **"Does the mod have compatibility with X mod?"**
+* - There is a very small list of mods that DS has a problem with. Most of the food and recipes have automatic compatibility, which the author prescribed himself. If any food does not work, write to us in discord with the full id of the item.
+
+■ **"Where is firebreath and other magic?"**
+* - Update to the latest version of the mod or read about [how to use magic](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/4.-Dragon-Magic).
+
+■ **"Some things seem silly to me. Why do items fly near to the dragon? Does that make sense?"**
+* - Yes, this mod is based on my lore, which was created a long time ago and is gradually being finalized. If you don't like something uses the configs.
+
+■ **"How do I set up a mod? Where are settings?"**
+* - Each mod has a special file in which there are settings for the mod. How to remove the first-person model, how to make a dragon bigger, how to increase the chance of dust, return the player's nicknames, and so on? Just use a search inside the folder. More info here - [Start and Setting](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update)
+
+■ **"Why not make the dragon model bigger?"**
+* - I think that all big models in Minecraft look awful and unnatural. The whole gameplay is designed for the player to be 2 blocks tall and anything bigger than that breaks the game. The idea of having a huge model is fun until you try to survive with it yourself. Trust me, you won't like the results. But if you don't believe me, just use the [configs](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-configuration)!
+
+■ **"I've found a bug and I'm ready to thoroughly describe it."**
+* - We would appreciate you to send logs, crash files and error descriptions to [issues](https://github.com/DragonSurvivalTeam/DragonSurvival/issues). Please do not forget to specify the version of the mod when this error occurs, single player or multiplayer, what version of forge and geckolib you have. Ideally, if you attach the file from the "crash" folder in .minecraft.
+
+■ **"Do you have your own game server to play with other dragons?"**
+* - You can find many servers with DS in Discord [here](https://ptb.discord.com/channels/486465167572336641/921100297282158602), but there is no official server. It takes too much time and nerve.
+
+■ **"Are there any good modpacks?"**
+* - Use [official search on CF](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/relations/dependents) or [special site](https://www.modpackindex.com/modpack/finder?included_mods=23692). The official modpacks are: [Play as Dragon](https://www.curseforge.com/minecraft/modpacks/play-as-dragon) (1.18.2).
+
+■ **"Why don't you add the ability to turn from dragon to human all the time without losing progress?"**
+* - The answer is simple: DS is a mod about being a dragon, not a human! If you don't like it, use configs - saveGrowthStage and saveAllAbilities. But how can you call yourself a dragon after that?
+
+■ **"Why are there so few dragon species? Where are wyverns, serpents?"**
+
+* A lot of work - little profit. It's complicated and doesn't make much sense. 
+
+■ **"I don't like the textures/models/animations"**
+* Create your own resource pack. [Instructions](https://google.gik-team.com/?q=how+to+make+texture+packs+for+minecraft).
+
+■ **"I want to create my own skin. Where can I download a model for skins and does it cost any money?"**
+* Check the attached message at [▸faq](https://ptb.discord.com/channels/486465167572336641/835881371783397406/1008660464143716423) in discord. Uploading your skins to our library is completely free, as long as you create the texture yourself rather than asking the mod author to draw it for you. The library currently contains approximately 500+ skins that players have made themselves. Be sure to read all the [articles](https://dragons-survival.fandom.com/wiki/Skins) about creating skins so you can speed up your work and avoid making common mistakes. If you want, you can buy a skin from the author on [Boosty](https://boosty.to/black_aures) and she will draw you any at your request (100$+).
+
+■ **"Will the magical predators return?"**
+* - Alas, I will most likely cancel this content.
+
+■ **"Why does the mod have a different name in different places?"**
+* Originally the name of the mod was called "Dragons Survival", but over time we realized that it is difficult to use a name that contains 's . At a vote in discord it was decided to rename the mod to "Dragon Survival", but many things can no longer be renamed, so you can meet different variants of spelling. In general, both options are correct.
+
+■ **"How do I look for information about mods?"**
+* First of all, check carefully what you can't find inside the game. There's a good chance it was right under your nose. There is nothing wrong if you ask about it, but it is better to look for the information yourself. No matter what exactly you're looking for or what mod it's related to, it's best to resort to this search tactic before asking for something:
+
+1. Open the page mods on Curseforge (this is the only place where 80% of the authors put their mods and all the information);
+1. Search there for a link to any Wiki or discord server. Most of the larger mods have their own wikipedia, while the smaller ones describe everything completely on their own CF page;
+1. Check out the latest comments on the CF page. Perhaps someone else has recently encountered the same issue as you.
+1. If you can not find information on the Wiki (or there is no wiki) go to the discord server of this mod and use the keyword search in all chats. For example, you need to know something about flying, write in the search words "wing" or "fly". There is a 98% chance someone already had a similar question to yours and it has an answer. Personally, I've used this method many times and have gotten information dozens of times faster than when you ask and wait for an answer yourself. This applies to absolutely any game.
+
+■ **"Where is Aternos?"**
+* Please stop asking about Aternos and other hosts. I have nothing against them having my mod, but they are asking for permission to distribute the mod to all sites, not just their own. I don't want to do that. Ask them questions, not me.
+
+■ **"Why isn't the mod on [...] site/launcher/host?"**
+* The author publishes his mod ONLY on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival). We also allowed our Chinese colleagues to [upload](https://www.mcmod.cn/class/3838.html) the mod to their site because they don't have access to CF. If you find our mod anywhere else, know that it's a pirated version. We are not responsible for any viruses you find there and we get no benefit from uploading to any resources and will never do so. When you visit CurseForge, all authors get a small percentage of the advertising this site shows. It's not much at all (about 50$ a year), but either way it gives all of us a little more support and a chance to get noticed. Please don't use pirate sites. It only benefits the scammers.
