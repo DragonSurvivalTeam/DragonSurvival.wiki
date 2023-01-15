@@ -131,6 +131,12 @@
 ***
 
 <p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1064129608754155580/image.png?width=677&height=676" />
+</p>
+
+***
+
+<p align="center">
   <img src="https://media.discordapp.net/attachments/615961261925990429/1064103051973111808/unknown123123123.png?width=1440&height=598" />
 </p>
 
