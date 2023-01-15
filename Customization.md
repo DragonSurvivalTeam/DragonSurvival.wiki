@@ -6,7 +6,7 @@
 
 ***
 
-# Dragon Editor
+# ● Dragon Editor
 
 ■ Immediately after selecting a dragon species you will be offered to customize its appearance. There are many different functions inside the editor. Here are some of them that you should pay attention to:
 
@@ -46,7 +46,7 @@
 
 ***
 
-# Skins
+# ● Skins
 
 ■ Required: [Blockbench](https://www.blockbench.net/), any [archiver](https://www.7-zip.org/), any [graphic editor](https://www.getpaint.net/download.html).
 
