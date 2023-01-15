@@ -243,3 +243,18 @@
 </p>
 
 ***
+
+# ● Known bugs
+
+1. When you first load a skin there may be a slight lag.
+1. In some Chinese countries there may be a problem with the display of the skin.
+1. Since patch 0.0.45 the new dragon model is used.
+1. Very rarely, the bot can freeze and load a skin for a very long time.
+
+***
+
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1064102374244896809/2928168d4029ad89.png?width=1160&height=676" />
+</p>
+
+***
