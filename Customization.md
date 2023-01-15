@@ -254,7 +254,7 @@
 ***
 
 <p align="center">
-  <img src="https://media.discordapp.net/attachments/615961261925990429/1064102374244896809/2928168d4029ad89.png?width=1160&height=676" />
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1064194974150828092/34.png?width=1440&height=219" />
 </p>
 
 ***
