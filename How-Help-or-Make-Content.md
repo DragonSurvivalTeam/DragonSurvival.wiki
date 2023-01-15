@@ -207,3 +207,129 @@
 </p>
 
 ***
+
+# ● Food, block and other compatibility
+
+■ Required: [NotePad++](https://notepad-plus-plus.org/downloads/).
+
+■ Main principles:
+- Only **id**'s are accepted. You can only offer id, not a description like "here's mod X and it has some charcoal that I can't remember what it's called". You can find out this id of an item if you turn on advanced hints in the game (F3+H). Point at the item in the inventory and write down this id. Example: "abnormals_delight:cooked_perch_slice", "simplefarming:sushi"
+- **Logic**. Any item or unit offered must fit the general idea of a dragon, not just an idea along the lines of "I want to eat fried chicken like a sea dragon". Any idea must be consistent with the lore of the original mod.
+- **Design**. In addition to the id, you need to follow the general layout, which is listed in each section as an example. This will just make my job of adding it easier.
+- **No duplicates**. Check the attached links for lists so you don't repeat what's already been there.
+- **The threads**. It would be better to send your answers in [this](https://ptb.discord.com/channels/486465167572336641/727051914872619048/1062156080194539600) discord thread. 
+
+***
+
+### 1. **Charred types of food for the cave dragon**
+
+■ These are any already cooked foods that can be accurately assigned to a specific category. If the recipe mixes both vegetables and meat it is better not to use them, but you can still suggest it, just by specifying that the recipe uses more than one ingredient. Examples:
+
+```java
+     {
+      "id": "prehistoricfauna:cooked_large_synapsid_meat",
+      "required": false
+    },
+    {
+      "id": "nocubes_better_frogs:cooked_frog_leg",
+      "required": false
+    }
+```
+
+- [cooked_meats](https://github.com/DragonSurvivalTeam/DragonSurvival/blob/v1.18.x/src/main/resources/data/dragonsurvival/tags/items/cooked_meats.json)
+- [cooked_mushrooms](https://github.com/DragonSurvivalTeam/DragonSurvival/blob/v1.18.x/src/main/resources/data/dragonsurvival/tags/items/cooked_mushrooms.json)
+- [cooked_seafood](https://github.com/DragonSurvivalTeam/DragonSurvival/blob/v1.18.x/src/main/resources/data/dragonsurvival/tags/items/cooked_seafood.json)
+- [cooked_vegetables](https://github.com/DragonSurvivalTeam/DragonSurvival/blob/v1.18.x/src/main/resources/data/dragonsurvival/tags/items/cooked_vegetables.json)
+
+***
+
+### 2. **Dragon Speedup Blocks**
+■ This is basically an automated system that checks the block material, but if some logical block for a dragon doesn't work, you can augment it. Example:
+
+- **Cave dragon**
+```java
+caveSpeedupBlocks = List.of("minecraft:base_stone_nether", "minecraft:base_stone_overworld", "minecraft:stone_bricks", "minecraft:beacon_base_blocks", "forge:cobblestone", "forge:sandstone", "forge:stone", "forge:ores", "quark:deepslate", "quark:deepslate_bricks", "quark:cobbled_deepslate");
+```
+
+- **Forest dragon**
+```java
+forestSpeedupBlocks = List.of("minecraft:logs", "minecraft:leaves", "minecraft:planks", "forge:dirt", "minecraft:grass", "minecraft:dirt", "minecraft:wooden_slab");
+```
+
+- **Sea dragon**
+```java
+seaSpeedupBlocks = List.of("minecraft:ice", "minecraft:impermeable", "minecraft:sand", "minecraft:coral_blocks", "forge:sand", "minecraft:dirt_path", "minecraft:sandstone", "minecraft:cut_sandstone", "minecraft:chiseled_sandstone", "minecraft:smooth_sandstone", "minecraft:red_sandstone", "minecraft:cut_red_sandstone", "minecraft:chiseled_red_sandstone", "minecraft:smooth_red_sandstone", "minecraft:water");
+```
+
+***
+
+### 3. **Black List of Items**
+
+■ To balance with humans, dragons cannot use any ranged weapons (crossbows, bows, etc.) and shields. This item drops out of the inventory.
+
+```java
+blacklistedItems = List.of("minecraft:bow", "spartanshields:shield_basic_nickel", "spartanshields:shield_basic_invar", "spartanshields:shield_basic_constantan", "spartanshields:shield_basic_platinum", "spartanshields:shield_mekanism_refined_glowstone", "spartanshields:shield_tower_wood", "spartanshields:shield_tower_stone", "spartanshields:shield_tower_iron")
+```
+
+***
+
+### 4. **Royal Chase Status Givers**
+
+■ When attacking which creatures will the player receive the status of Royal Chase (Evil Dragon)? 
+```java
+royalChaseStatusGivers = List.of("minecraft:villager", "minecraft:iron_golem", "dragonsurvival:hunter_hound", "dragonsurvival:knight", "dragonsurvival:shooter", "dragonsurvival:squire", "dragonsurvival:prince", "dragonsurvival:princess", "dragonsurvival:princess_entity");
+```
+
+***
+
+### 5. **Hunters Goal**
+
+■ [Who](https://github.com/DragonSurvivalTeam/DragonSurvival/blob/v1.18.x/src/main/resources/data/dragonsurvival/tags/entity_types/hunters_goal.json) dragon hunters attack in their spare time.
+```java
+"minecraft:evoker", "minecraft:pillager", "minecraft:vindicator", "minecraft:stray", "minecraft:skeleton", "minecraft:spider", "minecraft:cave_spider"
+```
+
+***
+
+### 6. **The Dragon Diet**
+
+■ To get the gist, check out the full food list [here](https://github.com/DragonSurvivalTeam/DragonSurvival/blob/v1.18.x/src/main/java/by/dragonsurvivalteam/dragonsurvival/common/handlers/DragonFoodHandler.java#L72).
+
+- **Cave Dragon Food**
+```java
+caveDragonFoods = Arrays.asList("minecraft:coals:1:1", "minecraft:charcoal:1:2", "dragonsurvival:charged_coal:6:1", "dragonsurvival:charred_meat:8:10", "dragonsurvival:cave_dragon_treat:4:8", "dragonsurvival:charred_seafood:7:11", "dragonsurvival:charred_vegetable:8:9", "dragonsurvival:charred_mushroom:9:9", "dragonsurvival:charged_soup:15:15")
+```
+
+- **Sea Dragon Food**
+```java
+seaDragonFoods = Arrays.asList("forge:raw_fishes:6:4", "minecraft:kelp:1:1", "minecraft:pufferfish:8:8", "dragonsurvival:sea_dragon_treat:4:8", "dragonsurvival:seasoned_fish:12:10", "dragonsurvival:golden_coral_pufferfish:12:14", "dragonsurvival:frozen_raw_fish:2:1", "dragonsurvival:golden_turtle_egg:15:12", "aoa3:raw_candlefish:9:9", "aoa3:raw_crimson_skipper:8:8", "aoa3:raw_fingerfish:4:4", "aoa3:raw_pearl_stripefish:5:4", "aoa3:raw_limefish:5:5", "aoa3:raw_sailback:6:5", "netherdepthsupgrade:soulsucker:6:7")
+```
+
+- **Forest Dragon Food**
+```java
+forestDragonFoods = Arrays.asList("forge:raw_meats:4:4", "minecraft:sweet_berries:1:1", "minecraft:rotten_flesh:2:4", "minecraft:spider_eye:6:8", "minecraft:rabbit:7:8", "minecraft:poisonous_potato:7:8", "minecraft:chorus_fruit:9:8", "minecraft:honey_bottle:1:2", "dragonsurvival:forest_dragon_treat:4:8", "dragonsurvival:meat_chorus_mix:12:8")
+```
+
+***
+
+### 7. **Sea Hydration**
+
+■ When a sea dragon stands on any wet blocks, it recovers its water supply.
+
+- **Blocks for restore water**
+```java
+seaHydrationBlocks = List.of("minecraft:ice", "minecraft:snow", "minecraft:powder_snow","minecraft:snow_block", "dragonsurvival:sea_source_of_magic", "immersive_weathering:thin_ice", "immersive_weathering:cryosol", "immersive_weathering:permafrost", "immersive_weathering:frosty_grass", "immersive_weathering:frosty_fern", "ecologics:thin_ice"
+```
+
+- Usable items for restore water (besides water bottles)
+```java
+seaAdditionalWaterUseables = List.of("immersive_weathering:icicle");
+```
+
+***
+
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1064234577377374308/drago324234n_model.png?width=794&height=468" />
+</p>
+
+***
