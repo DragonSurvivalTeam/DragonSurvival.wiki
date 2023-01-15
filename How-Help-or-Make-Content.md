@@ -208,7 +208,7 @@
 
 ***
 
-# ● Food, block and other compatibility
+# ● Other compatibility
 
 ■ Required: [NotePad++](https://notepad-plus-plus.org/downloads/).
 
