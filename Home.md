@@ -24,6 +24,14 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 ■ **Warning to users:** never ask for porting for other versions from any developers and don't create drama. It's very annoying, honestly.
 
+***
+
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1064599031336145116/2022-12-30_01.32.25.png?width=1219&height=686" />
+</p>
+
+***
+
 # ● Links
 
 * [Patreon](https://www.patreon.com/blackaures) - a stable way of financial support in exchange for early access, videos, unique concepts and information you won't find anywhere else. All news is duplicated on the discord server for convenience. Since the developer lives in Russia the withdrawal of money is difficult, but still possible with the help of friends.
