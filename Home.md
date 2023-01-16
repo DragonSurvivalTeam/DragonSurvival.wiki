@@ -42,7 +42,11 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 ***
 
-![](https://media.discordapp.net/attachments/615961261925990429/1062203571208192141/2022-0vayav8-12_21.png?width=1257&height=676)
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1062203571208192141/2022-0vayav8-12_21.png?width=1257&height=676" />
+</p>
+
+***
 
 # ● Other content
 ### ● - Modpacks
@@ -61,9 +65,15 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 - NoCube's Dragons Survival Resource Pack (c) NoCube - [curseforge](https://www.curseforge.com/minecraft/texture-packs/nocubes-dragons-survival-resource-pack)
 - Emissive Dragon Survival (с) xxanvici - [curseforge](https://www.curseforge.com/minecraft/texture-packs/emissive-dragon-survival)
 - Dark gui for DS (c) Black Aures - [curseforge](https://www.curseforge.com/minecraft/texture-packs/dragon-dark-gui)
+- Draconized Armor (c) NoCube - https://www.curseforge.com/minecraft/texture-packs/draconized-armor
 
 ***
-![](https://media.discordapp.net/attachments/615961261925990429/1062618941916200970/2022-12-28_20.35.32.png?width=1275&height=676)
+
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/727051598798389249/1037874855921582080/dragon_armor_demo.png?width=1440&height=552" />
+</p>
+
+***
 
 ■ **Owner and Art Lead**:
 - Black Aures
@@ -95,7 +105,9 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 ***
 
-![](https://media.discordapp.net/attachments/615961261925990429/1062622428242649138/2021-09-14_05.18.40.png?width=1275&height=676)
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1062622428242649138/2021-09-14_05.18.40.png?width=1275&height=676" />
+</p>
 
 ***
 
@@ -176,3 +188,11 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 ■ **"Why isn't the mod on [...] site/launcher/host?"**
 * The author publishes his mod ONLY on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival). We also allowed our Chinese colleagues to [upload](https://www.mcmod.cn/class/3838.html) the mod to their site because they don't have access to CF. If you find our mod anywhere else, know that it's a pirated version. We are not responsible for any viruses you find there and we get no benefit from uploading to any resources and will never do so. When you visit CurseForge, all authors get a small percentage of the advertising this site shows. It's not much at all (about 50$ a year), but either way it gives all of us a little more support and a chance to get noticed. Please don't use pirate sites. It only benefits the scammers.
+
+***
+
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1062203571208192141/2022-0vayav8-12_21.png?width=1257&height=676" />
+</p>
+
+***
