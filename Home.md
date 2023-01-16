@@ -192,7 +192,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 ***
 
 <p align="center">
-  <img src="https://media.discordapp.net/attachments/615961261925990429/1062203571208192141/2022-0vayav8-12_21.png?width=1257&height=676" />
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1064599031902371930/2022-12-28_22.55.20.png?width=1295&height=686" />
 </p>
 
 ***
