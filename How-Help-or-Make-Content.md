@@ -65,7 +65,7 @@
 
 ■ Required: [NotePad++](https://notepad-plus-plus.org/downloads/), [Blockbench](https://www.blockbench.net/), [Geckolib Plugin](https://www.blockbench.net/plugins/animation_utils)
 
-■ **Emotions** are an important part of player-roleplay. You can see emotions when you open chat (default is T). Your character will be stationary during the animation, but can eat, jump and fly. You can create your own emotes. All players with the same resourcepack will see these animations, because when you run an animation, the other player's computer checks for animations with the same name. This requires knowledge of resourcepacks and json. Let your imagination run wild! 
+■ All players with the same resourcepack will see these animations, because when you run an animation, the other player's computer checks for animations with the same name. This requires knowledge of resourcepacks and json. Let your imagination run wild! 
 
 ■ The stages of creating a new emotion:
 
