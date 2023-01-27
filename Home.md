@@ -171,6 +171,10 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 * A lot of work - little profit. It's complicated and doesn't make much sense. 
 
+■ **"New dragon species?"**
+
+* Absolutely NO. The mod is planned strictly for 3 species and it was never planned to expand.
+
 ■ **"I don't like the textures/models/animations"**
 * Create your own resource pack. [Instructions](https://google.gik-team.com/?q=how+to+make+texture+packs+for+minecraft).
 
