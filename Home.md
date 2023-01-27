@@ -167,7 +167,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 ■ **"Why don't you add the ability to turn from dragon to human all the time without losing progress?"**
 * - The answer is simple: DS is a mod about being a dragon, not a human! If you don't like it, use configs - saveGrowthStage and saveAllAbilities. But how can you call yourself a dragon after that?
 
-■ **"Why are there so few dragon species? Where are wyverns, serpents?"**
+■ **"Why are there so few dragon? Where are wyverns, serpents, hydras?"**
 
 * A lot of work - little profit. It's complicated and doesn't make much sense. 
 
