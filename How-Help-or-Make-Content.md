@@ -6,7 +6,7 @@
 * Reviews, guides, article additions, fanarts, and other content.
 * We get a lot of **questions** from players and about 90% of those questions are repeated. Help us if you've read the development diary, wiki and discord or just know the answer.
 * Help in **testing.** We wouldn't know about problems if no one told us about them. Send all bug reports [here](https://github.com/DragonSurvivalTeam/DragonSurvival/issues).
-* Financial support - [Patreon](https://www.patreon.com/blackaures) and [Boosty](https://boosty.to/black_aures).
+* Financial support - [Patreon](https://www.patreon.com/blackaures) and [Boosty](https://boosty.to/black_aures). Boosty is preferable, since the author lives in Russia and can not withdraw money from the Patreon.
 
 # ● Help from artists
 
