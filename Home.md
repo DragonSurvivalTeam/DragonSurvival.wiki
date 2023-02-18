@@ -135,7 +135,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 ■ **"What are you NOT planning to add?"**
 
-* - We have no plans to: increase the size of dragons, make dragons background monsters, free transformation from dragon to human, many weapons, change world generation, etc. I have a huge number of reasons not to do this, please stop writing with suggestions like this. You can change a lot of things in the configs.
+* - We have no plans to: increase the size of dragons, new species, make dragons like background monsters, free transformation from dragon to human, many weapons, change world generation, etc. I have a huge number of reasons not to do this, please stop writing with suggestions like this. You can change a lot of things in the configs.
 
 ■ **"I have lots of ideas!"**
 * - The author has his own plan to work on a mod for a couple of years to come, and if your proposal is not fueled by own desire to work, with a high probability of this idea will not be implemented. We read all of your suggestions, but we very rarely respond to them. Even better if you implement your own ideas yourself, rather than shifting the work to others.
