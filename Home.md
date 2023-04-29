@@ -123,7 +123,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 ■ **"Migration to version [...]?"**
 
-* - No porting. No. Not at all.
+* - No porting. No. Not at all. 
 
 ■ **"Where are the mobile versions?"**
 
@@ -131,11 +131,11 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 ■ **"What are you planning to add?"**
 
-* - Plans are different, but if there's anything I want to tell you, you'll find out about it in discord or in patreon.
+* - Now the mod has gotten a release and I have no plans to expand the content. Absolutely everything I wanted has been added and now I want to focus on developing my own game. Dragon Survival will still receive updates, but don't expect anything global.
 
 ■ **"What are you NOT planning to add?"**
 
-* - We have no plans to: increase the size of dragons, new species, make dragons like background monsters, free transformation from dragon to human, many weapons, change world generation, etc. I have a huge number of reasons not to do this, please stop writing with suggestions like this. You can change a lot of things in the configs.
+* - We have no plans to: increase the size of dragons, **new species**, make dragons like background monsters, free transformation from dragon to human, many weapons, change world generation, etc. I have a huge number of reasons not to do this, please stop writing with suggestions like this. You can change a lot of things in the configs.
 
 ■ **"I have lots of ideas!"**
 * - The author has his own plan to work on a mod for a couple of years to come, and if your proposal is not fueled by own desire to work, with a high probability of this idea will not be implemented. We read all of your suggestions, but we very rarely respond to them. Even better if you implement your own ideas yourself, rather than shifting the work to others.
@@ -165,7 +165,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 * - Use [official search on CF](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/relations/dependents) or [special site](https://www.modpackindex.com/modpack/finder?included_mods=23692). The official modpacks are: [Play as Dragon](https://www.curseforge.com/minecraft/modpacks/play-as-dragon) (1.18.2).
 
 ■ **"Why don't you add the ability to turn from dragon to human all the time without losing progress?"**
-* - The answer is simple: DS is a mod about being a dragon, not a human! If you don't like it, use configs - saveGrowthStage and saveAllAbilities. But how can you call yourself a dragon after that?
+* - The answer is simple: DS is a **mod about being a dragon, not a human!** If you don't like it, use configs - saveGrowthStage and saveAllAbilities. But how can you call yourself a dragon after that?
 
 ■ **"Why are there so few dragon? Where are wyverns, serpents, hydras?"**
 
@@ -179,7 +179,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 * Create your own resource pack. [Instructions](https://google.gik-team.com/?q=how+to+make+texture+packs+for+minecraft).
 
 ■ **"I want to create my own skin. Where can I download a model for skins and does it cost any money?"**
-* Check the attached message at [▸faq](https://ptb.discord.com/channels/486465167572336641/835881371783397406/1008660464143716423) in discord. Uploading your skins to our library is completely free, as long as you create the texture yourself rather than asking the mod author to draw it for you. The library currently contains approximately 500+ skins that players have made themselves. Be sure to read all the [articles](https://dragons-survival.fandom.com/wiki/Skins) about creating skins so you can speed up your work and avoid making common mistakes. If you want, you can buy a skin from the author on [Boosty](https://boosty.to/black_aures) and she will draw you any at your request (100$+).
+* Check the attached message at [▸faq](https://ptb.discord.com/channels/486465167572336641/835881371783397406/1008660464143716423) in discord. Uploading your skins to our library is completely free, as long as you create the texture yourself rather than asking the mod author to draw it for you. The library currently contains approximately 500+ skins that players have made themselves. Be sure to read all the [articles](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization#-skins) about creating skins so you can speed up your work and avoid making common mistakes. If you want, you can buy a skin from the author on [Boosty](https://boosty.to/black_aures) and she will draw you any at your request (100$+).
 
 ■ **"Will the magical predators return?"**
 * - Alas, I will most likely cancel this content.
