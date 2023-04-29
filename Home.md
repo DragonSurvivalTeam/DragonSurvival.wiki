@@ -123,7 +123,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 ■ **"Migration to version [...]?"**
 
-* No porting. No. Not at all.
+* - No porting. No. Not at all.
 
 ■ **"Where are the mobile versions?"**
 
