@@ -149,7 +149,7 @@
 
 1. **Create a texture.** To create the dragon part texture use this [model](https://drive.google.com/file/d/1AU1mRFlEVA7DVdIfSwe-A_qLYHf2lCUZ). Just draw it the same way you would if you were drawing skin.
 1. Save and rename your texture as [here](https://github.com/DragonSurvivalTeam/DragonSurvival/tree/v1.18.x/src/main/resources/assets/dragonsurvival/textures/dragon/custom).
-1. Check in-game with the texture pack (src/main/resources/assets/dragonsurvival/textures/dragon/custom/your_texture_name + src/main/resources/assets/dragonsurvival/customization.json). You will need to properly register a new texture, but if you are not good at it and just want to draw - send a ready texture to the developer, I will add it myself.
+1. Check in-game with the texture pack (src/main/resources/assets/dragonsurvival/textures/dragon/custom/your_texture_name + src/main/resources/assets/dragonsurvival/[customization.json](https://github.com/DragonSurvivalTeam/DragonSurvival/blob/v1.18.x/src/main/resources/assets/dragonsurvival/customization.json)). You will need to properly register a new texture, but if you are not good at it and just want to draw - send a ready texture to the developer, I will add it myself.
 
 <p align="center">
   <img src="https://media.discordapp.net/attachments/615961261925990429/1063322171293847693/image.png?width=578&height=676" />
