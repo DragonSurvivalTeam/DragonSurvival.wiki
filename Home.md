@@ -93,6 +93,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 - Alexiy Orlov
 
 ■ **Additional Programming**:
+- FirDragon
 - JackRaidenPH
 - Arcaryx
 - Claycorp
