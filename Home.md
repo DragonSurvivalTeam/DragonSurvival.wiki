@@ -48,6 +48,8 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 * [Twitter](https://twitter.com/BlackAures) - there are very rarely new posts, but the developer reposts if someone mentions their account.
 
+* **QQ (1327907782)** - for Chinese friends
+
 ***
 
 <p align="center">
