@@ -21,7 +21,7 @@
 
 # ● Help from programmers
 
-■ At the moment we have no programmer and the "code" is handled by an artist. If you have any ideas and suggestions, you can send commits here with a detailed description of what you want to add. I would be very grateful for help with fixing bugs and adding new features listed in [Trello](https://trello.com/b/TkWoD0V3) and [Issues](https://github.com/DragonSurvivalTeam/DragonSurvival/issues).
+■ At the moment we have no programmer and the "code" is handled by an artist. If you have any ideas and suggestions, you can send commits here with a detailed description of what you want to add. I would be very grateful for help with fixing bugs and adding new features listed in [Trello](https://trello.com/b/Zs7uCDpo/dragon-survival-board) and [Issues](https://github.com/DragonSurvivalTeam/DragonSurvival/issues).
 
 ■ Porting - ask about it in private messages. The license does not allow any copies or ports without owner permission.
 
