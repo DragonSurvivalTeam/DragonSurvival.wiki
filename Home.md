@@ -97,6 +97,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 - JackRaidenPH
 - Arcaryx
 - Claycorp
+- NotSoEpic
 
 ■ **Additional Art**:
 - Nocube
