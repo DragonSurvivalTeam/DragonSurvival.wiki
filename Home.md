@@ -18,9 +18,9 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 * **Fabric** - we had planned this porting, but alas, the plans did not come to fruition.
 
 ■ The mod is currently available for these Forge versions:
-| 1.14 and older | [1.15.х](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files/all?filter-game-version=1738749986%3a68722&__cf_chl_tk=mEGHLXYdfRJHolFJnpFOElw6BQ_UMB.46poNKmxyDLU-1673412936-0-gaNycGzNEKU) | [1.16.х](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files/all?filter-game-version=1738749986%3a70886) | 1.17.х - 1.18.1 | [1.18.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files/all?filter-game-version=1738749986%3a73250) | 1.19+ |
+| 1.14 and older | [1.15.х](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files/all?filter-game-version=1738749986%3a68722&__cf_chl_tk=mEGHLXYdfRJHolFJnpFOElw6BQ_UMB.46poNKmxyDLU-1673412936-0-gaNycGzNEKU) | [1.16.х](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files/all?filter-game-version=1738749986%3a70886) | 1.17.х - 1.18.1 | [1.18.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files/all?filter-game-version=1738749986%3a73250) | [1.19.2](https://legacy.curseforge.com/minecraft/mc-mods/dragons-survival/files/all?filter-game-version=1738749986%3a73407) |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| No plans.  | It is not recommended to use this version. It is very outdated.  | Fully playable and contains a minimum of bugs. Not supported. | Port is not planned because it doesn't make sense.  | Basic Version. Recommended.  | Soon |
+| No plans.  | It is not recommended to use this version. It is very outdated.  | Fully playable and contains a minimum of bugs. Not supported. | Port is not planned because it doesn't make sense.  | Basic Version. Recommended.  | Available publicly, but beta. |
 
 ■ **Warning to users:** never ask for porting for other versions from any developers and don't create drama. It's very annoying, honestly.
 
