@@ -88,16 +88,14 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 ■ **Owner and Art Lead**:
 - Black Aures
 
-■ **Lead Programmers**:
-- Horeak
-- Alexiy Orlov
-
-■ **Additional Programming**:
+■ **Programming**:
 - FirDragon
+- Alexiy Orlov
 - JackRaidenPH
 - Arcaryx
 - Claycorp
 - NotSoEpic
+- Horeak
 
 ■ **Additional Art**:
 - Nocube
