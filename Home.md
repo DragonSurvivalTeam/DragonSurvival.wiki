@@ -39,7 +39,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 * [Becoming Dragon](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/2.-Becoming-Dragon) - For those who don't understand how to turn into a dragon.
 * [Customization](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization) - Creating skins and all other types of dragon customization.
 * [Dragon Species](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/4.-Dragon-Species)- All features of each dragon species and their diet
-* [Dragon features](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/5.-Dragon-features) - What's the point of being a dragon? Pros and cons, how magic works, emotions, and other features
+* [Dragon Features](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/5.-Dragon-Features) - What's the point of being a dragon? Pros and cons, how magic works, emotions, and other features
 * [Items](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/6.-Items) - Elder dragon parts, hearts, star bones, treasure, doors, and beacons
 * [Dragon Hunters](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/7.-Dragon-Hunters) - knights, princesses, princes, and other humans.
 * [Effects](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/8.-Effects) - in-game tooltips not enough for you? Use this article!
