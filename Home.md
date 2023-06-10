@@ -33,6 +33,25 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 </p>
 
 ***
+# ● Important articles
+
+* [Installation, Configure, Update](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update) - This is the very first and most important thing you should read! Do not neglect this article under any circumstances. 
+* [Becoming Dragon](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/2.-Becoming-Dragon) - For those who don't understand how to turn into a dragon.
+* [Customization](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization) - Creating skins and all other types of dragon customization.
+* [Dragon Species](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/4.-Dragon-Species)- All features of each dragon species and their diet
+* [Dragon features](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/5.-Dragon-features) - What's the point of being a dragon? Pros and cons, how magic works, emotions, and other features
+* [Items](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/6.-Items) - Elder dragon parts, hearts, star bones, treasure, doors, and beacons
+* [Dragon Hunters](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/7.-Dragon-Hunters) - knights, princesses, princes, and other humans.
+* [Effects](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/8.-Effects) - in-game tooltips not enough for you? Use this article!
+* [How Help or Make Content](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/How-Help-or-Make-Content) - additional compatibility, new textures, armor, food, and other important ways to really help the project!
+
+***
+
+<p align="center">
+  <img src="https://cdn.discordapp.com/attachments/615961261925990429/1117065259946082434/2023-06-04_08.28.49.png?width=1295&height=686" />
+</p>
+
+***
 
 # ● Links
 
