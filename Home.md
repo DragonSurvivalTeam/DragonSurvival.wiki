@@ -62,7 +62,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 # ● Other content
 ### ● - Modpacks
-■ Black Aures keeps up to date and regularly updates the [Play as Dragon 1.18.2](https://www.curseforge.com/minecraft/modpacks/play-as-dragon) modpack. Other modpacks can be found [here](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/relations/dependents) and [here](https://www.modpackindex.com/modpack/finder?included_mods=23692).
+■ Black Aures keeps up to date and regularly updates the [Play as Dragon 1.18.2](https://www.curseforge.com/minecraft/modpacks/play-as-dragon) and [Play as Dragon Gothic Edition 1.19.2](https://www.curseforge.com/minecraft/modpacks/play-as-dragon-gothic-edition) modpacks. Other modpacks can be found [here](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/relations/dependents) and [here](https://www.modpackindex.com/modpack/finder?included_mods=23692).
 
 ### ● - Servers
 ■ The developers do not have an official server, but you can find a huge number of servers in the chat **#✎minecraft_servers** or leave your invitation there. [Discord](http://discord.gg/8SsB8ar).
@@ -101,6 +101,8 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 ■ **Additional Art**:
 - Nocube
+
+■ **Additional Animation**:
 - Ais The Quiet
 
 ■ **Localization**:
@@ -135,7 +137,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 ■ **"What are you planning to add?"**
 
-* - Now the mod has gotten a release and I have no plans to expand the content. Absolutely everything I wanted has been added and now I want to focus on developing my own game. Dragon Survival will still receive updates, but don't expect anything global.
+* - Now the mod has gotten a release and I have no plans to expand the content. Absolutely everything I wanted has been added and now I want to focus on developing my own game. Dragon Survival will still receive updates, but don't expect anything global. Although maybe all of a sudden I'll get inspired and you'll get an unexpected amount of content ;)
 
 ■ **"What are you NOT planning to add?"**
 
@@ -166,7 +168,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 * - You can find many servers with DS in Discord [here](https://ptb.discord.com/channels/486465167572336641/921100297282158602), but there is no official server. It takes too much time and nerve.
 
 ■ **"Are there any good modpacks?"**
-* - Use [official search on CF](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/relations/dependents) or [special site](https://www.modpackindex.com/modpack/finder?included_mods=23692). The official modpacks are: [Play as Dragon](https://www.curseforge.com/minecraft/modpacks/play-as-dragon) (1.18.2).
+* - Use [official search on CF](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/relations/dependents) or [special site](https://www.modpackindex.com/modpack/finder?included_mods=23692). The official modpacks are: [Play as Dragon](https://www.curseforge.com/minecraft/modpacks/play-as-dragon) (1.18.2) and [Play as Dragon Gothic Edition](https://www.curseforge.com/minecraft/modpacks/play-as-dragon-gothic-edition) (1.19.2).
 
 ■ **"Why don't you add the ability to turn from dragon to human all the time without losing progress?"**
 * - The answer is simple: DS is a **mod about being a dragon, not a human!** If you don't like it, use configs - saveGrowthStage and saveAllAbilities. But how can you call yourself a dragon after that?
