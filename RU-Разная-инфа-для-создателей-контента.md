@@ -25,7 +25,13 @@ WIP IN PROCESS
 ### ■ - Как узнать что добавляет мод?
 ■ Чаще всего вся информация о моде указана в описании на странице Curseforge или по ссылке на вики.
 
-![image](https://github.com/DragonSurvivalTeam/DragonSurvival/assets/43911230/3b0ecb4e-e039-45f4-82f9-c94b0284f711)
+***
+
+<p align="center">
+  <img src="https://github.com/DragonSurvivalTeam/DragonSurvival/assets/43911230/3b0ecb4e-e039-45f4-82f9-c94b0284f711?width=1248&height=702" />
+</p>
+
+***
 
 ■ Если разработчик внезапно решил умолчать о добавляемом контенте (хтьпфу на таких разрабов), тут есть несколько способов узнать о добавляемом контенте:
 1. Поискать на Youtube.
@@ -54,7 +60,13 @@ WIP IN PROCESS
 4. Нажмите "Найти все во всех открытых документах"
 5. Внизу будет отображен результат поиска.  Кликните на него и перейдёте к нужному файлу.
 
-![image](https://github.com/DragonSurvivalTeam/DragonSurvival/assets/43911230/dc2db8e1-0481-495b-8b1b-3d84976264e7)
+***
+
+<p align="center">
+  <img src="https://github.com/DragonSurvivalTeam/DragonSurvival/assets/43911230/dc2db8e1-0481-495b-8b1b-3d84976264e7?width=1248&height=702" />
+</p>
+
+***
 
 # ● Как частично удалить чанки на карте мира?
 
@@ -67,13 +79,25 @@ WIP IN PROCESS
 5. На правую кнопку мыши можно убрать выделение. Зажав кнопку, можно выделять более значительные куски.
 6. Ctrl+D чтобы удалить выбранные участки.
 
-![image](https://github.com/DragonSurvivalTeam/DragonSurvival/assets/43911230/c2375b17-73cf-4a9f-a64c-4aa6e8d442f6)
+***
+
+<p align="center">
+  <img src="https://github.com/DragonSurvivalTeam/DragonSurvival/assets/43911230/c2375b17-73cf-4a9f-a64c-4aa6e8d442f6?width=1248&height=702" />
+</p>
+
+***
 
 ■ Если вы играете на сервере, у вас скорее всего будет желание перенести границы баз игроков в FTB Chunks, но увы автоматизации я не знаю. Раньше для неё был [плагин](https://github.com/Querz/mcaselector/issues/186), который работал с FTB Chunks, но он не работает на новых версиях. Если кто-то обновит его  на новые версии, будет потрясающе! [Тут](https://github.com/Querz/FTBChunks2MCASelector/issues/2) тема с обсуждением.
 
 ■ Лично я для решения этой проблемы захожу на сервер, снижаю в карте FTB насыщенность до 0 (чтобы было хорошо видно границы базы) и вручную выделяю все  базы в MCA Selector, а потом инвертирую выделение. Данное выделение можно сохранить, чтобы в следующий раз не начинать всё с нуля.
 
-![image](https://github.com/DragonSurvivalTeam/DragonSurvival/assets/43911230/453aa60b-9aa8-495c-a132-d63e0fa6168e)
+***
+
+<p align="center">
+  <img src="https://github.com/DragonSurvivalTeam/DragonSurvival/assets/43911230/453aa60b-9aa8-495c-a132-d63e0fa6168e?width=1248&height=702" />
+</p>
+
+***
 
 # ● Как пользоваться конфигами
 
