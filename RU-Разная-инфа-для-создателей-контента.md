@@ -122,3 +122,6 @@ OpenLoader
 # ● Альтернативы Optifine.
 ■ https://github.com/LambdAurora/optifine_alternatives или https://lambdaurora.dev/optifine_alternatives/
 ■ Oculus 
+
+# ● Получить id предметов.
+■ 
