@@ -91,6 +91,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 - 1.16.5 - Food compatibility - "If you play a large modpack and need to quickly add food to your dragon's diet, this addon will help you quickly create the right text to add to the config file" (c) Claycorp - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f834425775620882432%252f882203507007029288)
 - 1.16.5 - Mohist servers - "fixes the problem for Mohist core that interferes with wings issue in End" (c) Contra - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f834425775620882432%252f853907150375616553)
 - 1.16.5 - Datapack for roar and purr (c) Rhaeloth - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f727053551641034853%252f888431700156227644)
+- 1.19.2 - Dragon Survival Compatibility (c) SiverDX - [Curseforge](https://www.curseforge.com/minecraft/mc-mods/dragon-survival-compatibility)
 
 ### ● - Resource Packs
 - NoCube's Dragons Survival Resource Pack (c) NoCube - [curseforge](https://www.curseforge.com/minecraft/texture-packs/nocubes-dragons-survival-resource-pack)
