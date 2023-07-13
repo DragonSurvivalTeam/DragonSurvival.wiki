@@ -94,6 +94,9 @@ WIP IN PROCESS
 ***
 
 <p align="center">
+  <img src="https://github.com/DragonSurvivalTeam/DragonSurvival/assets/43911230/89988ff9-a543-416a-9922-a70599975969?width=1000&height=602" />
+</p>
+<p align="center">
   <img src="https://github.com/DragonSurvivalTeam/DragonSurvival/assets/43911230/453aa60b-9aa8-495c-a132-d63e0fa6168e?width=1248&height=702" />
 </p>
 
