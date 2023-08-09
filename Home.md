@@ -71,7 +71,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 * **QQ (1327907782)** - for Chinese friends
 
-[Chinese Wiki](https://www.kancloud.cn/gairlading/dswiki-cn/3116437) - this wiki, but in Chinese. Thanks to Nancala Starry and Gairlading
+* [Chinese Wiki](https://www.kancloud.cn/gairlading/dswiki-cn/3116437) - this wiki, but in Chinese. Thanks to Nancala Starry and Gairlading
 
 ***
 
