@@ -113,6 +113,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 - Black Aures
 
 ■ **Programming**:
+- SiverDX
 - FirDragon
 - Alexiy Orlov
 - JackRaidenPH
