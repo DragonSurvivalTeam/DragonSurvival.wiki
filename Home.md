@@ -22,7 +22,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | No plans.  | VERY outdated.  | Fully playable and contains a minimum of bugs. Not supported. | Not planned.  | Basic Version. Recommended.  | Basic Version. Recommended. | No plans in the near future |
 
-■ **Warning to users:** never ask for porting for other versions from any developers and don't create drama. It's very annoying, honestly.
+■ **Warning to users:** never ask for porting for other versions/sites from any developers and don't create drama. It's very annoying, honestly.
 
 ■ Read the installation information [here](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update).
 
