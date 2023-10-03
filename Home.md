@@ -20,7 +20,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 ■ The mod is currently available for these Forge versions:
 | 1.14 and older | [1.15.х](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.15.2) | [1.16.х](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.16.5) | 1.17.х - 1.18.1 | [1.18.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.18.2) | [1.19.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.19.2) | 1.20.x + |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| No plans.  | It is not recommended to use this version. It is very outdated.  | Fully playable and contains a minimum of bugs. Not supported. | Not planned.  | Basic Version. Recommended.  | Basic Version. Recommended. | No plans in the near future |
+| No plans.  | VERY outdated.  | Fully playable and contains a minimum of bugs. Not supported. | Not planned.  | Basic Version. Recommended.  | Basic Version. Recommended. | No plans in the near future |
 
 ■ **Warning to users:** never ask for porting for other versions from any developers and don't create drama. It's very annoying, honestly.
 
