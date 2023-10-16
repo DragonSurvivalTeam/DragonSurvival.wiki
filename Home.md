@@ -2,6 +2,14 @@
 
 ■ **Important note:** What is written inside the game and in patchnotes takes precedence over what you find here. You can find the patch notes on Discord and in the version descriptions in CF.
 
+***
+
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1163407864728125440/2023-05-25_17.png?ex=653f7702&is=652d0202&hm=cfbf7f35581ab662ab9da71edad86a531970bb60b8d4e26958809ba698ccabd3&=&width=1295&height=685" />
+</p>
+
+***
+
 # ● About Dragon Survival
 
 _"I've always liked dragons and this wonderful game, but I've been playing alone and without modifications my whole life, until I accidentally came across this cultural phenomenon in 2020. I was fascinated by the amount of player-created content. There were so many mods created by them, many of which had to do with dragons. You could tame them, breed them, ride them, kill them, but in none of them could you BE a dragon. This really upset me. Being an artist very far from programming, modding and the minecraft community, I decided to take a risk and create my own mod. I had absolutely no knowledge or friends in this field. The only thing I had was a dream and the support of a community of dragon lovers. That's about how I became the developer of Dragon Survival. I hope that with time we'll solve all the old problems caused by inexperience, improve the graphical style and add everything we have planned."_
@@ -29,7 +37,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 ***
 
 <p align="center">
-  <img src="https://media.discordapp.net/attachments/615961261925990429/1064607706574504116/2021-07-17_16.png?width=1295&height=686" />
+  <img src="https://media.discordapp.net/attachments/615961261925990429/1163407489174356009/2023-07-10_21.56.53.png?width=1295&height=686" />
 </p>
 
 ***
