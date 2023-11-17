@@ -1,4 +1,4 @@
-■ **Dragon Survival** - is global modification for Minecraft about playable dragons. It does not add new mounts in Minecraft, you become a dragon yourself! If you want to, of course. This wiki will have general information about mod, developers and content. We have an [old wiki](https://dragons-survival.fandom.com), but it is extremely hard to fix and much of the information there is outdated. This github wiki will be relevant for **1.18.2**.
+■ **Dragon Survival** - is global modification for Minecraft about playable dragons. It does not add new mounts in Minecraft, you become a dragon yourself! If you want to, of course. This wiki will have general information about mod, developers and content. We have an [old wiki](https://dragons-survival.fandom.com), but it is extremely hard to fix and much of the information there is outdated. This github wiki will be relevant for **1.19.2**.
 
 ■ **Important note:** What is written inside the game and in patchnotes takes precedence over what you find here. You can find the patch notes on Discord and in the version descriptions in CF.
 
@@ -46,7 +46,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 * [Installation, Configure, Update](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update) - This is the very first and most important thing you should read! Do not neglect this article under any circumstances. 
 * [Becoming Dragon](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/2.-Becoming-Dragon) - For those who don't understand how to turn into a dragon.
 * [Customization](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization) - Creating skins and all other types of dragon customization.
-* [Dragon Species](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/4.-Dragon-Species)- All features of each dragon species and their diet
+* [Dragon Species](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/4.-Dragon-Species) - All features of each dragon species and their diet
 * [Dragon Features](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/5.-Dragon-Features) - What's the point of being a dragon? Pros and cons, how magic works, emotions, and other features
 * [Items](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/6.-Items) - Elder dragon parts, hearts, star bones, treasure, doors, and beacons
 * [Dragon Hunters](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/7.-Dragon-Hunters) - knights, princesses, princes, and other humans.
@@ -63,11 +63,11 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 # ● Links
 
-* [Patreon](https://www.patreon.com/blackaures) - a stable way of financial support in exchange for early access, videos, unique concepts and information you won't find anywhere else. All news is duplicated on the discord server for convenience. Since the developer lives in Russia the withdrawal of money is difficult, but still possible with the help of friends.
+* [Patreon](https://www.patreon.com/blackaures) - a stable way of financial support in exchange for early access, videos, unique concepts and information you won't find anywhere else that are posted in a private chat room on Discord.. All news is duplicated on the discord server for convenience. Since the developer lives in Russia the withdrawal of money is difficult, but still possible with the help of friends.
 
-* [Boosty](https://boosty.to/black_aures) - a platform for ordering a skin from the author and major financial support (100$). You can order a skin from the author of the mod and get a perpetual subscription without having to continue financial support. In discord you can see all the posts that are out there for patreon. Black Aures receives all financial support sent here.
+* [Boosty](https://boosty.to/black_aures) - Patreon alternative for monthly support, donations. This is where you can get a skin for especially generous donations (100$) + get a perpetual subscription without having to continue financial support. In discord you can see all the posts that are out there for patreon. Black Aures receives all financial support sent here.
 
-* [Сurseforge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival) - the only place where you can download mods and all updates. The author does not publish his mod anywhere else and is not responsible for viruses, which you can get on pirate sites. The same goes for any other mods.
+* [Сurseforge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival) - the **only** place where you can download mods and all updates. The author does not publish his mod anywhere else and is not responsible for viruses, which you can get on pirate sites. The same goes for any other mods.
 
 * [Discord Server](http://discord.gg/8SsB8ar) - the main place for communication. Here you can find servers to play together with other dragons and just chat. The author rarely shows up anywhere else. Please read the rules carefully and don't ask silly questions about verification.
 
@@ -121,6 +121,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 - Black Aures
 
 ■ **Programming**:
+- Black Aures
 - SiverDX
 - FirDragon
 - Alexiy Orlov
@@ -160,66 +161,66 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 ■ **"Migration to version [...]?"**
 
-* - No porting. No. Not at all. 
+* No porting. No. Not at all. 
 
 ■ **"Where are the mobile versions?"**
 
-* - It don't interest the author and are never planned. On very powerful devices you can try to run mobile Minecraft java with Forge, but it will be very unstable and we advise against it.
+* It don't interest the author and are never planned. On very powerful devices you can try to run mobile Minecraft java with Forge, but it will be very unstable and we advise against it.
 
 ■ **"What are you planning to add?"**
 
-* - Now the mod has gotten a release and I have no plans to expand the content. Absolutely everything I wanted has been added and now I want to focus on developing my own game. Dragon Survival will still receive updates, but don't expect anything global. Although maybe all of a sudden I'll get inspired and you'll get an unexpected amount of content ;)
+* Any major updates are always kept secret and I don't like to share that information.
 
 ■ **"What are you NOT planning to add?"**
 
-* - We have no plans to: increase the size of dragons, **new species**, make dragons like background monsters, free transformation from dragon to human, many weapons, change world generation, etc. I have a huge number of reasons not to do this, please stop writing with suggestions like this. You can change a lot of things in the configs.
+* We have no plans to: increase the size of dragons, **new species**, make dragons like background monsters, free transformation from dragon to human, many weapons, change world generation, etc. I have a huge number of reasons not to do this, please stop writing with suggestions like this. You can change a lot of things in the configs.
 
 ■ **"I have lots of ideas!"**
-* - The author has his own plan to work on a mod for a couple of years to come, and if your proposal is not fueled by own desire to work, with a high probability of this idea will not be implemented. We read all of your suggestions, but we very rarely respond to them. Even better if you implement your own ideas yourself, rather than shifting the work to others.
+* The author has her own plan to work on a mod for a couple of years to come, and if your proposal is not fueled by own desire to work, with a high probability of this idea will not be implemented. We read all of your suggestions, but we very rarely respond to them. Even better if you implement your own ideas yourself, rather than shifting the work to others.
 
 ■ **"Does the mod have compatibility with X mod?"**
-* - There is a very small list of mods that DS has a problem with. Most of the food and recipes have automatic compatibility, which the author prescribed himself. If any food does not work, write to us in discord with the full id of the item.
+* There is a very [small list of mods](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-incompatibility) that DS has a problem with. Most of the food and recipes have automatic compatibility, which the author prescribed himself. If any food does not work, write to us in discord with the full id of the item.
 
 ■ **"Where is firebreath and other magic?"**
-* - Update to the latest version of the mod or read about [how to use magic](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/4.-Dragon-Magic).
+* Update to the latest version of the mod or read about [how to use magic](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/4.-Dragon-Magic).
 
 ■ **"Some things seem silly to me. Why do items fly near to the dragon? Does that make sense?"**
-* - Yes, this mod is based on my lore, which was created a long time ago and is gradually being finalized. If you don't like something uses the configs.
+* Yes, this mod is based on my lore, which was created a long time ago and is gradually being finalized. If you don't like something uses the [configs](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-configuration).
 
 ■ **"How do I set up a mod? Where are settings?"**
-* - Each mod has a special file in which there are settings for the mod. How to remove the first-person model, how to make a dragon bigger, how to increase the chance of dust, return the player's nicknames, and so on? Just use a search inside the folder. More info here - [Start and Setting](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update)
+* Each mod has a special file in which there are settings for the mod. How to remove the first-person model, how to make a dragon bigger, how to increase the chance of dust, return the player's nicknames, and so on? Just use a search inside the folder. More info here - [Start and Setting](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update)
 
 ■ **"Why not make the dragon model bigger?"**
-* - I think that all big models in Minecraft look awful and unnatural. The whole gameplay is designed for the player to be 2 blocks tall and anything bigger than that breaks the game. The idea of having a huge model is fun until you try to survive with it yourself. Trust me, you won't like the results. But if you don't believe me, just use the [configs](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-configuration)!
+* I think that all big models in Minecraft look awful and unnatural. The whole gameplay is designed for the player to be 2 blocks tall and anything bigger than that breaks the game. The idea of having a huge model is fun until you try to survive with it yourself. Trust me, you won't like the results. But if you don't believe me, just use the [configs](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-configuration)!
 
 ■ **"I've found a bug and I'm ready to thoroughly describe it."**
-* - We would appreciate you to send logs, crash files and error descriptions to [issues](https://github.com/DragonSurvivalTeam/DragonSurvival/issues). Please do not forget to specify the version of the mod when this error occurs, single player or multiplayer, what version of forge and geckolib you have. Ideally, if you attach the file from the "crash" folder in .minecraft.
+* We would appreciate you to send logs, crash files and error descriptions to [issues](https://github.com/DragonSurvivalTeam/DragonSurvival/issues). Please do not forget to specify the version of the mod when this error occurs, single player or multiplayer, what version of forge and geckolib you have. Ideally, if you attach the file from the "crash" folder in .minecraft.
 
 ■ **"Do you have your own game server to play with other dragons?"**
-* - You can find many servers with DS in Discord [here](https://ptb.discord.com/channels/486465167572336641/921100297282158602), but there is no official server. It takes too much time and nerve.
+* You can find many servers with DS in Discord [here](https://ptb.discord.com/channels/486465167572336641/921100297282158602), but there is no official server. It takes too much time and nerve.
 
 ■ **"Are there any good modpacks?"**
-* - Use [official search on CF](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/relations/dependents) or [special site](https://www.modpackindex.com/modpack/finder?included_mods=23692). The official modpacks are: [Play as Dragon](https://www.curseforge.com/minecraft/modpacks/play-as-dragon) (1.18.2) and [Play as Dragon Gothic Edition](https://www.curseforge.com/minecraft/modpacks/play-as-dragon-gothic-edition) (1.19.2).
+* Use [official search on CF](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/relations/dependents) or [special site](https://www.modpackindex.com/modpack/finder?included_mods=23692). The official modpacks are: [Play as Dragon](https://www.curseforge.com/minecraft/modpacks/play-as-dragon) (1.18.2) and [Play as Dragon Gothic Edition](https://www.curseforge.com/minecraft/modpacks/play-as-dragon-gothic-edition) (1.19.2). Gothic Edition in main modpack.
 
 ■ **"Why don't you add the ability to turn from dragon to human all the time without losing progress?"**
-* - The answer is simple: DS is a **mod about being a dragon, not a human!** If you don't like it, use configs - saveGrowthStage and saveAllAbilities. But how can you call yourself a dragon after that?
+* The answer is simple: DS is a **mod about being a dragon, not a human!** If you don't like it, use configs - saveGrowthStage and saveAllAbilities. But how can you call yourself a dragon after that?
 
 ■ **"Why are there so few dragon? Where are wyverns, serpents, hydras?"**
 
-* A lot of work - little profit. It's complicated and doesn't make much sense. 
+* Lost somewhere, but maybe will be added. 
 
 ■ **"New dragon species?"**
 
 * Absolutely NO. The mod is planned strictly for 3 species and it was never planned to expand.
 
 ■ **"I don't like the textures/models/animations"**
-* Create your own resource pack. [Instructions](https://google.gik-team.com/?q=how+to+make+texture+packs+for+minecraft).
+* Create your own resource pack. [Instructions](https://www.google.ru/search?q=how+to+make+texture+packs+for+minecraft).
 
 ■ **"I want to create my own skin. Where can I download a model for skins and does it cost any money?"**
-* Check the attached message at [▸faq](https://ptb.discord.com/channels/486465167572336641/835881371783397406/1008660464143716423) in discord. Uploading your skins to our library is completely free, as long as you create the texture yourself rather than asking the mod author to draw it for you. The library currently contains approximately 500+ skins that players have made themselves. Be sure to read all the [articles](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization#-skins) about creating skins so you can speed up your work and avoid making common mistakes. If you want, you can buy a skin from the author on [Boosty](https://boosty.to/black_aures) and she will draw you any at your request (100$+).
+* Check the attached message at [▸faq](https://ptb.discord.com/channels/486465167572336641/835881371783397406/1008660464143716423) in discord. Uploading your skins to our library is completely free, as long as you create the texture yourself rather than asking the mod author to draw it for you. The library currently contains approximately 500+ skins that players have made themselves. Be sure to read all the [articles](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization#-skins) about creating skins so you can speed up your work and avoid making common mistakes. If you don't want to draw the skin yourself, you can get the skin for a $100 donation on [Boosty](https://boosty.to/black_aures).
 
 ■ **"Will the magical predators return?"**
-* - Alas, I will most likely cancel this content.
+* Alas, I will most likely cancel this content.
 
 ■ **"Why does the mod have a different name in different places?"**
 * Originally the name of the mod was called "Dragons Survival", but over time we realized that it is difficult to use a name that contains 's . At a vote in discord it was decided to rename the mod to "Dragon Survival", but many things can no longer be renamed, so you can meet different variants of spelling. In general, both options are correct.
@@ -233,7 +234,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 1. If you can not find information on the Wiki (or there is no wiki) go to the discord server of this mod and use the keyword search in all chats. For example, you need to know something about flying, write in the search words "wing" or "fly". There is a 98% chance someone already had a similar question to yours and it has an answer. Personally, I've used this method many times and have gotten information dozens of times faster than when you ask and wait for an answer yourself. This applies to absolutely any game.
 
 ■ **"Where is Aternos?"**
-* Please stop asking about Aternos and other hosts. I have nothing against them having my mod, but they are asking for permission to distribute the mod to all sites, not just their own. I don't want to do that. Ask them questions, not me.
+* Please stop asking about Aternos and other hosts!!! I have nothing against them having my mod, but they are asking for permission to distribute the mod to all sites, not just their own. I don't want to do that! Ask them questions, not me! * _angry noises_ *
 
 ■ **"Why isn't the mod on [...] site/launcher/host?"**
 * The author publishes his mod ONLY on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival). We also allowed our Chinese colleagues to [upload](https://www.mcmod.cn/class/3838.html) the mod to their site because they don't have access to CF. If you find our mod anywhere else, know that it's a pirated version. We are not responsible for any viruses you find there and we get no benefit from uploading to any resources and will never do so. When you visit CurseForge, all authors get a small percentage of the advertising this site shows. It's not much at all (about 50$ a year), but either way it gives all of us a little more support and a chance to get noticed. Please don't use pirate sites. It only benefits the scammers.
