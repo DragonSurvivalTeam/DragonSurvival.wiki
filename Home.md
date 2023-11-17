@@ -16,14 +16,14 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 ***
 
-■ The owner and main developer is **BlackAures**. This mod was created with great attention to detail. I'm a huge dragon fan and I put as much effort into making this mod as close to perfect as possible. We all love dragons and are willing to do a lot to make our dream come true - to play as a real dragon in Minecraft. We are all adults and develop in our own free time. The DS owner realized his own dream of creating a mod with dragons and most of the content is created just to realize that dream, not to make money or to please the community. We have our own unique atmosphere here, which is unlike most other mods.
+■ The owner and main developer is **BlackAures**. This mod was created with great attention to detail. I'm a huge dragon fan and I put as much effort into making this mod as close to perfect as possible. We all love dragons and are willing to do a lot to make our dream come true - to play as a real dragon in Minecraft. We are all adults and develop in our own free time. The DS owner realized his own dream of creating a mod with dragons and most of the content is created just to realize that dream, not to make money or to please the community. When I have enough community funding - I create updates and modpacks. When I don't have enough money - sorry, guys, but I need to pay for food and an apartment. We have our own unique atmosphere here, which is unlike most other mods.
 
 ■ The main modification language supported by the developers: **English** an **Russian**. The other translations are done by fans and may be not complete.
 
 # ● Versions
 
 * **[Forge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival?__cf_chl_tk=odXUvsVrxH16D4.05UYvzBG8fNLRiZpYfg81xnrxNhA-1673416710-0-gaNycGzND-U)** - only version we use and plan to stay here
-* **Fabric** - we had planned this porting, but alas, the plans did not come to fruition.
+* **Fabric** - no.
 
 ■ The mod is currently available for these Forge versions:
 | 1.14 and older | [1.15.х](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.15.2) | [1.16.х](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.16.5) | 1.17.х - 1.18.1 | [1.18.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.18.2) | [1.19.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.19.2) | 1.20.x + |
@@ -69,15 +69,13 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 * [Сurseforge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival) - the **only** place where you can download mods and all updates. The author does not publish his mod anywhere else and is not responsible for viruses, which you can get on pirate sites. The same goes for any other mods.
 
-* [Discord Server](http://discord.gg/8SsB8ar) - the main place for communication. Here you can find servers to play together with other dragons and just chat. The author rarely shows up anywhere else. Please read the rules carefully and don't ask silly questions about verification.
+* [Discord Server](http://discord.gg/8SsB8ar) - the main place for communication. Here you can find servers to play together with other dragons and just chat. The author rarely shows up anywhere else. Please read the rules carefully.
 
 * [Youtube](https://www.youtube.com/channel/UCasTlG0nSSQPPvk4mrmoWLw) - There are rarely any videos from the author about the art and the creation of the DS. Not a good place for your suggestions. Comments rarely get a response.
 
 * [Github](https://github.com/DragonSurvivalTeam/DragonSurvival) - is where programmers live, and this is the best place to send descriptions of your bugs. Do not use GitHub as a place for suggestions.
 
-* [Twitter](https://twitter.com/BlackAures) - there are very rarely new posts, but the developer reposts if someone mentions their account.
-
-* **QQ (1327907782)** - for Chinese friends
+* [Twitter](https://twitter.com/BlackAures) - there are **very rarely new posts**.
 
 * [Chinese Wiki](https://www.kancloud.cn/gairlading/dswiki-cn/3116437) - this wiki, but in Chinese. Thanks to Nancala Starry and Gairlading
 
