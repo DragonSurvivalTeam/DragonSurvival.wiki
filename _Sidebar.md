@@ -1,4 +1,4 @@
-# [Dragon Survival Wiki][home]
+# [Dragon Survival Wiki](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki)
 * [About Dragon Survival](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki#-about-dragon-survival)
 * [Versions](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki#-versions)
 * [Important articles](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki#-important-articles)
