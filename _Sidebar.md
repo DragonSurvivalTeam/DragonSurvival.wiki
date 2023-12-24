@@ -35,6 +35,7 @@
 * - [Rules for making skins](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization#---rules-for-making-skins)
 * - [Tips for making skins](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization#---tips-for-making-skins)
 * - [Glowing skins](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization#---glowing-skins)
+* - [Skin testing](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization#---skin-testing)
 * - [Skin loading system](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization#---skin-loading-system)
 * - [Skin does not appear!](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization#---skin-does-not-appear)
 * - [Deleting or rename a skin.](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization#---deleting-or-rename-a-skin)
