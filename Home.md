@@ -1,4 +1,4 @@
-■ **Dragon Survival** - is global modification for Minecraft about playable dragons. It does not add new mounts in Minecraft, you become a dragon yourself! If you want to, of course. This wiki will have general information about mod, developers and content. We have an [old wiki](https://dragons-survival.fandom.com), but it is extremely hard to fix and much of the information there is outdated. This github wiki will be relevant for **1.19.2**.
+■ **Dragon Survival** - is global modification for Minecraft about playable dragons. It does not add new mounts in Minecraft, you become a dragon yourself! If you want to, of course. This wiki will have general information about mod, developers and content. This github wiki will be relevant for **1.19.2**.
 
 ■ **Important note:** What is written inside the game and in patchnotes takes precedence over what you find here. You can find the patch notes on Discord and in the version descriptions in CF.
 
@@ -16,7 +16,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 ***
 
-■ The owner and main developer is **BlackAures**. This mod was created with great attention to detail. I'm a huge dragon fan and I put as much effort into making this mod as close to perfect as possible. We all love dragons and are willing to do a lot to make our dream come true - to play as a real dragon in Minecraft. We are all adults and develop in our own free time. The DS owner realized his own dream of creating a mod with dragons and most of the content is created just to realize that dream, not to make money or to please the community. When I have enough community funding - I create updates and modpacks. When I don't have enough money - sorry, guys, but I need to pay for food and an apartment. We have our own unique atmosphere here, which is unlike most other mods.
+■ The owner and main developer is **BlackAures**. This mod was created with great attention to detail. Huge number of wonderful people and dragons helping me in development. We all love dragons and are willing to do a lot to make our dream come true - to play as a real dragon in Minecraft. We are all adults and develop in our own free time. The DS owner realized his own dream of creating a mod with dragons and most of the content is created just to realize that dream, not to make money. When I have enough community funding - I create DS updates and modpacks. When I don't have enough money - sorry, guys, but I need to pay for food and an apartment. We have our own unique atmosphere here, which is unlike most other mods.
 
 ■ The main modification language supported by the developers: **English** an **Russian**. The other translations are done by fans and may be not complete.
 
@@ -63,7 +63,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 
 # ● Links
 
-* [Patreon](https://www.patreon.com/blackaures) - a stable way of financial support in exchange for early access, videos, unique concepts and information you won't find anywhere else that are posted in a private chat room on Discord.. All news is duplicated on the discord server for convenience. Since the developer lives in Russia the withdrawal of money is difficult, but still possible with the help of friends.
+* [Patreon](https://www.patreon.com/blackaures) - a stable way of financial support in exchange for early access, videos, unique concepts and information you won't find anywhere else that are posted in a private chat room on Discord. Since the developer lives in Russia the withdrawal of money is difficult, but still possible with the help of friends.
 
 * [Boosty](https://boosty.to/black_aures) - Patreon alternative for monthly support, donations. This is where you can get a skin for especially generous donations (100$) + get a perpetual subscription without having to continue financial support. In discord you can see all the posts that are out there for patreon. Black Aures receives all financial support sent here.
 
@@ -92,10 +92,10 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 ■ Black Aures keeps up to date and regularly updates the [Play as Dragon 1.18.2](https://www.curseforge.com/minecraft/modpacks/play-as-dragon) and [Play as Dragon Gothic Edition 1.19.2](https://www.curseforge.com/minecraft/modpacks/play-as-dragon-gothic-edition) modpacks. Other modpacks can be found [here](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/relations/dependents) and [here](https://www.modpackindex.com/modpack/finder?included_mods=23692).
 
 ### ● - Servers
-■ The developers do not have an official server, but you can find a huge number of servers in the chat **#✎minecraft_servers** or leave your invitation there. [Discord](http://discord.gg/8SsB8ar).
+■ You can find a huge number of servers in the chat **#✎minecraft_servers** or leave your invitation there. [Discord](http://discord.gg/8SsB8ar).
 
 ### ● - Addons
-- 1.16.5 / 1.18.2 - The Dragon Says - "Simple" small mod to allow players to play Ender Dragon roar, Cat Purr, Cat Hiss and Wolf Growl on demand by using a keybind" (c) Claycorp - [curseforge](https://www.curseforge.com/minecraft/mc-mods/the-dragon-says)
+- 1.16.5 / 1.18.2 - The Dragon Says - Simple small mod to allow players to play Ender Dragon roar, Cat Purr, Cat Hiss and Wolf Growl on demand by using a keybind" (c) Claycorp - [curseforge](https://www.curseforge.com/minecraft/mc-mods/the-dragon-says)
 - 1.16.5 - Food compatibility - "If you play a large modpack and need to quickly add food to your dragon's diet, this addon will help you quickly create the right text to add to the config file" (c) Claycorp - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f834425775620882432%252f882203507007029288)
 - 1.16.5 - Mohist servers - "fixes the problem for Mohist core that interferes with wings issue in End" (c) Contra - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f834425775620882432%252f853907150375616553)
 - 1.16.5 - Datapack for roar and purr (c) Rhaeloth - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f727053551641034853%252f888431700156227644)
