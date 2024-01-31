@@ -88,20 +88,27 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 ***
 
 # ● Other content
-### ● - Modpacks
-■ Black Aures keeps up to date and regularly updates the [Play as Dragon 1.18.2](https://www.curseforge.com/minecraft/modpacks/play-as-dragon) and [Play as Dragon Gothic Edition 1.19.2](https://www.curseforge.com/minecraft/modpacks/play-as-dragon-gothic-edition) modpacks. Other modpacks can be found [here](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/relations/dependents) and [here](https://www.modpackindex.com/modpack/finder?included_mods=23692).
+## ● - Modpacks
 
-### ● - Servers
+| Official Modpacks | Version | Status | Description | 
+| ------------- | ------------- | ------------- | ------------- |
+| [Play as Dragon](https://www.curseforge.com/minecraft/modpacks/play-as-dragon) | 1.18.2 | Fully playable. Not supported. | The main goal is be a dragon and explore the harsh world. Your wings will not save you from many arrows and every cave can become your grave. Only the strongest and most agile dragons can survive in this world. The modpack is not hardcore if you think outside the box and allocate your dragon's strength properly. Only true dragons can pass this way. If you are human, you don't belong here.|
+| [Play as Dragon Gothic Edition](https://www.curseforge.com/minecraft/modpacks/play-as-dragon-gothic-edition) | 1.19.2 | Fully playable. Supported. | It combines the creativity of Minecraft with the sternness of Gothic. You will be greeted by a variety of cruel animals on surface, and undeads will be lurking underground. Get ready for an interesting and long adventure! No wings at start.|
+| [Play as Dragon Comfort Edition](https://www.curseforge.com/minecraft/modpacks/play-as-dragon-comfort-edition) | 1.19.2 | Fully playable. Supported. | Is a very light modpack for those who do not like hardcore, read quests and experience difficulties in survival. A good basis for playing in survival mode without unexpected encounters with monsters at night. Dragons also have all debuffs disabled.|
+
+■ Other modpacks can be found [here](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/relations/dependents) and [here](https://www.modpackindex.com/modpack/finder?included_mods=23692).
+
+## ● - Servers
 ■ You can find a huge number of servers in the chat **#✎minecraft_servers** or leave your invitation there. [Discord](http://discord.gg/8SsB8ar).
 
-### ● - Addons
+## ● - Addons
 - 1.16.5 / 1.18.2 - The Dragon Says - Simple small mod to allow players to play Ender Dragon roar, Cat Purr, Cat Hiss and Wolf Growl on demand by using a keybind" (c) Claycorp - [curseforge](https://www.curseforge.com/minecraft/mc-mods/the-dragon-says)
 - 1.16.5 - Food compatibility - "If you play a large modpack and need to quickly add food to your dragon's diet, this addon will help you quickly create the right text to add to the config file" (c) Claycorp - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f834425775620882432%252f882203507007029288)
 - 1.16.5 - Mohist servers - "fixes the problem for Mohist core that interferes with wings issue in End" (c) Contra - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f834425775620882432%252f853907150375616553)
 - 1.16.5 - Datapack for roar and purr (c) Rhaeloth - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f727053551641034853%252f888431700156227644)
 - 1.19.2 - Dragon Survival Compatibility (c) SiverDX - [Curseforge](https://www.curseforge.com/minecraft/mc-mods/dragon-survival-compatibility)
 
-### ● - Resource Packs
+## ● - Resource Packs
 - NoCube's Dragons Survival Resource Pack (c) NoCube - [curseforge](https://www.curseforge.com/minecraft/texture-packs/nocubes-dragons-survival-resource-pack)
 - Emissive Dragon Survival (с) xxanvici - [curseforge](https://www.curseforge.com/minecraft/texture-packs/emissive-dragon-survival)
 - Dark gui for DS (c) Black Aures - [curseforge](https://www.curseforge.com/minecraft/texture-packs/dragon-dark-gui)
