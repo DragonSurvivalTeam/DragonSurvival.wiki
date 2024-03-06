@@ -5,7 +5,7 @@
 ***
 
 <p align="center">
-  <img src="https://media.discordapp.net/attachments/615961261925990429/1163407864728125440/2023-05-25_17.png?ex=653f7702&is=652d0202&hm=cfbf7f35581ab662ab9da71edad86a531970bb60b8d4e26958809ba698ccabd3&=&width=1295&height=685" />
+  <img src="https://github.com/BlackAures1/image_lib/blob/main/wiki_main/2023-05-25_17.png?raw=true?ex=653f7702&is=652d0202&hm=cfbf7f35581ab662ab9da71edad86a531970bb60b8d4e26958809ba698ccabd3&=&width=1295&height=685" />
 </p>
 
 ***
@@ -37,7 +37,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 ***
 
 <p align="center">
-  <img src="https://media.discordapp.net/attachments/615961261925990429/1163407489174356009/2023-07-10_21.56.53.png?width=1295&height=686" />
+  <img src="https://github.com/BlackAures1/image_lib/blob/main/wiki_main/2022-07-17_12.png?raw=true?width=1295&height=686" />
 </p>
 
 ***
@@ -56,7 +56,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 ***
 
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/615961261925990429/1117065259946082434/2023-06-04_08.28.49.png?width=1295&height=686" />
+  <img src="https://github.com/BlackAures1/image_lib/blob/main/wiki_main/2023-07-10_21.56.53.png?raw=true?width=1295&height=686" />
 </p>
 
 ***
@@ -82,7 +82,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 ***
 
 <p align="center">
-  <img src="https://media.discordapp.net/attachments/615961261925990429/1062203571208192141/2022-0vayav8-12_21.png?width=1257&height=676" />
+  <img src="https://github.com/BlackAures1/image_lib/blob/main/wiki_main/2023-06-04_08.28.49.png?raw=true?width=1257&height=676" />
 </p>
 
 ***
@@ -117,7 +117,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 ***
 
 <p align="center">
-  <img src="https://media.discordapp.net/attachments/727051598798389249/1037874855921582080/dragon_armor_demo.png?width=1440&height=552" />
+  <img src="https://github.com/BlackAures1/image_lib/blob/main/wiki_main/dragon_armor_demo.png?raw=true?width=1440&height=552" />
 </p>
 
 ***
@@ -158,7 +158,7 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 ***
 
 <p align="center">
-  <img src="https://media.discordapp.net/attachments/615961261925990429/1088171794244063283/2022-07-17_12.png?width=1276&height=676" />
+  <img src="https://github.com/BlackAures1/image_lib/blob/main/wiki_main/2022-07-17_12.png?raw=true?width=1276&height=676" />
 </p>
 
 ***
