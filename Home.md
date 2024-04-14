@@ -30,14 +30,14 @@ _"I've always liked dragons and this wonderful game, but I've been playing alone
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | No plans.  | VERY outdated.  | Fully playable. Not supported. | Not planned.  | Fully playable. Minimum support.  | Basic Version. Recommended. | Beta |
 
-■ **Warning to users:** never ask for porting for other versions/sites from any developers and don't create drama. It's very annoying, honestly.
+■ **Warning to users:** never ask for porting for other versions/sites from any developers and don't create drama. It's very annoying, honestly. Whenever you write about porting to anyone, always keep in mind that you're depriving yourself of new content in this mod.
 
 ■ Read the installation information [here](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update).
 
 ***
 
 <p align="center">
-  <img src="https://github.com/BlackAures1/image_lib/blob/main/wiki_main/2022-07-17_12.png?raw=true?width=1295&height=686" />
+  <img src="https://cdn.discordapp.com/attachments/727053551641034853/1229166907312181368/NewCanvas1213123123.png?ex=662eb1e3&is=661c3ce3&hm=2259a324a754717af2319c4ba09e7bef295acdb303e9299183c46366d8fc2575&" />
 </p>
 
 ***
