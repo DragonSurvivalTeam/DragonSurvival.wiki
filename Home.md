@@ -47,7 +47,7 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 ***
 
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/727053551641034853/1229166907312181368/NewCanvas1213123123.png?ex=662eb1e3&is=661c3ce3&hm=2259a324a754717af2319c4ba09e7bef295acdb303e9299183c46366d8fc2575&" />
+  <img src="https://github.com/DragonSurvivalTeam/DragonSurvival/assets/43911230/ccefcdc2-cf90-4de4-b4ae-22853ce3df05" />
 </p>
 
 ***
