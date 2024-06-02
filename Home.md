@@ -207,14 +207,11 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 ■ **"Where is firebreath and other magic?"**
 * Update to the actual version of the mod or read about [how to use magic](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/4.-Dragon-Magic).
 
-■ **"Some things seem silly to me. Why do items fly near to the dragon? Does that make sense?"**
-* Yes, this mod is based on my lore, which was created a long time ago and is gradually being finalized. If you don't like something uses the [configs](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-configuration).
-
 ■ **"How do I set up a mod? Where are settings?"**
 * Most mods has a special file in which there are settings. How to remove the first-person model, how to make a dragon bigger, how to increase the chance of dust, return the player's nicknames, and so on? Just use a search inside the folder. More info here - [Start and Setting](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update)
 
 ■ **"Why not make the dragon model bigger?"**
-* I think that all big models in Minecraft look awful and unnatural. The whole gameplay is designed for the player to be 2 blocks tall and anything bigger than that breaks the game. The idea of having a huge model is fun until you try to survive with it yourself. Trust me, you won't like the results. But if you don't believe me, just use the [configs](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-configuration)!
+* I think that all big models in Minecraft look awful and unnatural. The whole gameplay is designed for the player to be 2 blocks tall and anything bigger than that breaks the game. The idea of having a huge model is fun until you try to survive with it yourself. Trust me, you won't like the results. But if you don't believe me, just use the [configs](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-configuration)! Big dragons have their own interesting features and bonuses in the configs.
 
 ■ **"I've found a bug and I'm ready to thoroughly describe it."**
 * We would appreciate you to send logs, crash files and error descriptions to [issues](https://github.com/DragonSurvivalTeam/DragonSurvival/issues). Please do not forget to specify the version of the mod when this error occurs, single player or multiplayer, what version of forge and geckolib you have. Ideally, if you attach the file from the "crash" or "log" folder in .minecraft.
@@ -230,7 +227,7 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 
 ■ **"Why are there so few dragon? Where are wyverns, serpents, hydras?"**
 
-* Lost somewhere. 
+* Lost somewhere. Maybe on new versions?
 
 ■ **"New dragon species?"**
 
@@ -246,7 +243,7 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 * Alas, I will most likely cancel this content.
 
 ■ **"Why does the mod have a different name in different places?"**
-* Originally the name of the mod was called "Dragons Survival", but over time we realized that it is difficult to use a name that contains 's . At a vote in discord it was decided to rename the mod to "Dragon Survival", but many things can no longer be renamed, so you can meet different variants of spelling. In general, both options are correct. Play as dragon is the name of a MODPACK, not a MOD. Please do not confuse these two different projects.
+* Originally the name of the mod was called "Dragons Survival", but over time we realized that it is difficult to use a name that contains 's . At a vote in discord it was decided to rename the mod to "Dragon Survival", but many things can no longer be renamed, so you can meet different variants of spelling. In general, both options are correct. Play as dragon is the name of a MODPACK, not a MOD. Please do not confuse these two different projects. Because when you ask your DS question and call it Play As Dragon, you're almost guaranteed to get the wrong answer, as DS settings are often very different in modpack and clean version.
 
 ■ **"How do I look for information about mods?"**
 * First of all, check carefully what you can't find inside the game. There's a good chance it was right under your nose. There is nothing wrong if you ask about it, but it is better to look for the information yourself. No matter what exactly you're looking for or what mod it's related to, it's best to resort to this search tactic before asking for something:
@@ -261,6 +258,16 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 
 ■ **"Why isn't the mod on [...] site/launcher/host?"**
 * The author publishes his mod ONLY on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival). I also allowed our Chinese colleagues to [upload](https://www.mcmod.cn/class/3838.html) the mod to their site because they don't have access to CF. If you find our mod anywhere else, know that it's a pirated version. We are not responsible for any viruses you find there and we get no benefit from uploading to any resources and will never do so. When you visit CurseForge, all authors get a small percentage of the advertising this site shows. It's not much at all (about 20$ per month), but either way it gives all of us a little more support and a chance to get noticed. Please don't use pirate sites. It only benefits the scammers.
+
+***
+
+# ● Lore FAQ
+
+■ **"Some things seem silly to me. Why do items fly near to the dragon? Does that make sense?"**
+* Yes, this mod is based on my [lore](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/4.-Dragon-Species), which was created a long time ago and is gradually being finalized. If you don't like something uses the [configs](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-configuration).
+
+■ **"Is eating dragons from other mods (like EndDelight) cannibalism?"**
+* No, as they are completely different and dissimilar organisms. All dragons in the mod came from mixing an element with humans. Eating other Dragon Survival dragons and humans would be considered cannibalism.
 
 ***
 
