@@ -124,6 +124,7 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 - 1.16.5 - Mohist servers - "fixes the problem for Mohist core that interferes with wings issue in End" (c) Contra - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f834425775620882432%252f853907150375616553)
 - 1.16.5 - Datapack for roar and purr (c) Rhaeloth - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f727053551641034853%252f888431700156227644)
 - 1.19.2 - Dragon Survival Compatibility (c) SiverDX - [Curseforge](https://www.curseforge.com/minecraft/mc-mods/dragon-survival-compatibility)
+- 1.19.2/1.20 - Additional Dragons (c) Psither - [Curseforge](https://www.curseforge.com/minecraft/mc-mods/additional-dragons)
 
 ## ● - Resource Packs
 - NoCube's Dragons Survival Resource Pack (c) NoCube - [curseforge](https://www.curseforge.com/minecraft/texture-packs/nocubes-dragons-survival-resource-pack)
