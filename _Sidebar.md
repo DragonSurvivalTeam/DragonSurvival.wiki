@@ -19,7 +19,7 @@
 * [Configuration](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-configuration)
 * - [1.16.5](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#--1165-1)
 * - [1.18.2 - 1.20.1](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#--1182-1201)
-* - [1.21+](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#--1182-121)
+* - [1.21+](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#--121-1)
 * [Update](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-update)
 * [Moving appearance between saves](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-moving-appearance-between-saves)
 * [Linux compatibility](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-linux-compatibility)
