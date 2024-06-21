@@ -32,9 +32,9 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 | [1.16.х](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.16.5) | Fully playable. Not supported. Compared to newer versions, is outdated. | Forge |
 | 1.17.х| Not planned. | - |
 | [1.18.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.18.2) | Fully playable. Minimum support. | Forge |
-| [1.19.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.19.2) | **RECOMMENDED**. Considering the new versions started the drama, this version is likely to be a staple for a long time to come. Even assuming that 1.20+ exists. | Forge |
-| [1.20.1](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.20.1) | **Alpha** Neoforge. May not contain exciting new updates that are in 1.19.2 | NeoForge |
-| 1.20.2+ | Not planned. But if you personally want to do the porting, welcome. Write to me in private messages. | - |
+| [1.19.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.19.2) | **RECOMMENDED**. Stable and playable. | Forge |
+| [1.20.1](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.20.1) | Playable, but you'll get tired of the Neoforge/Forge drama when making a modpack. | NeoForge |
+| 1.21. | There's a version on patreon. After polishing it will be available in the public domain. | NeoForge |
 
 * **[Forge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival?__cf_chl_tk=odXUvsVrxH16D4.05UYvzBG8fNLRiZpYfg81xnrxNhA-1673416710-0-gaNycGzND-U)** - only version we use and plan to stay here.
 * **Neoforge** - Given the drama on the new MC versions (1.20+), my programmers preferred to make new versions of the mod for this modloader, but that's also the reason why I'm not interested in new versions. I don't like drama that gets in the way of working on modpacks and playing the game.
@@ -144,9 +144,10 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 - Black Aures
 
 ■ **Programming**:
+- Psither
+- Seelder
 - Black Aures
 - SiverDX
-- Psither
 - FirDragon
 - Alexiy Orlov
 - JackRaidenPH
@@ -172,6 +173,8 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 - Hebrew - yuvalyly
 - Ukrainian - GridExpert/ Veo
 - Korean - Loa
+- Estonian - Aist_the_dragon_corruptor
+
 
 ***
 
