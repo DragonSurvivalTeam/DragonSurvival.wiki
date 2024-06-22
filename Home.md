@@ -165,7 +165,7 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 ■ **Localization**:
 - Chinese - Gairlading/ Ice flare-dragon ice/ Bei_kui
 - French - Shaenarys/ mol resa (Sundra)/ Zalec
-- Spanish - naanahstnil
+- Spanish - Aist_the_dragon_corruptor
 - Russian - Black Aures
 - English - Black Aures/ Contra
 - Polish - Blu'
@@ -173,7 +173,6 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 - Hebrew - yuvalyly
 - Ukrainian - GridExpert/ Veo
 - Korean - Loa
-- Estonian - Aist_the_dragon_corruptor
 
 
 ***
