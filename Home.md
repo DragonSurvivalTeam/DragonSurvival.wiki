@@ -160,7 +160,8 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 - Nocube
 
 ■ **Additional Animation**:
-- Ais The Quiet
+- Ais The Quiet (
+https://hipolink.me/aistheveryquiet)
 
 ■ **Localization**:
 - Chinese - Gairlading/ Ice flare-dragon ice/ Bei_kui
