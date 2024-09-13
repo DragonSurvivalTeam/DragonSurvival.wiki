@@ -1,6 +1,6 @@
 WIP IN PROCESS
 
-■ Большая часть статьи перекочевала на Pikabu, так что можете идти cуда: https://pikabu.ru/story/dlinnopost_kak_vkatitsya_v_minecraft_s_modami_obyichnomu_yuzeru_i_ne_posedet_11359071
+■ Дополнение к этой статье: https://pikabu.ru/story/dlinnopost_kak_vkatitsya_v_minecraft_s_modami_obyichnomu_yuzeru_i_ne_posedet_11359071
 
 ■ За долгое время разработки модов и модпаков, а также ведения сервера, у меня накопилось большое  количество информации, которой я хотела бы  поделиться  с вами. Найти её было крайне сложно и, надеюсь, данный материал поможет вам совершенствоваться. Будет разобрана только Java версия Майнкрафта.
 
