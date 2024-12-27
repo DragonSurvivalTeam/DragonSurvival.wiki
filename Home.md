@@ -25,13 +25,13 @@
 | [1.20.1](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.20.1) | Playable, but you'll get tired of the Neoforge/Forge drama when making a modpack. | NeoForge |
 | 1.21. | There's a version on patreon. After polishing it will be available in the public domain. | NeoForge |
 
-* **[Forge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival?__cf_chl_tk=odXUvsVrxH16D4.05UYvzBG8fNLRiZpYfg81xnrxNhA-1673416710-0-gaNycGzND-U)** - only version we use and plan to stay here.
+* **[Forge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival?__cf_chl_tk=odXUvsVrxH16D4.05UYvzBG8fNLRiZpYfg81xnrxNhA-1673416710-0-gaNycGzND-U)** - version we use beforge 1.20.1.
 * **Neoforge** - Given the drama on the new MC versions (1.20+), my programmers preferred to make new versions of the mod for this modloader, but that's also the reason why I'm not interested in new versions. I don't like drama that gets in the way of working on modpacks and playing the game.
-* **Fabric** - No. I don't like the division of the community into a huge number of modloaders, so I'd rather stay on Forge.
+* **Fabric** - No. I don't like the division of the community into a huge number of modloaders, so I'd rather stay on Forge/Neoforge.
 
-■ **Warning to users:** never ask for porting for other versions/sites from any developers and don't create drama. It's very annoying, honestly. Whenever you write about porting to anyone, always keep in mind that you're depriving yourself of new content in this mod.
+■ **Warning to users:** never ask for porting for other versions/sites from any developers and don't create drama. Whenever you write about porting to anyone, always keep in mind that you're depriving yourself of new content in this mod.
 
-■ The main modification language supported by the developers: **English** an **Russian**. The other translations are done by fans and may be not complete.
+■ The main modification language supported by the developers: **English** and **Russian**. The other translations are done by fans and may be not complete.
 
 ***
 
@@ -62,21 +62,21 @@
 
 # ● Links
 
-* [Patreon](https://www.patreon.com/blackaures) - a stable way of financial support in exchange for early access, videos, unique concepts and information you won't find anywhere else that are posted in a private chat room on Discord. The role is given automatically by the bot if you have linked your discord. Since the developer lives in Russia the withdrawal of money is difficult, but still possible with the help of friends.
+* [Patreon](https://www.patreon.com/blackaures) - you can financially support the project here. After donating or subscribing, you can get unique information, early access, videos and participate in voting via private Discord Chat. The role is given automatically by the bot if you have linked your discord in Patreon. If you have any problems, email me!
 
-* [Boosty](https://boosty.to/black_aures) - Patreon alternative for monthly support, donations. This is where you can get a skin for especially generous donations (100$) + get a perpetual subscription without having to continue financial support. In discord you can see all the posts that are out there for patreon. Black Aures receives all financial support sent here. The role is given automatically by the bot if you have linked your discord.
+* [Сurseforge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival) - the **only** place where you can download mods and all updates.
 
-* [Сurseforge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival) - the **only** place where you can download mods and all updates. The author does not publish his mod anywhere else and is not responsible for viruses, which you can get on pirate sites. The same goes for any other mods. Also don't ask me to upload my mod to other sites. I'M NOT INTERESTED IN THAT! Stop asking!
-
-* [Discord Server](http://discord.gg/8SsB8ar) - the main place for communication. Here you can find servers to play together with other dragons and just chat. The author rarely shows up anywhere else. Please read the rules carefully.
+* [Discord Server](http://discord.gg/8SsB8ar) - the main place for communication. Here you can find servers to play together with other dragons and just chat. The author often replies here and is always willing to help solve your problem. Please read the rules carefully.
 
 * [Youtube](https://www.youtube.com/channel/UCasTlG0nSSQPPvk4mrmoWLw) - There are rarely any videos from the author about the art and the creation of the DS. Not a good place for your suggestions. Comments rarely get a response.
 
 * [Github](https://github.com/DragonSurvivalTeam/DragonSurvival) - is where programmers live, and this is the best place to send descriptions of your bugs. Do not use GitHub as a place for suggestions.
 
-* [Twitter](https://twitter.com/BlackAures) - there are **very rarely new posts**.
+* [Twitter](https://twitter.com/BlackAures) - I lost the password to this place a long time ago.
 
 * [Chinese Wiki](https://www.kancloud.cn/gairlading/dswiki-cn/3116437) - this wiki, but in Chinese. Thanks to Nancala Starry and Gairlading
+
+* [Boosty](https://boosty.to/black_aures) - old Patreon alternative for monthly support, donations. Unused now.
 
 ***
 
@@ -97,7 +97,7 @@
 | [Play as Dragon Gothic Edition](https://www.curseforge.com/minecraft/modpacks/play-as-dragon-gothic-edition) | 1.19.2 | Fully playable. Supported. | A much more complex modpack for those who want to test themselves. I personally don't consider this modpack hardcore, but considering the number of complaints apparently it is a hardcore modpack. It combines the creativity of Minecraft with the sternness of Gothic. You will be greeted by a variety of cruel animals on surface, and undeads will be lurking underground. Get ready for an interesting and long adventure! No wings at start :) |
 | [Play as Dragon Comfort Edition](https://www.curseforge.com/minecraft/modpacks/play-as-dragon-comfort-edition) | 1.19.2 | Fully playable. Supported. | A simplified modpack for all ages. Is a very light modpack for those who do not like hardcore, read quests and experience difficulties in survival. A good basis for playing in survival mode without unexpected encounters with monsters at night. Dragons also have all debuffs disabled.|
 
-■ You DO NOT have to play the official modpacks to enjoy Dragon Survival! You are not restricted from creating your own modpacks! Especially if you don't like my modpacks.
+■ You DO NOT have to play the official modpacks to enjoy **Dragon Survival**! You are not restricted from creating your own modpacks! Especially if you don't like my modpacks. Don't torture yourself playing modpacks you don't like.
 
 ■ Other unofficial modpacks can be found [here](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/relations/dependents) and [here](https://www.modpackindex.com/modpack/finder?included_mods=23692).
 
@@ -106,7 +106,7 @@
 
 ## ● - Addons
 
-■ Addons are add-ons to the Java Minecraft mods. Not to be confused with Bedrock addons (mods)!
+■ Addons = add-ons to the Java Minecraft mods. Not to be confused with Bedrock addons (=mods)!
 
 - 1.16.5 / 1.18.2 - The Dragon Says - Simple small mod to allow players to play Ender Dragon roar, Cat Purr, Cat Hiss and Wolf Growl on demand by using a keybind" (c) Claycorp - [curseforge](https://www.curseforge.com/minecraft/mc-mods/the-dragon-says)
 - 1.16.5 - Food compatibility - "If you play a large modpack and need to quickly add food to your dragon's diet, this addon will help you quickly create the right text to add to the config file" (c) Claycorp - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f834425775620882432%252f882203507007029288)
