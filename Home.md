@@ -10,17 +10,6 @@
 
 ***
 
-# ● About Dragon Survival and Black Aures
-
-_■ I've always liked dragons and this wonderful game, but I've been playing alone and without modifications my whole life, until I accidentally came across this cultural phenomenon in 2020. I was fascinated by the amount of player-created content. There were so many mods created by them, many of which had to do with dragons. You could tame them, breed them, ride them, kill them, but in none of them could you BE a dragon. This really upset me. Being an artist very far from programming, modding and the minecraft community, I decided to take a risk and create my own mod. I had absolutely no knowledge or friends in this field. The only thing I had was a dream and the support of a community of dragon lovers. We have our own unique atmosphere here, which is unlike most other mods. It's been years, but I'm still actively working on the mod and I really like what we've got. Thanks a lot to all those who care about this mod as much as I do :3_
-
-***
-
-■ The owner and main developer is **BlackAures**. I have a lot of people helping me on my difficult path, their list is below. We are all adults and do modding in our free time. Sometimes updates are pouring out of the horn of plenty, and sometimes there can be a lull for a few months. In addition to the Dragon Survival mod, I also develop Play as Dragon modpacks. Please do not confuse these two projects. They are in no way related and you are not obliged to play Dragon Survival only on these modpacks. Sometimes I participate in other projects, mostly with Nocube or making small texture packs.
-
-■ My main job is drawing dragons. I am an artist and have little to do with programming. When I first started making mods, I decided it was best to focus on what I do best - making models, textures and animations, as well as just managing the project. Communicating with users, writing wikis, making additional content and so on. Because of this, I had to spend a huge amount of money to pay programmers. I won't tell you exactly how much, but it was at least **,000**. Not including my own work. It's probably a lot more than that now, but at some point I just stopped keeping track of money. I also still try to offer financial incentives to those who write code for free and on their own initiative. For this I use the money that mod fans send to Boosty/Patreon.
-
-
 # ● Versions
 
 ■ The mod is currently available for these versions:
@@ -139,6 +128,16 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 </p>
 
 ***
+# ● About Dragon Survival
+
+_■ I've always liked dragons and this wonderful game, but I've been playing alone and without modifications my whole life, until I accidentally came across this cultural phenomenon in 2020. I was fascinated by the amount of player-created content. There were so many mods created by them, many of which had to do with dragons. You could tame them, breed them, ride them, kill them, but in none of them could you BE a dragon. This really upset me. Being an artist very far from programming, modding and the minecraft community, I decided to take a risk and create my own mod. I had absolutely no knowledge or friends in this field. The only thing I had was a dream and the support of a community of dragon lovers. We have our own unique atmosphere here, which is unlike most other mods. It's been years, but I'm still actively working on the mod and I really like what we've got. I found a lot of good people along the way who helped make the mod much better than it was._
+
+***
+
+■ The owner and main developer is **BlackAures**. I have a lot of people helping me on my difficult path, their list is below. We are all adults and do modding in our free time. Sometimes updates are pouring out of the horn of plenty, and sometimes there can be a lull for a few months. In addition to the Dragon Survival mod, I also develop Play as Dragon modpacks. Please do not confuse these two projects. They are in no way related and you are not obliged to play Dragon Survival only on these modpacks. Sometimes I participate in [other projects](https://www.curseforge.com/members/blackauresart/projects), mostly with Nocube or making small texture packs.
+
+■ My main job is drawing dragons. I am an artist and have little to do with programming. When I first started making mods, I decided it was best to focus on what I do best - making models, textures and animations, as well as just managing the project. Communicating with users, writing wikis, making additional content and so on. Because of this, I had to spend a huge amount of money to pay programmers. I won't tell you exactly how much, but it was at least **,000**. Not including my own work. It's probably a lot more than that now, but at some point I just stopped keeping track of money. I also still try to offer financial incentives to those who write code for free and on their own initiative. For this I use the money that mod fans send to Patreon.
+
 
 ■ **Owner and Art Lead**:
 - Black Aures
@@ -146,8 +145,8 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 ■ **Programming**:
 - Psither
 - Seelder
-- Black Aures
 - SiverDX
+- Black Aures
 - FirDragon
 - Alexiy Orlov
 - JackRaidenPH
@@ -160,8 +159,7 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 - Nocube
 
 ■ **Additional Animation**:
-- Ais The Quiet (
-https://hipolink.me/aistheveryquiet)
+- Ais The Quiet (https://hipolink.me/aistheveryquiet)
 
 ■ **Localization**:
 - Chinese - Gairlading/ Ice flare-dragon ice/ Bei_kui
@@ -194,19 +192,22 @@ https://hipolink.me/aistheveryquiet)
 
 * It don't interest the author and are never planned. On very powerful devices you can try to run mobile Minecraft java with Forge, but it will be very unstable and we advise against it.
 
+■ **"Dragon Survival and Play as Dragon are the same thing?"**
+■ No, don't confuse these two different projects. [Dragon Survival](https://www.curseforge.com/minecraft/mc-mods/dragons-survival) is a separate mod about playable dragons. [Play as Dragon](https://www.curseforge.com/minecraft/modpacks/play-as-dragon) is a series of modpacks based on Dragon Survival.
+
 ■ **"What are you planning to add?"**
 
 * Any major updates are always kept secret and I don't like to share that information.
 
 ■ **"What are you NOT planning to add?"**
 
-* We have no plans to: increase the size of dragons, new species, make dragons like background monsters, free transformation from dragon to human, many weapons, change world generation, etc. I have a huge number of reasons not to do this, please stop writing with suggestions like this. You can change a lot of things in the configs.
+* We have no plans to: make dragons like background monsters, free transformation from dragon to human, many weapons, etc. I have a huge number of reasons not to do this. You can change a lot of things in the configs.
 
 ■ **"I have lots of ideas!"**
 * The author has her own plan to work on a mod for a couple of years to come, and if your proposal is not fueled by own desire to work, with a high probability of this idea will not be implemented. I read all of your suggestions, but I very rarely respond to them. Even better if you implement your own ideas yourself, rather than shifting the work to others.
 
 ■ **"Does the mod have compatibility with X mod?"**
-* There is a very [small list of mods](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-incompatibility) that DS has a problem with. We never make incompatibility on purpose, on the contrary I am always happy for my mod to work with any other mods. Most of the food and recipes have automatic compatibility, which I prescribed myself. If any food does not work, write to me in discord with the full id of the item.
+* There is a very [small list of mods](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-incompatibility) that DS has a problem with. We never make incompatibility on purpose, on the contrary I am always happy for my mod to work with any other mods. Most of the food and recipes have automatic compatibility, which I prescribed myself. If any food does not work, write to me in discord with the full `id` of the item.
 
 ■ **"Where is firebreath and other magic?"**
 * Update to the actual version of the mod or read about [how to use magic](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/4.-Dragon-Magic).
@@ -235,13 +236,13 @@ https://hipolink.me/aistheveryquiet)
 
 ■ **"New dragon species?"**
 
-* Absolutely NO. The mod is planned strictly for 3 species and it was never planned to expand.
+* The mod is planned strictly for 3 species and it was never planned to expand. BUT. We've worked hard to make it possible for you to add new species yourself. So just take it into your own hands.
 
 ■ **"I don't like the textures/models/animations"**
 * Create your own resource pack. [Instructions](https://www.google.ru/search?q=how+to+make+texture+packs+for+minecraft).
 
 ■ **"I want to create my own skin. Where can I download a model for skins and does it cost any money?"**
-* Uploading your skins to our library is completely free, as long as you create the texture yourself rather than asking the mod author to draw it for you. The library currently contains approximately 2000+ skins that players have made themselves. Be sure to read all the [articles](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization#-skins) about creating skins so you can speed up your work and avoid making common mistakes. If you don't want to draw the skin yourself, you can get the skin for a $100 donation on [Boosty](https://boosty.to/black_aures). Better email me before you pay!
+* Uploading your skins to our library is completely free, as long as you create the texture yourself rather than asking the mod author to draw it for you. The library currently contains approximately 2000+ skins that players have made themselves. Be sure to read all the [articles](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization#-skins) about creating skins so you can speed up your work and avoid making common mistakes. If you don't want to draw the skin yourself, you can order the skin for a $100. Better email me before you pay!
 
 ■ **"Will the magical predators return?"**
 * Alas, I will most likely cancel this content.
