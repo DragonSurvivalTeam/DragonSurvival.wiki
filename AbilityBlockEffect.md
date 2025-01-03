@@ -1,6 +1,6 @@
 # Description
 
-An AbilityEntityEffect is an effect from an ability that is applied to a specific block. Each effect applies to one block at a time, determined by the [AbilityTargeting](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/AbilityTargeting).
+An AbilityBlockEffect is an effect from an ability that is applied to a specific block. Each effect applies to one block at a time, determined by the [AbilityTargeting](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/AbilityTargeting).
 
 # Parents
 
