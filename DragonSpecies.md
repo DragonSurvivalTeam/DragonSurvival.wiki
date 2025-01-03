@@ -28,14 +28,14 @@ This object references the following objects
 # Schema
 ```
 {
-  "starting_size": number,                    // [Optional] || The starting size of the dragon species. If empty, then use the minimum size of the smallest stage.
-  "custom_stage_progression": [string],       // [Optional] || The dragon stage progression for this species. If empty, then use all default stages.
-  "bodies": [string],                         // [Optional]  || A list of dragon body types that are allowed for this species. If empty, then use all default body types.
-  "abilities": [string],                      // [Optional]  || A list of abilities for the dragon species.
-  "penalties": [string],                      // [Optional]  || A list of penalties for the dragon species.
-  "modifiers": [object],                      // [Optional]  || A list of modifiers for the dragon species.
-  "diet": [object],                           // [Optional]  || The dietary information for the dragon species.
-  "misc_resources": object                    // [Optional]  || Miscellaneous textures related to the dragon species.
+  "starting_size": number,                           // [Optional] || The starting size of the dragon species. If empty, then use the minimum size of the smallest stage.
+  "custom_stage_progression": [DragonStage],         // [Optional] || The dragon stage progression for this species. If empty, then use all default stages.
+  "bodies": [DragonBody],                            // [Optional]  || A list of dragon body types that are allowed for this species. If empty, then use all default body types.
+  "abilities": [DragonAbility],                      // [Optional]  || A list of abilities for the dragon species.
+  "penalties": [DragonPenalty],                      // [Optional]  || A list of penalties for the dragon species.
+  "modifiers": [Modifier],                           // [Optional]  || A list of modifiers for the dragon species.
+  "diet": [DietEntry],                               // [Optional]  || The dietary information for the dragon species.
+  "misc_resources": [MiscDragonTextures] object      // [Optional]  || Miscellaneous textures related to the dragon species.
 }
 ```
 
