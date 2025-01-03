@@ -65,3 +65,33 @@ The TargetDirection for a projectile effect is the direction in which a projecti
     "speed": [LevelBasedValue]                 // [Mandatory] || The speed at which the projectile is fired.
 }
 ```
+## Summon Entity
+Summons a weighted list of entities, and applies a list of attributes to them.
+### AttributeScale
+A list of attributes to scale by the scaling value.
+#### Schema
+```
+{
+    "attributes": [Attribute]    // [Mandatory] || List of attributes to scale.
+    "scale": [LevelBasedValue]   // [Mandatory] || The amount to scale by.
+}
+```
+### Schema
+```
+{
+    "entities": [SimpleWeightedRandomList of Entities]       // [Mandatory] || The entities to summon.
+    "id": [ResourceLocation]                                 // [Mandatory] || The ID to tag the summoned entities with.
+    "max_summons": [LevelBasedValue]                         // [Mandatory] || The max number of entities that can be summoned by this ability.
+    "duration": [LevelBasedValue]                            // [Optional]  || How long the summoned entities stay before disappearing. Defaults to infinite duration (-1).
+    "attribute_scales": [AttributeScale]                     // [Optional]  || The attributes to scale on the summoned entities.
+    "should_set_allied": [bool]                              // [Optional]  || Whether the summoned entities are allied or not. Defaults to true.
+}
+```
+## Damage Modification
+Grants a list of [damage modification](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Damage-Modification) to the entity.
+###
+```
+{
+     "modifications": [DamageModification]         // [Mandatory] || 
+}
+```
