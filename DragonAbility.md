@@ -19,10 +19,9 @@ Dragon abilities are part of the data pack directory structure, highlighted belo
 This object references the following objects
 1. Activation
 2. UpgradeType
-3. DragonAbility
-4. LootItemCondition
-5. ActionContainer
-6. LevelBasedResource
+3. LootItemCondition
+4. ActionContainer
+5. LevelBasedResource
 
 # Schema
 ```
