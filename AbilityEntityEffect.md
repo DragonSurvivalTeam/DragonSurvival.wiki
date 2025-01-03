@@ -89,9 +89,79 @@ A list of attributes to scale by the scaling value.
 ```
 ## Damage Modification
 Grants a list of [damage modification](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Damage-Modification) to the entity.
-###
+### Schema
 ```
 {
      "modifications": [DamageModification]         // [Mandatory] || The damage modifications to apply to the entity.
+}
+```
+## Breath Particles
+Spawns breath particles from the caster. This only works with self targeting.
+### Schema
+```
+{
+    "spread": [number]                      // [Mandatory] || The spread of the breath particles.
+    "speed_per_size": [number]              // [Mandatory] || The increase in speed based on the dragon's size.
+    "main_particle": [ParticleOption]       // [Mandatory] || The main particle for the breath effect.
+    "secondary_particle": [ParticleOption]  // [Mandatory] || The secondary particle for the breath effect.
+}
+```
+## Ignite
+Ignites the entity.
+### Schema
+```
+{
+    "ignite_ticks": [LevelBasedValue]       // [Mandatory] || Amount of ticks to ignite the entity for.
+}
+```
+## Harvest Bouns
+Grants a list of [harvest bonuses](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Harvest-Bonus) to the entity.
+### Schema
+```
+{
+    "bonuses": [HarvestBonus]     // [Mandatory] || The harvest bonuses to apply.
+}
+```
+## On Attack
+Makes the entity apply a potion effect on attacks. Defined by [PotionData](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/PotionData).
+### Schema
+```
+{
+    "potion": [PotionData]       // [Mandatory] || The potion effects to apply.
+}
+```
+## Spin Or Flight
+Grants the spin or flight ability to the given entity.
+### Schema
+```
+{
+    "flight_level": [number]       // [Mandatory] || The level at which flight is unlocked.
+    "spin_level": [number]         // [Mandatory] || The level at which the spin ability is unlocked.
+    "swim_spin_fluid": [FluidType] // [Mandatory] || What fluids are valid to spin in if the spin ability is unlocked.
+}
+```
+## Item Conversion
+Converts item entities that meet a predicate into a random list of other items.
+### ItemConversionData
+An entry to represent a conversion of items that meet a predicate into a random list of other items. Uses an [ItemPredicate](https://minecraft.wiki/w/Argument_types#minecraft:item_predicate).
+#### Schema
+```
+    "item_predicate": [ItemPredicate]                 // [Mandatory] || The item predicate to convert from.
+    "items_to": [SimpleWeightedRandomList of Items]   // [Mandatory] || The items to convert to.
+```
+### Schema
+```
+{
+    "item_conversions": [ItemConversionData]      // [Mandatory] || The conversions to try to apply.
+    "probability": [LevelBasedValue]              // [Mandatory] || The probability of a conversion being attempted.
+}
+```
+## Swim
+Grants the ability to swim in a specific fluid, and specifies the maximum oxygen in said fluid.
+### Schema
+```
+{
+    "max_oxygen": [LevelBasedValue]        // [Mandatory] || The maximum oxygen in the given fluid.
+    "fluid_type": [FluidType]              // [Mandatory] || The fluid type to be able to swim in.
 }
 ```
