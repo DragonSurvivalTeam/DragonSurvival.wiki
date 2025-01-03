@@ -47,7 +47,7 @@ The sound for an activation includes the various sound effects that play during 
 
 It is important to understand the distinction between when an ability is charging versus when an ability is actually being cast; the start sound plays when the ability is actually cast (e.g when a fireball is shot or fire breath starts coming out), but the charging sound plays while the ability is charging (before any of those example effects begin happening).
 
-All of these entries use [SoundEvents](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/SoundEvent) 
+All of these entries use [SoundEvents](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/SoundEvent).
 
 ## Schema
 ```
