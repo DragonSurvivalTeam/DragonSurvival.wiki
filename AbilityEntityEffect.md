@@ -31,7 +31,7 @@ The key for this type is `"modifier"`
 }
 ```
 ## Potion
-Applies a list of mob effects as determined by [PotionData](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/PotionData) to the entity.
+Applies a list of [mob effects](https://minecraft.wiki/w/Effect) as determined by [PotionData](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/PotionData) to the entity.
 
 The key for this type is `"potion"`
 ### Schema
