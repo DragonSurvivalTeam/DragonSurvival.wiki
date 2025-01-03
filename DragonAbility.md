@@ -19,7 +19,7 @@ Dragon abilities are part of the data pack directory structure, highlighted belo
 This object references the following objects
 1. Activation
 2. UpgradeType
-3. [Predicate](https://minecraft.wiki/w/Predicate)
+3. [Predicate](https://minecraft.wiki/w/Predicate) (mod specific predicates [here](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Special-Predicates))
 4. ActionContainer
 5. LevelBasedResource
 
