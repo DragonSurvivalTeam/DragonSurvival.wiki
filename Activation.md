@@ -42,7 +42,7 @@ There are two types: `"ticking"` and `"reserved"`.
 
 A `"ticking"` mana cost is a cost that is paid each tick while the ability is being channeled, if the ability's activation type is `"active_channeled"`.
 
-A `"reserved"` mana cost is the amount that your max mana is reduced by if the ability is active (but not necessarily being cast or channeled). This can be used on any activation type.
+A `"reserved"` mana cost is the amount that your max mana is reduced by if the ability is active (but not necessarily being cast or channeled). This can only be used for a passive activation type.
 
 ## Schema
 ```
