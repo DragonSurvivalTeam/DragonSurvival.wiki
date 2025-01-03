@@ -17,11 +17,11 @@ Dragon abilities are part of the data pack directory structure, highlighted belo
 
 # Dependencies
 This object references the following objects
-1. Activation
-2. UpgradeType
+1. [Activation](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Activation)
+2. [UpgradeType](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/UpgradeType)
 3. [Predicate](https://minecraft.wiki/w/Predicate) (mod specific predicates [here](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Special-Predicates))
-4. ActionContainer
-5. LevelBasedResource
+4. [ActionContainer](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/ActionContainer)
+5. [LevelBasedResource](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/LevelBasedResource)
 
 # Schema
 ```
