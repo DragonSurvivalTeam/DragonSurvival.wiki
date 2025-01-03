@@ -1,5 +1,5 @@
 # Description
-A dragon species defines all aspects of a dragon. It is the most important object when authoring content for Dragon Survival.
+A dragon ability defines the characteristics of a single ability. This includes its activation (how do you use it), the way it is upgraded, and the various game actions that occur when it is active.
 
 # Location
 Dragon abilities are part of the data pack directory structure, highlighted below:
