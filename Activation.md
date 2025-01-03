@@ -11,7 +11,7 @@ This object references the following objects
 2. [LevelBasedValue](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/LevelBasedValue)
 3. [ManaCost](https://minecraft.wiki/w/Activation/#manacost)
 4. [Sound](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Activation/#sound)
-5. [Animations](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Activation/#animations)
+5. [Animations](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Activation/#animation)
 
 # Schema
 ```
