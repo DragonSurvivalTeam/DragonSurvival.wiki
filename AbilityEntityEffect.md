@@ -40,3 +40,28 @@ The key for this type is `"potion"`
     "potion": [PotionData] // [Mandatory] || The potion data to apply.
 }
 ```
+## Projectile
+Summons a custom projectile with its own properties. This is the most complex ability effect, and for this reason [Projectiles](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Projectile) have their own registry entries.
+### TargetDirection
+The TargetDirection for a projectile effect is the direction in which a projectile is fired. There are a few options:
+```
+"towards_entity"    // Fire the projectile towards the targeted entity, from the caster of the ability
+"looking_at"        // Fire the projectile in the direction the entity is looking.
+"down"
+"up"
+"north"
+"south"
+"west"
+"east"
+```
+
+### Schema
+```
+{
+    "projectile_data": [Projectile]            // [Mandatory] || The projectile to fire.
+    "target_direction": [TargetDirection]      // [Mandatory] || Which way the projectile is fired.
+    "number_of_projectiles": [LevelBasedValue] // [Mandatory] || How many projectiles are fired.
+    "projectile_spread": [LevelBasedValue]     // [Optional]  || The projectile spread. Defaults to 0.
+    "speed": [LevelBasedValue]                 // [Mandatory] || The speed at which the projectile is fired.
+}
+```
