@@ -1,0 +1,40 @@
+# Description
+A dragon species defines all aspects of a dragon. It is the most important object when authoring content for Dragon Survival.
+
+# Location
+Dragon abilities are part of the data pack directory structure, highlighted below:
+<div>
+  <pre>
+<img src="https://github.com/DragonSurvivalTeam/DragonSurvival/blob/data_driven/.github/wiki_icons/archive.png" width="20"> datapack name.zip
+├── <img src="https://github.com/DragonSurvivalTeam/DragonSurvival/blob/data_driven/.github/wiki_icons/file.png" width="20"> pack.mcmeta
+├── <img src="https://minecraft.wiki/images/thumb/File_directory.png/16px-File_directory.png?8a409" width="20"> data
+    ├── <img src="https://minecraft.wiki/images/thumb/File_directory.png/16px-File_directory.png?8a409" width="20"> <i>namespace</i>
+       ├── <img src="https://github.com/DragonSurvivalTeam/DragonSurvival/blob/data_driven/.github/wiki_icons/file_directory.png" width="20"> dragonsurvival
+          ├── <img src="https://github.com/DragonSurvivalTeam/DragonSurvival/blob/data_driven/.github/wiki_icons/file_directory.png" width="20"> <b>dragon_abilities</b>
+              ├── <img src="https://github.com/DragonSurvivalTeam/DragonSurvival/blob/data_driven/.github/wiki_icons/file.png" width="20"> &lt;name&gt;.json
+  </pre>
+</div>
+
+# Dependencies
+This object references the following objects
+1. Activation
+2. UpgradeType
+3. DragonAbility
+4. LootItemCondition
+5. ActionContainer
+6. LevelBasedResource
+
+# Schema
+```
+{
+  "activation": [Activation],                    // [Mandatory] || How the ability is activated.
+  "upgrade": [UpgradeType],                      // [Optional]  || The way this ability is upgraded. If empty, it is always at level 1.
+  "usage_blocked": [LootItemCondition],          // [Optional]  || The conditions under which the ability does not activate.
+  "actions": [ActionContainer],                  // [Optional]  || The actions that this ability does.
+  "icon": [LevelBasedResource],                  // [Mandatory] || A list of icons for the ability per level.
+}
+```
+
+
+
+
