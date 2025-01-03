@@ -35,7 +35,7 @@ This object references the following objects
   "penalties": [DragonPenalty],                      // [Optional]  || A list of penalties for the dragon species.
   "modifiers": [Modifier],                           // [Optional]  || A list of modifiers for the dragon species.
   "diet": [DietEntry],                               // [Optional]  || The dietary information for the dragon species.
-  "misc_resources": [MiscDragonTextures] object      // [Optional]  || Miscellaneous textures related to the dragon species.
+  "misc_resources": [MiscDragonTextures]             // [Optional]  || Miscellaneous textures related to the dragon species.
 }
 ```
 
