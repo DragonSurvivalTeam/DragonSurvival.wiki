@@ -26,6 +26,6 @@ dragonsurvival:treasure_metal_hit
 ```
 {
   "sound_id": [ResourceLocation],  // [Mandatory] || The resource location pointing to a sound file.
-  "range": [number],               // [Optional]  || The fixed range of the sound. If omitted, the sound will have a variable range.
+  "range": [number]                // [Optional]  || The fixed range of the sound. If omitted, the sound will have a variable range.
 }
 ```
