@@ -92,6 +92,6 @@ Grants a list of [damage modification](https://github.com/DragonSurvivalTeam/Dra
 ###
 ```
 {
-     "modifications": [DamageModification]         // [Mandatory] || 
+     "modifications": [DamageModification]         // [Mandatory] || The damage modifications to apply to the entity.
 }
 ```
