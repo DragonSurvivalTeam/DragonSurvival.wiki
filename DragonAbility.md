@@ -15,6 +15,10 @@ Dragon abilities are part of the data pack directory structure, highlighted belo
   </pre>
 </div>
 
+# Parents
+This object is used by the following objects
+1. [DragonSpecies](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonSpecies)
+
 # Dependencies
 This object references the following objects
 1. [Activation](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Activation)
