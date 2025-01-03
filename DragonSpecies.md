@@ -17,13 +17,13 @@ Dragon species are part of the data pack directory structure, highlighted below:
 
 # Dependencies
 This object references the following objects
-1. DragonStage
-2. DragonBody
-3. DragonAbility
-4. DragonPenalty
-5. Modifier
-6. DietEntry
-7. MiscDragonTexture
+1. [DragonStage](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonStage)
+2. [DragonBody](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonBody)
+3. [DragonAbility](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonAbility)
+4. [DragonPenalty](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonPenalty)
+5. [Modifier](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Modifier)
+6. [DietEntry](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DietEntry)
+7. [MiscDragonTexture](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/MiscDragonTexture)
 
 # Schema
 ```
