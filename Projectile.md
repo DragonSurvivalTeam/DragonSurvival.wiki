@@ -14,3 +14,12 @@ Projectiles are part of the data pack directory structure, highlighted below:
               ├── <img src="https://github.com/DragonSurvivalTeam/DragonSurvival/blob/data_driven/.github/wiki_icons/file.png" width="20"> &lt;name&gt;.json
   </pre>
 </div>
+
+# Schema
+```
+{
+    "name": [ResourceLocation]                                                 // [Mandatory] || Name of the projectile.
+    "specific_projectile_data" [Either GenericBallData or GenericArrowData]    // [Mandatory] || Specific projectile data.
+    // TODO
+}
+```
