@@ -12,8 +12,8 @@ This object is used by the following objects:
 
 The object references the following objects:
 
-1. AbilityEntityEffect
-2. AbilityBlockEffect
+1. [AbilityEntityEffect](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/AbilityEntityEffect)
+2. [AbilityBlockEffect](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/AbilityBlockEffect)
 3. [Predicate](https://minecraft.wiki/w/Predicate) (mod specific predicates [here](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Special-Predicates))
 
 # Schema
