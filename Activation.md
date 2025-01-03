@@ -9,9 +9,9 @@ This object is used by the following objects
 This object references the following objects
 1. [ActivationType](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Activation/#activationtype)
 2. [LevelBasedValue](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/LevelBasedValue)
-3. [ManaCost](https://minecraft.wiki/w/Activation)
-4. [Sound](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Activation)
-5. [Animations](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Activation)
+3. [ManaCost](https://minecraft.wiki/w/Activation/#manacost)
+4. [Sound](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Activation/#sound)
+5. [Animations](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Activation/#animations)
 
 # Schema
 ```
