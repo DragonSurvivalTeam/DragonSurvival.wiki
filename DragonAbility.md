@@ -19,7 +19,7 @@ Dragon abilities are part of the data pack directory structure, highlighted belo
 This object references the following objects
 1. Activation
 2. UpgradeType
-3. LootItemCondition
+3. Predicate[https://minecraft.wiki/w/Predicate]
 4. ActionContainer
 5. LevelBasedResource
 
@@ -28,7 +28,7 @@ This object references the following objects
 {
   "activation": [Activation],                    // [Mandatory] || How the ability is activated.
   "upgrade": [UpgradeType],                      // [Optional]  || The way this ability is upgraded. If empty, it is always at level 1.
-  "usage_blocked": [LootItemCondition],          // [Optional]  || The conditions under which the ability does not activate.
+  "usage_blocked": [Predicate],                  // [Optional]  || The conditions under which the ability does not activate.
   "actions": [ActionContainer],                  // [Optional]  || The actions that this ability does.
   "icon": [LevelBasedResource],                  // [Mandatory] || A list of icons for the ability per level.
 }
