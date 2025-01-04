@@ -2,7 +2,7 @@
 A dragon penalty is a debuff for being a certain dragon species. This incldues things like vulnerability to water, fear of darkness, needing to drink water to survive, etc...
 
 # Location
-Dragon species are part of the data pack directory structure, highlighted below:
+Dragon penalties are part of the data pack directory structure, highlighted below:
 <div>
   <pre>
 <img src="https://github.com/DragonSurvivalTeam/DragonSurvival/blob/data_driven/.github/wiki_icons/archive.png" width="20"> datapack name.zip
