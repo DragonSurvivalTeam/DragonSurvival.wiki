@@ -3,7 +3,7 @@
 A dragon body represents the data for a dragon body type. It determines the visual look of the dragon (including the option for custom emotes, animations, and even models), as well as a few gameplay properties.
 
 # Location
-Dragon species are part of the data pack directory structure, highlighted below:
+Dragon bodies are part of the data pack directory structure, highlighted below:
 <div>
   <pre>
 <img src="https://github.com/DragonSurvivalTeam/DragonSurvival/blob/data_driven/.github/wiki_icons/archive.png" width="20"> datapack name.zip
