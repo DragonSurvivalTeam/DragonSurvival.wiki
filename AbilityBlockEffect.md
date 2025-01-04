@@ -42,6 +42,8 @@ The data to convert a block based on a predicate into a weighted list of other b
 ```
 ## Summon Entity
 Summons a weighted list of entities, and applies a list of attributes to them.
+
+The key for this type is `"summon_entity"`
 ### AttributeScale
 A list of attributes to scale by the scaling value.
 #### Schema
@@ -64,6 +66,8 @@ A list of attributes to scale by the scaling value.
 ```
 ## Fire
 Lights the block on fire.
+
+The key for this type is `"fire"`
 ### Schema
 ```
 {
@@ -71,7 +75,9 @@ Lights the block on fire.
 }
 ```
 ## Area Cloud
-Makes an area cloud on the ground on top of the targeted block. (These are spawned from lingering potions in vanilla). Uses [PotionData](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/PotionData)
+Makes an area cloud on the ground on top of the targeted block. (These are spawned from lingering potions in vanilla). Uses [PotionData](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/PotionData).
+
+The key for this type is `"area_cloud"`
 ### Schema
 ```
 {
@@ -83,6 +89,8 @@ Makes an area cloud on the ground on top of the targeted block. (These are spawn
 ```
 ## Block Break
 Breaks the a block if it matches a certain [BlockPredicate](https://minecraft.wiki/w/Template:Nbt_inherit/block_predicate).
+
+The key for this type is `"block_break"`
 ### Schema
 ```
 {
