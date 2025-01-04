@@ -42,6 +42,8 @@ The key for this type is `"potion"`
 ```
 ## Projectile
 Summons a custom projectile with its own properties. This is the most complex ability effect, and for this reason [Projectiles](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Projectile) have their own registry entries.
+
+The key for this type is `"projectile"`.
 ### TargetDirection
 The TargetDirection for a projectile effect is the direction in which a projectile is fired. There are a few options:
 ```
@@ -67,6 +69,8 @@ The TargetDirection for a projectile effect is the direction in which a projecti
 ```
 ## Summon Entity
 Summons a weighted list of entities, and applies a list of attributes to them.
+
+The key for this type is `"summon_entity"`.
 ### AttributeScale
 A list of attributes to scale by the scaling value.
 #### Schema
@@ -89,6 +93,8 @@ A list of attributes to scale by the scaling value.
 ```
 ## Damage Modification
 Grants a list of [damage modification](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Damage-Modification) to the entity.
+
+The key for this type is `"damage_modification"`.
 ### Schema
 ```
 {
@@ -108,14 +114,18 @@ Spawns breath particles from the caster. This only works with self targeting.
 ```
 ## Ignite
 Ignites the entity.
+
+The key for this type is `"ignite"`.
 ### Schema
 ```
 {
     "ignite_ticks": [LevelBasedValue]       // [Mandatory] || Amount of ticks to ignite the entity for.
 }
 ```
-## Harvest Bouns
+## Harvest Bonus
 Grants a list of [harvest bonuses](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Harvest-Bonus) to the entity.
+
+The key for this type is `"harvest_bonus"`.
 ### Schema
 ```
 {
@@ -124,6 +134,8 @@ Grants a list of [harvest bonuses](https://github.com/DragonSurvivalTeam/DragonS
 ```
 ## On Attack
 Makes the entity apply a potion effect on attacks. Defined by [PotionData](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/PotionData).
+
+The key for this type is `"on_attack"`.
 ### Schema
 ```
 {
@@ -132,6 +144,8 @@ Makes the entity apply a potion effect on attacks. Defined by [PotionData](https
 ```
 ## Spin Or Flight
 Grants the spin or flight ability to the given entity.
+
+The key for this type is `"spin_or_flight"`.
 ### Schema
 ```
 {
@@ -142,6 +156,8 @@ Grants the spin or flight ability to the given entity.
 ```
 ## Item Conversion
 Converts item entities that meet a predicate into a random list of other items.
+
+The key for this type is `"item_conversion"`.
 ### ItemConversionData
 An entry to represent a conversion of items that meet a predicate into a random list of other items. Uses an [ItemPredicate](https://minecraft.wiki/w/Argument_types#minecraft:item_predicate).
 #### Schema
@@ -158,6 +174,8 @@ An entry to represent a conversion of items that meet a predicate into a random 
 ```
 ## Swim
 Grants the ability to swim in a specific fluid, and specifies the maximum oxygen in said fluid.
+
+The key for this type is `"swim"`.
 ### Schema
 ```
 {
