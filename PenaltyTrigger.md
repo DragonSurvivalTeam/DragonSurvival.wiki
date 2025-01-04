@@ -1,5 +1,5 @@
 # Description
-A penalty trigger determines the way the penalty effect is activated.
+A penalty trigger determines the way a penalty effect is activated.
 
 # Parents
 
