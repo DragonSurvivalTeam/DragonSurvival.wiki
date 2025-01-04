@@ -3,7 +3,7 @@
 A dragon stage represents a range of sizes in a dragon's growth progression. Each stage has its own growth rate, items that increase growth, as well as modifiers.
 
 # Location
-Dragon species are part of the data pack directory structure, highlighted below:
+Dragon stages are part of the data pack directory structure, highlighted below:
 <div>
   <pre>
 <img src="https://github.com/DragonSurvivalTeam/DragonSurvival/blob/data_driven/.github/wiki_icons/archive.png" width="20"> datapack name.zip
