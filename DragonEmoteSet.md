@@ -9,7 +9,7 @@ This object is used by the following objects:
 1. [DragonBody](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonBody)
 
 # Location
-Dragon species are part of the data pack directory structure, highlighted below:
+Dragon emote sets are part of the data pack directory structure, highlighted below:
 <div>
   <pre>
 <img src="https://github.com/DragonSurvivalTeam/DragonSurvival/blob/data_driven/.github/wiki_icons/archive.png" width="20"> datapack name.zip
