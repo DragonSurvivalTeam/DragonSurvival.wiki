@@ -23,7 +23,7 @@ This object references the following objects
 4. [DragonPenalty](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonPenalty)
 5. [Modifier](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Modifier)
 6. [DietEntry](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DietEntry)
-7. [MiscDragonTexture](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/MiscDragonTexture)
+7. [MiscDragonTextures](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/MiscDragonTextures)
 
 # Schema
 ```
