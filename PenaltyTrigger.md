@@ -1,5 +1,5 @@
 # Description
-A dragon trigger is the way in which the penalty effect is triggered.
+A penalty trigger determines the way the penalty effect is activated.
 
 # Parents
 
