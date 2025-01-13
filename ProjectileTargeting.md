@@ -31,7 +31,7 @@ A combination of a ProjectileEffect and a Predicate.
 # Targeting Types
 ## Area
 
-Targets an area around the entity/block/world position
+Targets an area around the entity/block/world position.
 
 ### Schema
 ```
@@ -45,7 +45,7 @@ Targets an area around the entity/block/world position
 ```
 ## Point
 
-Targets the center of the entity/block/world position
+Targets the center of the entity/block/world position.
 
 ### Schema
 ```
