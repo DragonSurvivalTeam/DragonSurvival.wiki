@@ -32,7 +32,7 @@ The key for this type is `"potion"`
 }
 ```
 ## Lightning
-Spawns a lightning bolt on the target using [LightningData](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/LightningData)
+Spawns a lightning bolt on the target using [LightningData](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/LightningData).
 
 The key for this type is `"lightning"`
 ### Schema
