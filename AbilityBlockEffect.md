@@ -98,3 +98,14 @@ The key for this type is `"block_break"`
     "probability: [LevelBasedValue]        // [Mandatory] || The probability the matched block will break.
 }
 ```
+## Particle
+Creates particles on the given block given [SpawnParticles](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/SpawnParticles) data.
+
+The key for this type is `"particle"`.
+### Schema
+```
+{
+    "particle_data": [ParticleData]        // [Mandatory] || The data for the particles being spawned
+    "particle_count": [LevelBasedValue]    // [Mandatory] || The number of particles to spawn
+}
+```
