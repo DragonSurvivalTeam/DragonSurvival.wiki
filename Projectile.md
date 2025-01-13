@@ -15,6 +15,20 @@ Projectiles are part of the data pack directory structure, highlighted below:
   </pre>
 </div>
 
+# Parents
+
+This object is used by the following objects:
+
+1. [AbilityEntityEffect](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/AbilityEntityEffect)
+
+# Dependencies
+
+This object references the following objects:
+
+1. [ProjectileTargeting](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/ProjectileTargeting)
+2. [ProjectileEntityEffect](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/ProjectileEntityEffect)
+3. [ProjectileBlockEffect](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/ProjectileBlockEffect)
+
 # GeneralData
 
 General data that is used for both projectile types.
