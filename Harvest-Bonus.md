@@ -10,5 +10,7 @@ A harvest bonus is a tool level bonus to breaking specific types of blocks. For 
    "harvest_bonus": [LevelBasedValue]            // [Optional]  || The harvest bonus to breaking the listed blocks.
    "break_speed_multiplier": [LevelBasedValue]   // [Optional]  || The break speed multiplier for breaking the listed blocks.
    "duration": [LevelBasedValue]                 // [Optional]  || The duration the harvest bonus lasts. Defaults to infinite duration (-1).
+   "custom_icon": [ResourceLocation]             // [Optional]  || The custom icon to use. Defaults to using the ability's icon.
+   "is_hidden": [boolean]                        // [Optional]  || Whether the bonus is hidden. Defaults to false.
 }
 ```
