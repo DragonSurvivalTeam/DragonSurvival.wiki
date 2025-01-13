@@ -21,6 +21,7 @@ This object references the following objects
   "continuous_mana_cost": [ManaCost],          // [Optional]  || The mana cost per tick whilst channeling the ability.
   "cast_time": [LevelBasedValue],              // [Optional]  || Cast time for the ability.
   "cooldown": [LevelBasedValue]                // [Optional]  || Cooldown for the ability.
+  "can_move_while_casting": [boolean]          // [Optional]  || Whether you can move while casting. Defaults to true.
   "sound": [Sound]                             // [Optional]  || Sound effects for the ability.
   "animations": [Animations]                   // [Optional]  || Animations for the ability.
 }
