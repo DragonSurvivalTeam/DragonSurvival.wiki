@@ -18,8 +18,7 @@ Projectiles are part of the data pack directory structure, highlighted below:
 # Schema
 ```
 {
-    "name": [ResourceLocation]                                                 // [Mandatory] || Name of the projectile.
-    "specific_projectile_data" [Either GenericBallData or GenericArrowData]    // [Mandatory] || Specific projectile data.
-    // TODO
+    "general_data": [GeneralData]                               // [Mandatory] || General projectile data.
+    "type_data" [Either GenericBallData or GenericArrowData]    // [Mandatory] || Specific projectile data.
 }
 ```
