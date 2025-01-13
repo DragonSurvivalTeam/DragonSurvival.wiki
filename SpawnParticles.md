@@ -32,7 +32,7 @@ A velocity source is the data needed to determine the velocity of a particle.
     "horizontal_position": [PositionSource]            // [Mandatory] || The horizontal position of the particle relative to the target
     "vertical_position": [PositionSource]              // [Mandatory] || The vertical position of the particle relative to the target
     "horizontal_velocity": [VelocitySource]            // [Mandatory] || The horizontal velocity of the particle
-    "vertical_velocity": [VelocitySource]              // [Mandatory]  || The vertical velocity of the particle
+    "vertical_velocity": [VelocitySource]              // [Mandatory] || The vertical velocity of the particle
     "speed": [number]                                  // [Mandatory] || The speed of the particle
 }
 ```
