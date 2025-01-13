@@ -9,5 +9,7 @@ A damage modification is a multiplier to the incoming damage of a set of types t
     "types": [DamageType]             // [Mandatory] || The list of damage types to modify damage from.
     "multiplier": [LevelBasedValue]   // [Mandatory] || The amount to multiply the damage by.
     "duration": [LevelBasedValue]     // [Optional]  || The duration to apply the effect for. Defaults to infinite duration (-1).
+    "custom_icon": [ResourceLocation] // [Optional]   || A custom icon for the effect. If empty, uses the icon of the ability.
+    "is_hidden": [boolean]            // [Optional]   || Whether the effect is hidden or not. Defaults to false.
 }
 ```
