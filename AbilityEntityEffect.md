@@ -142,16 +142,25 @@ The key for this type is `"on_attack"`.
     "potion": [PotionData]       // [Mandatory] || The potion effects to apply.
 }
 ```
-## Spin Or Flight
-Grants the spin or flight ability to the given entity.
+## Spin
+Grants the spin ability to the given entity.
 
-The key for this type is `"spin_or_flight"`.
+The key for this type is `"spin"`.
 ### Schema
 ```
 {
-    "flight_level": [number]       // [Mandatory] || The level at which flight is unlocked.
     "spin_level": [number]         // [Mandatory] || The level at which the spin ability is unlocked.
     "swim_spin_fluid": [FluidType] // [Mandatory] || What fluids are valid to spin in if the spin ability is unlocked.
+}
+```
+## Flight
+Grants the flight ability to the given entity.
+
+The key for this type is `"flight"`.
+### Schema
+```
+{
+    "flight_level": [number]         // [Mandatory] || The level at which the flight ability is unlocked.
 }
 ```
 ## Item Conversion
@@ -181,5 +190,48 @@ The key for this type is `"swim"`.
 {
     "max_oxygen": [LevelBasedValue]        // [Mandatory] || The maximum oxygen in the given fluid.
     "fluid_type": [FluidType]              // [Mandatory] || The fluid type to be able to swim in.
+}
+```
+
+## Effect Modification
+Applies an [effect modification](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Effect-Modification) to the target.
+
+The key for this type is `"effect_modification"`.
+### Schema
+```
+{
+    "modifications": [EffectModification]        // [Mandatory] || The list of effect modifications to apply
+}
+```
+## Particle
+Creates particles on the given entity given [SpawnParticles](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/SpawnParticles) data.
+
+The key for this type is `"particle"`.
+### Schema
+```
+{
+    "particle_data": [ParticleData]        // [Mandatory] || The data for the particles being spawned
+    "particle_count": [LevelBasedValue]    // [Mandatory] || The number of particles to spawn
+}
+```
+## Glow
+Applies a glow outline to the entity given [Glow](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Glow) data.
+
+The key for this type is `"glow"`.
+### Schema
+```
+{
+    "glows": [Glow]        // [Mandatory] || List of glows to apply
+}
+```
+
+## Oxygen Bonus
+Applies an oxygen bonus to the entity given [OxygenBonus](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Oxygen-Bonus) data.
+
+The key for this type is `"oxygen_bonus"`
+### Schema
+```
+{
+    "bonuses": [OxygenBonus]        // [Mandatory] || List of oxygen bonuses to apply
 }
 ```
