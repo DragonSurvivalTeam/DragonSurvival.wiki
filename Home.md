@@ -1,4 +1,4 @@
-■ **Dragon Survival** - is global modification for Minecraft about playable dragons. It does not add new mounts in Minecraft, you become a dragon yourself! If you want to, of course. Other players can stay human if they want to. This wiki will have general information about this mod, developers and content. This github wiki will be relevant primarily for **1.21.2**.
+■ **Dragon Survival** - is global modification for Minecraft about playable dragons. It does not add new mounts in Minecraft, you become a dragon yourself! If you want to, of course. Other players can stay human if they want to. Dragon Survival is not as simple as it seems! Dragons have a huge number of big and small features that make gameplay for them unique! In our mod, you don't just change the player model, you get something more! This wiki will have general information about this mod, developers and content. This github wiki will be relevant primarily for **1.21.2**.
 
 ■ **Important note:** What is written inside the game and in patchnotes takes precedence over what you find here. You can find the patch notes on Discord and in the version descriptions in CF.
 
