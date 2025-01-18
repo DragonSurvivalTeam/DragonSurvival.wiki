@@ -191,6 +191,7 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 * It don't interest the author and are never planned. On very powerful devices you can try to run mobile Minecraft java with Forge, but it will be very unstable and we advise against it.
 
 ■ **"Dragon Survival and Play as Dragon are the same thing?"**
+
 ■ No, don't confuse these two different projects. [Dragon Survival](https://www.curseforge.com/minecraft/mc-mods/dragons-survival) is a separate mod about playable dragons. [Play as Dragon](https://www.curseforge.com/minecraft/modpacks/play-as-dragon) is a series of modpacks based on Dragon Survival.
 
 ■ **"What are you planning to add?"**
