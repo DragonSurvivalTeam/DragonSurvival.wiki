@@ -2,18 +2,6 @@
 
 An AbilityEntityEffect is an effect from an ability that is applied to a specific entity. Each effect applies to one entity at a time, determined by the [AbilityTargeting](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/AbilityTargeting).
 
-# Parents
-
-This object is used by the following objects:
-
-1. [OxygenBonus](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Oxygen-Bonus)
-2. [ModifierWithDuration](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/ModifierWithDuration)
-3. [DamageModification](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Damage-Modification)
-4. [EffectModification](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Effect-Modification)
-5. [HarvestBonus](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Harvest-Bonus)
-6. [Glow](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Glow)
-7. [BlockVision](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/BlockVision)
-
 # AbilityEntityEffect Types
 ## Damage
 Deals an amount of damage to the entity. To see available damage types, see [this](https://minecraft.wiki/w/Damage_type#List_of_damage_types) for vanilla damage types and [this](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Special-DamageTypes) for dragon survival damage types.
