@@ -49,12 +49,23 @@ Whether it is raining or thundering.
     "is_raining": [bool]     // [Optional] || Whether it is raining.
     "is_thundering": [bool]  // [Optional] || Whether it is thundering.
 }
+``` 
+### NearbyEntityPredicate
+Checks whether a certain Entity Type is nearby.
+#### Schema
+```
+{
+    "types": [EntityType]         // [Mandatory] || The list of entities to check.
+    "radius": [number]            // [Mandatory] || The radius to check entities within.
+}
 ```
 ### Schema
 ```
 {
-     "eye_in_fluid": [FluidType]              // [Optional] || Whether the entities eye is in a fluid.
-     "weather_predicate": [WeatherPredicate]  // [Optional] || Whether it is raining or thundering over the entity.
-     "sun_light_level": [Bounds]              // [Optional] || Matches a range of light levels against the sun's brightness at the entity's position.
+     "eye_in_fluid": [FluidType]                 // [Optional] || Whether the entities eye is in a fluid.
+     "weather_predicate": [WeatherPredicate]     // [Optional] || Whether it is raining or thundering over the entity.
+     "sun_light_level": [Bounds]                 // [Optional] || Matches a range of light levels against the sun's brightness at the entity's position.
+     "has_ability_effect": [ResourceLocation]    // [Optional] || Whether the target entity has a certain ability effect. This could be anything that has a [DurationInstanceBase](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DurationInstanceBase)
+     "is_nearby_entity": [NearbyEntityPredicate] // [Optional] || Whether a certain entity is nearby.
 }
 ```
