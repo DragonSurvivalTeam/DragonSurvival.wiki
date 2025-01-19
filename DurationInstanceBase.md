@@ -2,6 +2,18 @@
 
 A DurationInstanceBase contains all of the base data used in the various effects that have a duration in Dragon Survival. A instance is displayed identically to a vanilla mob effect to the player if `"is_hidden"` is set to false.
 
+# Parents
+
+This object is used by the following objects:
+
+1. [OxygenBonus](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Oxygen-Bonus)
+2. [ModifierWithDuration](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/ModifierWithDuration)
+3. [DamageModification](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Damage-Modification)
+4. [EffectModification](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Effect-Modification)
+5. [HarvestBonus](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Harvest-Bonus)
+6. [Glow](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Glow)
+7. [BlockVision](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/BlockVision)
+
 # Schema
 ```
 {
