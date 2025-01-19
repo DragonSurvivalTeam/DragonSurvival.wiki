@@ -2,11 +2,14 @@
 
 An glow is a persistent modifier that makes the target glow.
 
+# Dependencies
+
+1. [DurationInstanceBase](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DurationInstanceBase)
+
 # Schema
 ```
 {
-    "id": [ResourceLocation]        // [Mandatory] || The ID of the glow.
-    "color": [TextColor]            // [Mandatory] || The color of the glow.
-    "duration": [LevelBasedValue]   // [Optional]  || The duration of the effect.
+    "base": [DurationInstanceBase]        // [Mandatory]  || Base data for the duration instance.
+    "color": [TextColor]                  // [Mandatory] || The color of the glow.
 }
 ```
