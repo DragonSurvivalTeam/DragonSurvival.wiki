@@ -10,7 +10,7 @@
 <summary>Datapack Documentation</summary>
 
 * [DragonSpecies](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonSpecies)
-    * [DragonStage](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonSpecies)
+    * [DragonStage](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonStage)
     * [DragonBody](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonBody)
          * [DragonEmoteSet](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonEmoteSet)
     * [DragonAbility](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonAbility)
