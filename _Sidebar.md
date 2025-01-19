@@ -25,11 +25,11 @@
     * [Modifier](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Modifier)
     * [LevelBasedResource](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/LevelBasedResource)
     * [LevelBasedValue](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/LevelBasedValue)
-    * [Damage Modification](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Damage-Modification)
     * [Special Damage Types](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Special-DamageTypes)
     * [Special Predicates](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Special-Predicates)
     * [PotionData](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/PotionData)
     * [SpawnParticles](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/SpawnParticles)
+    * [DurationInstanceBase](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DurationInstanceBase)
 
 </details>
 
