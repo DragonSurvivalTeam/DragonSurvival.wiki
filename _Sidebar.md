@@ -30,6 +30,7 @@
     * [PotionData](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/PotionData)
     * [SpawnParticles](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/SpawnParticles)
     * [DurationInstanceBase](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DurationInstanceBase)
+    * [Special Conditions](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Special-Conditions)
 
 </details>
 
