@@ -9,7 +9,7 @@ This object is used by the following objects:
 1. [OxygenBonus](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Oxygen-Bonus)
 2. [ModifierWithDuration](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/ModifierWithDuration)
 3. [DamageModification](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Damage-Modification)
-4. [EffectModification](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/EffectModification)
+4. [EffectModification](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Effect-Modification)
 5. [HarvestBonus](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/HarvestBonus)
 6. [Glow](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Glow)
 7. [BlockVision](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/BlockVision)
