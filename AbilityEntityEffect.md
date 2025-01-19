@@ -235,3 +235,23 @@ The key for this type is `"oxygen_bonus"`
     "bonuses": [OxygenBonus]        // [Mandatory] || List of oxygen bonuses to apply
 }
 ```
+## Block Vision
+Gives the ability to see blocks through walls given [BlockVision](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/BlockVision) data.
+
+The key for this type is `"block_vision"`
+### Schema
+```
+{
+    "block_visions": [BlockVision]        // [Mandatory] List of block visions to apply
+}
+```
+## Function
+Runs a [function](https://minecraft.wiki/w/Function_(Java_Edition)) on the target.
+
+The key for this type is '"function"'.
+### Schema
+```
+{
+    "function": [ResourceLocation]       // [Mandatory] || The location of the function file
+}
+```
