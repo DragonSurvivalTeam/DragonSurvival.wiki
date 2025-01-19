@@ -52,4 +52,14 @@ The key for this type is `"particle"`.
     "particle_count": [LevelBasedValue]    // [Mandatory] || The number of particles to spawn
 }
 ```
+## Function
+Runs a [function](https://minecraft.wiki/w/Function_(Java_Edition)) on the target.
+
+The key for this type is '"function"'.
+### Schema
+```
+{
+    "function": [ResourceLocation]       // [Mandatory] || The location of the function file
+}
+```
 
