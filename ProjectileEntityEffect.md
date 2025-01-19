@@ -6,7 +6,7 @@ Projectile entity effects are effects that are applied to a specific entity from
 
 This object is used by the following objects:
 
-1. [ProjectileTargeting](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Projectile-Targeting)
+1. [ProjectileTargeting](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/ProjectileTargeting)
 1. [Projectile](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Projectile)
 
 # Effect Types
