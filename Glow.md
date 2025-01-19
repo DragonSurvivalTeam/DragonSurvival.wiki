@@ -9,7 +9,7 @@ An glow is a persistent modifier that makes the target glow.
 # Schema
 ```
 {
-    "base": [DurationInstanceBase]        // [Mandatory]  || Base data for the duration instance.
+    "base": [DurationInstanceBase]        // [Mandatory] || Base data for the duration instance.
     "color": [TextColor]                  // [Mandatory] || The color of the glow.
 }
 ```
