@@ -1,6 +1,6 @@
 # Description
 
-A DurationInstanceBase contains all of the base data used in the various effects that have a duration in Dragon Survival.
+A DurationInstanceBase contains all of the base data used in the various effects that have a duration in Dragon Survival. A instance is displayed identically to a vanilla mob effect to the player if `"is_hidden"` is set to false.
 
 # Schema
 ```
