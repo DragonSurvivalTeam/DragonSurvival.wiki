@@ -2,6 +2,10 @@
 
 A block vision is a persistent modifier that grants you the ability to see certain blocks through walls with an outline.
 
+# Dependencies
+
+1. [DurationInstanceBase](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DurationInstanceBase)
+
 # Schema
 ```
 {
