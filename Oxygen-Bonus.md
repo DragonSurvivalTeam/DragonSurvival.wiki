@@ -11,4 +11,5 @@ An oxygen bonus is a persistent modifier to the amount of oxygen you get in a sp
     "duration": [LevelBasedValue]            // [Optional]   || The duration of the effect. If empty, it has an infinite duration.
     "custom_icon": [ResourceLocation]        // [Optional]   || A custom icon for the effect. If empty, uses the icon of the ability.
     "is_hidden": [boolean]                   // [Optional]   || Whether the effect is hidden or not. Defaults to false.
+}
 ```
