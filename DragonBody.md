@@ -29,6 +29,16 @@ The object references the following objects:
 1. [Modifier](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Modifier)
 2. [DragonEmoteSet](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonEmoteSet)
 
+# MountingOffsets
+An offset and scale to determine where to mount a player on this body type. The scale is multiplied by the bounding box extents of the dragon.
+
+## Schema
+```
+{
+    "offset": [Vec3]        // [Optional] || The offset to apply to the rider (defaults to zero).
+    "scale": [Vec3]         // [Optional] || The scaled offset (by the mount's bounding box) to apply to the rider (defaults to zero).
+}
+```
 # Schema
 ```
 {
@@ -41,5 +51,6 @@ The object references the following objects:
     "animation": [ResourceLocation]       // [Required]  || The location of the animation file to use.
     "bones_to_hide_for_toggle": [string]  // [Optional]  || The names of the bones to hide when toggling wings. Defaults to ["WingLeft", "WingRight, "SmallWingLeft", "SmallWingRight"]
     "emotes": [DragonEmoteSet]            // [Mandatory] || The list of emotes for this dragon body type to use.
+    "mounting_offset": [MountingOffsets]  // [Mandatory] || The offsets for players trying to mount this body type.
 }
 ```
