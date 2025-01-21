@@ -23,7 +23,7 @@
 | [1.18.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.18.2) | Fully playable. Minimum support. | Forge |
 | [1.19.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.19.2) | **RECOMMENDED**. Stable and playable. | Forge |
 | [1.20.1](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.20.1) | Playable, but you'll get tired of the Neoforge/Forge drama when making a modpack. | NeoForge |
-| 1.21. | Will be in the public domain for testing very soon. | NeoForge |
+| 1.21.1 | Will be in the public domain for testing very soon. | NeoForge |
 
 * **[Forge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival?__cf_chl_tk=odXUvsVrxH16D4.05UYvzBG8fNLRiZpYfg81xnrxNhA-1673416710-0-gaNycGzND-U)** - version we use before 1.20.1.
 * **Neoforge** - all versions after 1.20 use this modloader.
