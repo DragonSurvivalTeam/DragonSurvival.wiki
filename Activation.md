@@ -101,7 +101,7 @@ Contains all the data to play a single animation during an ability.
 ```
 {
    "animation_key": [string],           // [Mandatory] || The key for the animation. This should match up with a key inside of your animation data for the dragon's model.
-   "layer": [AnimationLayer],           // [Mandatory] || The animation that loops while the ability is channeled
+   "layer": [AnimationLayer],           // [Mandatory] || The layer that this animation should play on. Either "base", "breath", or "bite".
    "transition_length": [int],          // [Mandatory] || The transition time (in ticks) to this animation
    "locks_neck": [bool],                // [Mandatory] || Whether the animation locks the neck bones on the model
    "locks_tail": [bool]                 // [Mandatory] || Whether the animation locks the tail bones on the model
