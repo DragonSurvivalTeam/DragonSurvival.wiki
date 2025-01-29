@@ -8,12 +8,12 @@ The following display types currently exist:
 1. [Duration Instance Base](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DurationInstanceBase)
 
 # Schema
-```
+```javascript
 {
-    "base": [Duration Instance Base]               // [Mandatory]  || Base data for the duration instance.
-    "blocks": [Block]                              // [Mandatory]  || The list of blocks to search for.
-    "range": [Level Based Value]                   // [Mandatory]  || How far the block vision searches for valid blocks.
-    "display_type": [Display Type]                 // [Mandatory]  || Determines how the mark is displayed
-    "colors": [Text Color]                         // [Mandatory]  || The color(s) of the outline. More colors means that it will shift between the list of defined colors.
+    "base": [Duration Instance Base]   // [Mandatory] || Base data for the duration instance.
+    "blocks": [Block]                  // [Mandatory] || The list of blocks to search for.
+    "range": [Level Based Value]       // [Mandatory] || How far the block vision searches for valid blocks.
+    "display_type": [Display Type]     // [Mandatory] || Determines how the mark is displayed.
+    "colors": [Text Color]             // [Mandatory] || The color(s) of the outline. More colors means that it will shift between the list of defined colors.
 }
 ```
