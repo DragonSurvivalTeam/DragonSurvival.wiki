@@ -22,10 +22,10 @@ This object is used by the following objects:
 # Dependencies
 This object references the following objects
 1. [Activation](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Activation)
-2. [UpgradeType](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/UpgradeType)
+2. [Upgrade Type](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/UpgradeType)
 3. [Predicate](https://minecraft.wiki/w/Predicate) (mod specific predicates [here](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Special-Predicates))
-4. [ActionContainer](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/ActionContainer)
-5. [LevelBasedResource](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/LevelBasedResource)
+4. [Action Container](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/ActionContainer)
+5. [Level Based Resource](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Level-Based-Resource)
 
 # Schema
 ```
@@ -34,10 +34,7 @@ This object references the following objects
   "upgrade": [UpgradeType],                      // [Optional]  || The way this ability is upgraded. If empty, it is always at level 1.
   "usage_blocked": [Predicate],                  // [Optional]  || The conditions under which the ability does not activate.
   "actions": [ActionContainer],                  // [Optional]  || The actions that this ability does.
+  "can_be_manually_disabled": [boolean],         // [Optional]  || Determines whether the ability can be disabled in the species screen ('true' by default)
   "icon": [LevelBasedResource],                  // [Mandatory] || A list of icons for the ability per level.
 }
 ```
-
-
-
-
