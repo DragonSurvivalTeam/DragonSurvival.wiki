@@ -4,8 +4,9 @@ The following display types currently exist:
 - `outline`: Draws an outline around the block and is visible through other blocks
 - `particles`: Creates particles around the block
 
-# Dependencies
-1. [Duration Instance Base](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DurationInstanceBase)
+# Types
+* [Duration Instance Base](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DurationInstanceBase)
+* Text Color: Either known [Minecraft colors](https://minecraft.wiki/w/Formatting_codes#Color_codes) or colors specified in hex-code
 
 # Schema
 ```javascript
