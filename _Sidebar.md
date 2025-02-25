@@ -6,34 +6,6 @@
 * [Modpacks and addons](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki#-other-content)
 * [FAQ](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki#-faq)
 
-<details>
-<summary>Datapack Documentation</summary>
-
-* [Dragon Species](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonSpecies)
-    * [Dragon Stage](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonStage)
-    * [Dragon Body](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonBody)
-         * [Dragon Emote Set](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonEmoteSet)
-    * [Dragon Ability](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Dragon-Ability)
-         * [Activation](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Activation)
-         * [Upgrade Type](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/UpgradeType)
-         * [Action Container](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/ActionContainer)
-    * [Dragon Penalty](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DragonPenalty)
-    * [Diet Entry](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DietEntry)
-    * [Misc Dragon Textures](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/MiscDragonTextures)
-* [Projectile](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Projectile)
-* General Data Formats
-    * [Modifier](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Modifier)
-    * [Level Based Resource](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Level-Based-Resource)
-    * [Level Based Value](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/LevelBasedValue)
-    * [Special Damage Types](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Special-DamageTypes)
-    * [Special Predicates](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Special-Predicates)
-    * [Potion Data](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/PotionData)
-    * [Spawn Particles](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/SpawnParticles)
-    * [Duration Instance Base](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/DurationInstanceBase)
-    * [Special Conditions](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/Special-Conditions)
-
-</details>
-
 # [1. Installation, Configure, Update](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update)
 * [Installation](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-installation)
     * [1.16.5](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#--1165)
