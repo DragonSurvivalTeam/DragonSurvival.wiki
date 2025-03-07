@@ -99,7 +99,7 @@
 
 ■ You DO NOT have to play the official modpacks to enjoy **Dragon Survival**! You are not restricted from creating your own modpacks! Especially if you don't like my modpacks. Don't torture yourself playing modpacks you don't like. Modpacks and mods are unrelated projects that have different customizations and moods. Take this into account when you play or ask for something.
 
-■ Other unofficial modpacks can be found [here](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/relations/dependents) and [here](https://www.modpackindex.com/modpack/finder?included_mods=23692).
+■ Other unofficial modpacks can be found [here](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/relations/dependents) and [here](https://www.modpackindex.com/modpack/finder?version=1-21-1&included_mods=23692).
 
 ## ● - Servers
 ■ Sometimes I have my own official servers, but since it takes a HUGE amount of time, I don't always do it. Check [Discord](http://discord.gg/8SsB8ar) for an official server or participate in other users' servers. You can leave an advert for your server as long as it fits the rules. Read here: **[#✎minecraft_servers](https://ptb.discord.com/channels/486465167572336641/921100297282158602)** 
