@@ -21,12 +21,12 @@
 | [1.16.х](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.16.5) | Fully playable. Not supported. Compared to newer versions, is outdated. | Forge |
 | 1.17.х| Not planned. | - |
 | [1.18.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.18.2) | Fully playable. Minimum support. | Forge |
-| [1.19.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.19.2) | **RECOMMENDED**. Stable and playable. | Forge |
+| [1.19.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.19.2) | Stable and playable. | Forge |
 | [1.20.1](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.20.1) | Playable, but you'll get tired of the Neoforge/Forge drama when making a modpack. | NeoForge |
-| 1.21.1 | Will be in the public domain for testing very soon. | NeoForge |
+| [1.21.1](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files/all?page=1&pageSize=20&version=1.21.1) | **RECOMMENDED**. With many new content. | NeoForge |
 
 * **[Forge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival?__cf_chl_tk=odXUvsVrxH16D4.05UYvzBG8fNLRiZpYfg81xnrxNhA-1673416710-0-gaNycGzND-U)** - version we use before 1.20.1.
-* **Neoforge** - all versions after 1.20 use this modloader.
+* **Neoforge** - all versions after 1.20 use this modloader. There will be **NO backport to Forge**. This modloader is dead for new versions.
 * **Fabric** - No. I don't like the division of the community into a huge number of modloaders, so I'd rather stay on Forge/Neoforge.
 
 ■ **Warning to users:** Asking for porting to any version is really annoying.
@@ -42,9 +42,9 @@
 ***
 # ● Important articles
 
-* [Installation, Configure, Update](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update) - This is the very first and most important thing you **should** read! Do not neglect this article under any circumstances. 
+* [Installation, Configure, Update](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update) - This is the very first and most important thing you **should** read! This will solve a lot of your installation problems. Do not neglect this article under any circumstances. 
 * [Becoming Dragon](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/2.-Becoming-Dragon) - For those who don't understand how to turn into a dragon.
-* [Customization](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization) - Creating skins and all other types of dragon customization.
+* [Customization](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization) - Creating skins (custom texture).
 * [Dragon Species](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/4.-Dragon-Species) - All features of each dragon species and their diet
 * [Dragon Features](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/5.-Dragon-Features) - What's the point of being a dragon? Pros and cons, how magic works, emotions, and other features
 * [Items](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/6.-Items) - Elder dragon parts, hearts, star bones, treasure, doors, and beacons
@@ -94,8 +94,8 @@
 | Official Modpacks | Version | Status | Description | 
 | ------------- | ------------- | ------------- | ------------- |
 | [Play as Dragon](https://www.curseforge.com/minecraft/modpacks/play-as-dragon) | 1.18.2 | Fully playable. Not supported. | One of the first modpacks, not balanced perfectly, but many people like it. The main goal is be a dragon and explore the harsh world. Your wings will not save you from many arrows and every cave can become your grave. Only the strongest and most agile dragons can survive in this world. The modpack is not hardcore if you think outside the box and allocate your dragon's strength properly. Only true dragons can pass this way. If you are human, you don't belong here.|
-| [Play as Dragon Gothic Edition](https://www.curseforge.com/minecraft/modpacks/play-as-dragon-gothic-edition) | 1.19.2 | Fully playable. Supported. | A much more complex modpack for those who want to test themselves. I personally don't consider this modpack hardcore, but considering the number of complaints apparently it is a hardcore modpack. It combines the creativity of Minecraft with the sternness of Gothic. You will be greeted by a variety of cruel animals on surface, and undeads will be lurking underground. Get ready for an interesting and long adventure! No wings at start :) |
-| [Play as Dragon Comfort Edition](https://www.curseforge.com/minecraft/modpacks/play-as-dragon-comfort-edition) | 1.19.2 | Fully playable. Supported. | A simplified modpack for all ages. Is a very light modpack for those who do not like hardcore, read quests and experience difficulties in survival. A good basis for playing in survival mode without unexpected encounters with monsters at night. Dragons also have all debuffs disabled.|
+| [Play as Dragon Gothic Edition](https://www.curseforge.com/minecraft/modpacks/play-as-dragon-gothic-edition) | 1.19.2 | Fully playable. | A much more complex modpack for those who want to test themselves. I personally don't consider this modpack hardcore, but considering the number of complaints apparently it is a hardcore modpack. It combines the creativity of Minecraft with the sternness of Gothic. You will be greeted by a variety of cruel animals on surface, and undeads will be lurking underground. Get ready for an interesting and long adventure! No wings at start :) |
+| [Play as Dragon Comfort Edition](https://www.curseforge.com/minecraft/modpacks/play-as-dragon-comfort-edition) | 1.19.2, 1.21.1 | Fully playable. Supported. | A simplified modpack for all ages. Is a very light modpack for those who do not like hardcore, read quests and experience difficulties in survival. A good basis for playing in survival mode without unexpected encounters with monsters at night. Dragons also have all debuffs disabled.|
 
 ■ You DO NOT have to play the official modpacks to enjoy **Dragon Survival**! You are not restricted from creating your own modpacks! Especially if you don't like my modpacks. Don't torture yourself playing modpacks you don't like. Modpacks and mods are unrelated projects that have different customizations and moods. Take this into account when you play or ask for something.
 
@@ -114,6 +114,7 @@
 - 1.16.5 - Datapack for roar and purr (c) Rhaeloth - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f727053551641034853%252f888431700156227644)
 - 1.19.2 - Dragon Survival Compatibility (c) SiverDX - [Curseforge](https://www.curseforge.com/minecraft/mc-mods/dragon-survival-compatibility)
 - 1.19.2/1.20 - Additional Dragons (c) Psither - [Curseforge](https://www.curseforge.com/minecraft/mc-mods/additional-dragons)
+- More in [discord chat](https://ptb.discord.com/channels/486465167572336641/959763675055546378)
 
 ## ● - Resource Packs
 - NoCube's Dragons Survival Resource Pack (c) NoCube - [curseforge](https://www.curseforge.com/minecraft/texture-packs/nocubes-dragons-survival-resource-pack)
@@ -184,7 +185,7 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 
 ■ **"Migration to version [...]?"**
 
-* No porting. No. Not at all. 
+* No porting. No. Stop asking. That's the worst question you can ask.
 
 ■ **"Where are the mobile versions?"**
 
@@ -215,7 +216,7 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 * Update to the actual version of the mod or read about [how to use magic](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/4.-Dragon-Magic).
 
 ■ **"How do I set up a mod? Where are settings?"**
-* Most mods has a special file in which there are settings. How to remove the first-person model, how to make a dragon bigger, how to increase the chance of dust, return the player's nicknames, and so on? Just use a search inside the folder. More info here - [Start and Setting](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update)
+* Most mods has a special file in which there are settings. How to remove the first-person model, how to make a dragon bigger, how to increase the chance of dust, return the player's nicknames, and so on? Just use a search inside the folder. More info here - [Start and Setting](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update).
 
 ■ **"Why not make the dragon model bigger?"**
 * I think that all big models in Minecraft look awful and unnatural. The whole gameplay is designed for the player to be 2 blocks tall and anything bigger than that breaks the game. The idea of having a huge model is fun until you try to survive with it yourself. Trust me, you won't like the results. But if you don't believe me, just use the [configs](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-configuration)! Big dragons have their own interesting features and bonuses in the configs.
