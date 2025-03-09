@@ -96,5 +96,5 @@
 * [More customization for editor](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/9.-How-Help-or-Make-Content#-more-customization-for-editor)
 * [Armor compatibility](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/9.-How-Help-or-Make-Content#-armor-compatibility)
 * [Other compatibility](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/9.-How-Help-or-Make-Content#-other-compatibility)
-
-# [10. WIP RU Разная инфа для создателей контента](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/RU-Разная-инфа-для-создателей-контента)
+* [RU - For beginners in mods theme](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/RU-‐-Для-начинающих-играть-с-модами)
+* [RU - Random usefull info about mods theme](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/RU-Разная-инфа-для-создателей-контента)
