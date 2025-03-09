@@ -47,10 +47,7 @@
 * [Customization](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization) - Creating skins (custom texture).
 * [Dragon Species](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/4.-Dragon-Species) - All features of each dragon species and their diet
 * [Dragon Features](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/5.-Dragon-Features) - What's the point of being a dragon? Pros and cons, how magic works, emotions, and other features
-* [Items](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/6.-Items) - Elder dragon parts, hearts, star bones, treasure, doors, and beacons
-* [Dragon Hunters](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/7.-Dragon-Hunters) - knights, princesses, princes, and other humans.
-* [Effects](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/8.-Effects) - in-game tooltips not enough for you? Use this article!
-* [How Help or Make Content](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/How-Help-or-Make-Content) - additional compatibility, new textures, armor, food, and other important ways to really help the project!
+* [How Help or Make Content](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/9.-How-Help-or-Make-Content) - additional compatibility, new textures, armor, food, and other important ways to really help the project!
 
 ***
 
