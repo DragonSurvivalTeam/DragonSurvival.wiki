@@ -99,4 +99,4 @@
 # [10. About modding - 1.21.1](https://dragonsurvivalteam.github.io/partners/)
 * [RU - For beginners in mods theme](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/RU-‐-Для-начинающих-играть-с-модами)
 * [RU - Random usefull info about mods theme](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/RU-Разная-инфа-для-создателей-контента)
-* [RU - Random usefull info about mods theme]([https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/RU-‐-1.21.1-Create-your-own-Addons-for-Dragon-Survival](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/RU-%E2%80%90-1.21.1-Create-your-own-Addons-for-Dragon-Survival))
+* [RU - Create addons for Dragon Survival]([https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/RU-‐-1.21.1-Create-your-own-Addons-for-Dragon-Survival](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/RU-%E2%80%90-1.21.1-Create-your-own-Addons-for-Dragon-Survival))
