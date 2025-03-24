@@ -343,7 +343,7 @@
 ![image](https://github.com/user-attachments/assets/463fe285-1cd8-460f-a768-4a832b263667)
 
 * Вы можете привязать выдачу навыка к предмету с помощью команды: `/give @s stick[dragonsurvival:dragon_abilities={abilities:"#dragonsurvival:cave_dragon", applicable_species:"#dragonsurvival:cave"}]`. В конкретно этом примере у вас как у пещерного ничего не поменяется, но главное суть. 
-* Ваши текстуры не должны быть больше 512х512
+* Ваши текстуры не должны быть больше 512х512, но если вы хотите кастомные, вам нужно указать их параметры в json типа тела. Подробности смотрите [в генераторе](https://dragonsurvivalteam.github.io/dragonsurvival/dragon_body/).
 * Фиолетовые текстуры при добавлении новой модели? Настроить привязку текстур в редакторе можно с помощью data_maps.
 
 ![image](https://github.com/user-attachments/assets/0fb2ff07-a1f6-447b-bbaa-55f28225a759)
