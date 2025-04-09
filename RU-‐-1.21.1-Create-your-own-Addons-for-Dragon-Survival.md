@@ -1,3 +1,11 @@
+# ● Примеры и полезные ссылки
+- Отключение кастомной системы еды драконов из модпака Comfort Edition - [Comfort_No_Dragon_Food.zip](https://github.com/user-attachments/files/19655560/Comfort_No_Dragon_Food.zip) (пещерные драконы не смогут есть свою обугленную еду и будут получать отравление)
+- Отключение всех дебафов драконов и навыков, связанных с этим, из модпака Comfort Edition - [Comfort_No_Penalties.zip](https://github.com/user-attachments/files/19655642/Comfort_No_Penalties.zip)
+- Пример из уровня 1 с изменёнными статами типа тела - [Level_1.zip](https://github.com/user-attachments/files/19152418/Level_1.zip)
+- Пример из уровня 2 с языковым файлом  - [en_us.json (скачать)](https://github.com/user-attachments/files/19170510/en_us.json)
+- Пример из уровня 3 с копией пещерного дракона - 
+[test_cave_dragon.zip (скачать)](https://github.com/user-attachments/files/19170573/test_cave_dragon.zip)
+
 ***
 
 <p align="center">
@@ -375,3 +383,7 @@
 # ● Level 4 - WIP Написание собственного кода и использование дата-гена
 
 ■ Я лично сюда не лезу и если вы не знаете Java на все 5+, то оно вам не надо. Также и гайдов подробный не будет. Вы просто можете посмотреть наш гитхаб и повторить то что написано в коде напрямую. Там огромное количество комментариев, пояснений и в целом контента для шарящих.
+
+
+
+- 
