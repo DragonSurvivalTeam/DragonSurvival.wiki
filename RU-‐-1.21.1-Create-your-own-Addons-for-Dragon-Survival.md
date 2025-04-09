@@ -5,6 +5,8 @@
 - Пример из уровня 2 с языковым файлом  - [en_us.json (скачать)](https://github.com/user-attachments/files/19170510/en_us.json)
 - Пример из уровня 3 с копией пещерного дракона - 
 [test_cave_dragon.zip (скачать)](https://github.com/user-attachments/files/19170573/test_cave_dragon.zip)
+- Аддон-пример с грифоном - https://legacy.curseforge.com/minecraft/mc-mods/dragon-survival-griffin-addon
+- Сайт-генератор - https://dragonsurvivalteam.github.io/partners/
 
 ***
 
