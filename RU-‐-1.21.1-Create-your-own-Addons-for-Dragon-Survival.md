@@ -1,7 +1,7 @@
 # ● Примеры и полезные ссылки
 - Пример - Отключение кастомной системы еды драконов из модпака Comfort Edition - [Comfort_No_Dragon_Food.zip](https://github.com/user-attachments/files/19655560/Comfort_No_Dragon_Food.zip) (пещерные драконы не смогут есть свою обугленную еду и будут получать отравление)
 - Пример - Отключение всех дебафов драконов и навыков, связанных с этим, из модпака Comfort Edition - [Comfort_No_Penalties.zip](https://github.com/user-attachments/files/19655642/Comfort_No_Penalties.zip)
-- Пример - Удаление разрушительной силы для древней стадии роста - [No_crushing_for_ancient.zip](https://github.com/user-attachments/files/21210174/No_crushing_for_ancient.zip)
+- Пример - Удаление разрушительной силы для древней стадии роста - [No_crushing_for_ancient.zip](https://github.com/user-attachments/files/21210200/No_crushing_for_ancient.zip)
 - Пример - Отключение крыльев на старте, чтобы игроку нужно было посетить The End и найти там предмет Wing Grant - [Hardcore_No_Wings.zip](https://github.com/user-attachments/files/19677563/Hardcore_No_Wings.zip)
 - Пример из уровня 1 с изменёнными статами типа тела - [Level_1.zip](https://github.com/user-attachments/files/19152418/Level_1.zip)
 - Пример из уровня 2 с языковым файлом  - [en_us.json (скачать)](https://github.com/user-attachments/files/19170510/en_us.json)
