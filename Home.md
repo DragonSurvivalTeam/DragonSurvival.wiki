@@ -18,12 +18,12 @@
 | --- | --- | --- |
 | 1.14 and older | Not planned. | - |
 | [1.15.х](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.15.2) | VERY outdated. Do not play this. | Forge |
-| [1.16.х](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.16.5) | Fully playable. Not supported. Compared to newer versions, is outdated. | Forge |
+| [1.16.х](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.16.5) | Fully playable. Not supported. | Forge |
 | 1.17.х| Not planned. | - |
 | [1.18.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.18.2) | Fully playable. Minimum support. | Forge |
-| [1.19.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.19.2) | Stable and playable. | Forge |
-| [1.20.1](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.20.1) | Playable, but you'll get tired of the Neoforge/Forge drama when making a modpack. | NeoForge |
-| [1.21.1](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files/all?page=1&pageSize=20&version=1.21.1) | **RECOMMENDED**. With many new content. | NeoForge |
+| [1.19.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.19.2) | Fully playable. Minimum support. | Forge |
+| [1.20.1](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.20.1) | Playable, but not recommended. Minimum support. | NeoForge |
+| [1.21.1](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files/all?page=1&pageSize=20&version=1.21.1) | **RECOMMENDED**. Radically different from older versions. Lots of new content. Supported. | NeoForge |
 
 * **[Forge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival?__cf_chl_tk=odXUvsVrxH16D4.05UYvzBG8fNLRiZpYfg81xnrxNhA-1673416710-0-gaNycGzND-U)** - version we use before 1.20.1.
 * **Neoforge** - all versions after 1.20 use this modloader. There will be **NO backport to Forge**. This modloader is dead for new versions.
