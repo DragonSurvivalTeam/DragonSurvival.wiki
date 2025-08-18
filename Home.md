@@ -167,7 +167,7 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 - Polish - Blu'
 - Brazilian Portuguese - The DarkestFenix
 - Hebrew - yuvalyly
-- Ukrainian - GridExpert/ Veo
+- Ukrainian - GridExpert/ Veo / Nikolas
 - Korean - Loa
 
 ***
