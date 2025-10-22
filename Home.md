@@ -262,7 +262,9 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 * Please stop asking about Aternos and other hosts!!! I have nothing against them having my mod, but they are asking for permission to distribute the mod to all sites, not just their own. I don't want to do that! Ask them questions, not me! * _angry noises_ *
 
 ■ **"Why isn't the mod on [...] site/launcher/host?"**
-* The author publishes his mod ONLY on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival). I also allowed our Chinese colleagues to [upload](https://www.mcmod.cn/class/3838.html) the mod to their site because they don't have access to CF. If you find our mod anywhere else, know that it's a pirated version. We are not responsible for any viruses you find there and we get no benefit from uploading to any resources and will never do so. When you visit CurseForge, all authors get a small percentage of the advertising this site shows. It's not much at all (about 20$ per month), but either way it gives all of us a little more support and a chance to get noticed. Please don't use pirate sites. It only benefits the scammers.
+* I authorize the use Dragon Survival in modpacks via the **Curseforge API**. I don't care what kind of website it will be. I publish my mods on ONLY on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival) and I also allowed our Chinese colleagues to [upload](https://www.mcmod.cn/class/3838.html) the mod to their site because they don't have access to CF.
+
+* **NOTE:** The above does **not apply** to **re-uploads**! If you find our mods anywhere else, know that it's a pirated version. We are not responsible for any viruses you find there and we get no benefit from uploading to any resources and will never do so. When you visit CurseForge, all authors get a small percentage of the advertising this site shows. It's not much at all (about 20$ per month), but either way it gives all of us a little more support and a chance to get noticed. Please don't use pirate sites. It only benefits the scammers.
 
 ***
 
