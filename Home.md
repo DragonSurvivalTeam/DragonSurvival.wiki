@@ -1,6 +1,3 @@
-■ **Dragon Survival** - is global modification for Minecraft about playable dragons. It does not add new mounts in Minecraft, you become a dragon yourself! If you want to, of course. Other players can stay human if they want to. Dragon Survival is not as simple as it seems! Dragons have a huge number of big and small features that make gameplay for them unique! In our mod, you don't just change the player model, you get something more! This wiki will have general information about this mod, developers and content. This github wiki will be relevant primarily for **1.21.1**.
-
-■ **Important note:** What is written inside the game and in patchnotes takes precedence over what you find here. You can find the patch notes on Discord and in the version descriptions in CF.
 
 ***
 
@@ -10,36 +7,12 @@
 
 ***
 
-# ● Versions
+■ **Dragon Survival** - is [global modification](https://www.curseforge.com/minecraft/mc-mods/dragons-survival) for Minecraft about **playable dragons**. It does not add new mounts in Minecraft, you **become a dragon yourself**! If you want to, of course. Other players can stay human if they want to. For those who decide to become a creature, not only will the character model change, but the gameplay will also be significantly different. Most of the information will be available to you during the game through numerous **hints**, but if you still have questions, follow this wiki!
 
-■ The mod is currently available for these versions:
+> ■ This github wiki will be relevant primarily for **1.21.1**. > 
 
-| MC versions | Description | Modloader |
-| --- | --- | --- |
-| 1.14 and older | Not planned. | - |
-| [1.15.х](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.15.2) | VERY outdated. Do not play this. | Forge |
-| [1.16.х](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.16.5) | Fully playable. Not supported. | Forge |
-| 1.17.х| Not planned. | - |
-| [1.18.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.18.2) | Fully playable. Minimum support. | Forge |
-| [1.19.2](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.19.2) | Fully playable. Minimum support. | Forge |
-| [1.20.1](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files?version=1.20.1) | Playable, but not recommended. Minimum support. | NeoForge |
-| [1.21.1](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/files/all?page=1&pageSize=20&version=1.21.1) | **RECOMMENDED**. Radically different from older versions. Lots of new content. Supported. | NeoForge |
+> ■ Check the [patch notes](https://ptb.discord.com/channels/486465167572336641/834425775620882432) for the most up-to-date information or [github commits](https://github.com/DragonSurvivalTeam/DragonSurvival/commits/1.21.1/).
 
-* **[Forge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival?__cf_chl_tk=odXUvsVrxH16D4.05UYvzBG8fNLRiZpYfg81xnrxNhA-1673416710-0-gaNycGzND-U)** - version we use before 1.20.1.
-* **Neoforge** - all versions after 1.20 use this modloader. There will be **NO backport to Forge**. This modloader is dead for new versions.
-* **Fabric** - No. I don't like the division of the community into a huge number of modloaders, so I'd rather stay on Forge/Neoforge.
-
-■ **Warning to users:** Asking for porting to any version is really annoying.
-
-■ The main modification language supported by the developers: **English** and **Russian**. The other translations are done by fans and may be not complete.
-
-***
-
-<p align="center">
-  <img src="https://github.com/DragonSurvivalTeam/DragonSurvival/assets/43911230/ccefcdc2-cf90-4de4-b4ae-22853ce3df05" />
-</p>
-
-***
 # ● Important articles
 
 * [Installation, Configure, Update](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update) - This is the very first and most important thing you **should** read! This will solve a lot of your installation problems. Do not neglect this article under any circumstances. 
@@ -75,57 +48,7 @@
 
 * [Boosty](https://boosty.to/black_aures) - old Patreon alternative for monthly support, donations. Unused now.
 
-***
 
-<p align="center">
-  <img src="https://github.com/BlackAures1/image_lib/blob/main/wiki_main/2023-06-04_08.28.49.png?raw=true?width=1257&height=676" />
-</p>
-
-***
-
-# ● Other content
-## ● - Modpacks
-
-■ **Play as Dragon** is a series of my modpacks, where the Dragon Survival mod plays a major role! All of these modpacks were made with a lot of love and are not just a set of randomly added mods. It took me months of daily work for each!
-
-| Official Modpacks | Version | Status | Description | 
-| ------------- | ------------- | ------------- | ------------- |
-| [Play as Dragon](https://www.curseforge.com/minecraft/modpacks/play-as-dragon) | 1.18.2 | Fully playable. Not supported. | One of the first modpacks, not balanced perfectly, but many people like it. The main goal is be a dragon and explore the harsh world. Your wings will not save you from many arrows and every cave can become your grave. Only the strongest and most agile dragons can survive in this world. The modpack is not hardcore if you think outside the box and allocate your dragon's strength properly. Only true dragons can pass this way. If you are human, you don't belong here.|
-| [Play as Dragon Gothic Edition](https://www.curseforge.com/minecraft/modpacks/play-as-dragon-gothic-edition) | 1.19.2 | Fully playable. | A much more complex modpack for those who want to test themselves. I personally don't consider this modpack hardcore, but considering the number of complaints apparently it is a hardcore modpack. It combines the creativity of Minecraft with the sternness of Gothic. You will be greeted by a variety of cruel animals on surface, and undeads will be lurking underground. Get ready for an interesting and long adventure! No wings at start :) |
-| [Play as Dragon Comfort Edition](https://www.curseforge.com/minecraft/modpacks/play-as-dragon-comfort-edition) | 1.19.2, 1.21.1 | Fully playable. Supported. | A simplified modpack for all ages. Is a very light modpack for those who do not like hardcore, read quests and experience difficulties in survival. A good basis for playing in survival mode without unexpected encounters with monsters at night. Dragons also have all debuffs disabled.|
-
-■ You DO NOT have to play the official modpacks to enjoy **Dragon Survival**! You are not restricted from creating your own modpacks! Especially if you don't like my modpacks. Don't torture yourself playing modpacks you don't like. Modpacks and mods are unrelated projects that have different customizations and moods. Take this into account when you play or ask for something.
-
-■ Other unofficial modpacks can be found [here](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/relations/dependents) and [here](https://www.modpackindex.com/modpack/finder?version=1-21-1&included_mods=23692).
-
-## ● - Servers
-■ Sometimes I have my own official servers, but since it takes a HUGE amount of time, I don't always do it. Check [Discord](http://discord.gg/8SsB8ar) for an official server or participate in other users' servers. You can leave an advert for your server as long as it fits the rules. Read here: **[#✎minecraft_servers](https://ptb.discord.com/channels/486465167572336641/921100297282158602)** 
-
-## ● - Addons
-
-■ Addons = add-ons to the Java Minecraft mods. Not to be confused with Bedrock addons (=mods)!
-
-- 1.16.5 / 1.18.2 - The Dragon Says - Simple small mod to allow players to play Ender Dragon roar, Cat Purr, Cat Hiss and Wolf Growl on demand by using a keybind" (c) Claycorp - [curseforge](https://www.curseforge.com/minecraft/mc-mods/the-dragon-says)
-- 1.16.5 - Food compatibility - "If you play a large modpack and need to quickly add food to your dragon's diet, this addon will help you quickly create the right text to add to the config file" (c) Claycorp - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f834425775620882432%252f882203507007029288)
-- 1.16.5 - Mohist servers - "fixes the problem for Mohist core that interferes with wings issue in End" (c) Contra - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f834425775620882432%252f853907150375616553)
-- 1.16.5 - Datapack for roar and purr (c) Rhaeloth - [discord](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fptb.discord.com%252fchannels%252f486465167572336641%252f727053551641034853%252f888431700156227644)
-- 1.19.2 - Dragon Survival Compatibility (c) SiverDX - [Curseforge](https://www.curseforge.com/minecraft/mc-mods/dragon-survival-compatibility)
-- 1.19.2/1.20 - Additional Dragons (c) Psither - [Curseforge](https://www.curseforge.com/minecraft/mc-mods/additional-dragons)
-- More in [discord chat](https://ptb.discord.com/channels/486465167572336641/959763675055546378)
-
-## ● - Resource Packs
-- NoCube's Dragons Survival Resource Pack (c) NoCube - [curseforge](https://www.curseforge.com/minecraft/texture-packs/nocubes-dragons-survival-resource-pack)
-- Emissive Dragon Survival (с) xxanvici - [curseforge](https://www.curseforge.com/minecraft/texture-packs/emissive-dragon-survival)
-- Dark gui for DS (c) Black Aures - [curseforge](https://www.curseforge.com/minecraft/texture-packs/dragon-dark-gui)
-- Draconized Armor (c) NoCube - https://www.curseforge.com/minecraft/texture-packs/draconized-armor
-
-***
-
-<p align="center">
-  <img src="https://github.com/BlackAures1/image_lib/blob/main/wiki_main/dragon_armor_demo.png?raw=true?width=1440&height=552" />
-</p>
-
-***
 # ● About Dragon Survival
 
 _■ I've always liked dragons and this wonderful game, but I've been playing alone and without modifications my whole life, until I accidentally came across this cultural phenomenon in 2020. I was fascinated by the amount of player-created content. There were so many mods created by them, many of which had to do with dragons. You could tame them, breed them, ride them, kill them, but in none of them could you BE a dragon. This really upset me. Being an artist very far from programming, modding and the minecraft community, I decided to take a risk and create my own mod. I had absolutely no knowledge or friends in this field. The only thing I had was a dream and the support of a community of dragon lovers. We have our own unique atmosphere here, which is unlike most other mods. It's been years, but I'm still actively working on the mod and I really like what we've got. I found a lot of good people along the way who helped make the mod much better than it was._
@@ -134,7 +57,7 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 
 ■ The owner and main developer is **BlackAures**. I have a lot of people helping me on my difficult path, their list is below. We are all adults and do modding in our free time. Sometimes updates are pouring out of the horn of plenty, and sometimes there can be a lull for a few months. In addition to the Dragon Survival mod, I also develop Play as Dragon modpacks. Please do not confuse these two projects. They are in no way related and you are not obliged to play Dragon Survival only on these modpacks. Sometimes I participate in [other projects](https://www.curseforge.com/members/blackauresart/projects), mostly with Nocube or making small texture packs.
 
-■ My main job is drawing dragons. I am an artist and have little to do with programming. When I first started making mods, I decided it was best to focus on what I do best - making models, textures and animations, as well as just managing the project. Communicating with users, writing wikis, making additional content and so on. Because of this, I had to spend a huge amount of money to pay programmers. I won't tell you exactly how much, but it was at least **,000**. Not including my own work. It's probably a lot more than that now, but at some point I just stopped keeping track of money. I also still try to offer financial incentives to those who write code for free and on their own initiative. For this I use the money that mod fans send to Patreon.
+■ My main job is drawing dragons. I am an artist and have little to do with programming. When I first started making mods, I decided it was best to focus on what I do best - making models, textures and animations, as well as just managing the project. Communicating with users, writing wikis, making additional content and so on. Over the years, I have spent a **huge** amount of money paying programmers to implement my idea, but at the moment most of them are simply volunteers and fans of the project. If you would also like to participate in the development, send your pull requests to GitHub or write to us on Discord.
 
 ■ **Owner and Art Lead**:
 - Black Aures
@@ -163,7 +86,7 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 - French - Shaenarys/ mol resa (Sundra)/ Zalec
 - Spanish - Aist_the_dragon_corruptor
 - Russian - Black Aures
-- English - Black Aures/ Contra
+- English - Black Aures/Many other people
 - Polish - Blu'
 - Brazilian Portuguese - The DarkestFenix
 - Hebrew - yuvalyly
@@ -180,11 +103,11 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 
 # ● FAQ
 
-■ **"Migration to version [...]?"**
+■ **"Migration/Backport to version [...]?"**
 
-* No porting. No. Stop asking. That's the worst question you can ask.
+* No porting. No. Stop asking. That's the worst question you can ask. Everything that is currently available in Dragon Survival is only possible thanks to the tools included in these versions. Even if we wanted to (BUT WE DON'T), it would be technically difficult.
 
-■ **"Where are the mobile versions?"**
+■ **"Where are the mobile versions/Bedrock?"**
 
 * It don't interest the author and are never planned. On very powerful devices you can try to run mobile Minecraft java with Forge, but it will be very unstable and we advise against it.
 
@@ -198,51 +121,47 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 
 ■ **"What are you NOT planning to add?"**
 
-* We have no plans to: make dragons like background monsters, free transformation from dragon to human, many weapons, etc. I have a huge number of reasons not to do this. You can change a lot of things in the configs.
+* We have no plans to: make dragons like background monsters, free transformation from dragon to human, many weapons, etc. I have a huge number of reasons not to do this. You can change a lot of things in the configs or create datapack for this.
 
 ■ **"I have lots of ideas!"**
-* The author has her own plan to work on a mod for a couple of years to come, and if your proposal is not fueled by own desire to work, with a high probability of this idea will not be implemented. I read all of your suggestions, but I very rarely respond to them. Even better if you implement your own ideas yourself, rather than shifting the work to others.
+* I am delighted that you have many ideas for adding new content to my mod, but I have neither the energy nor the desire to pursue this. Version 1.21.1 features an impressive **data pack system** for creating new species, and there is also **[Mcreator](https://mcreator.net)** for those who are not proficient in coding — please utilize these tools to implement your ideas, rather than relying on me.
 
 ■ **"Can other players continue to play as humans, or do they have to be dragons?"**
-* No, by default each player can choose whether or not they want to be a dragon at the start of the game. 
+* This mod does **not** require everyone to be a dragon. You can always choose to remain human in the start selection window.
 
 ■ **"Does the mod have compatibility with X mod?"**
-* There is a very [small list of mods](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-incompatibility) that DS has a problem with. We never make incompatibility on purpose, on the contrary I am always happy for my mod to work with any other mods. Most of the food and recipes have automatic compatibility, which I prescribed myself. If any food does not work, write to me in discord with the full `id` of the item.
+* There is a very [small list of mods](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-incompatibility) that DS has a problem with. Otherwise, check for any incompatibilities yourself, it's not difficult. We never make incompatibility on purpose, on the contrary I am always happy for my mod to work with any other mods. Most of the food and recipes have automatic compatibility, which I prescribed myself. If any food does not work, write to me in discord with the full `id` of the item.
 
-■ **"Where is firebreath and other magic?"**
+■ **"How to use magic?"**
 * Update to the actual version of the mod or read about [how to use magic](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/4.-Dragon-Magic).
 
 ■ **"How do I set up a mod? Where are settings?"**
-* Most mods has a special file in which there are settings. How to remove the first-person model, how to make a dragon bigger, how to increase the chance of dust, return the player's nicknames, and so on? Just use a search inside the folder. More info here - [Start and Setting](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update).
+* Most mods has a special file in which there are settings. How to remove the first-person model, how to make a dragon bigger, how to increase the chance of dust, return the player's nicknames, and so on? More info here - [Start and Setting](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update).
 
 ■ **"Why not make the dragon model bigger?"**
-* I think that all big models in Minecraft look awful and unnatural. The whole gameplay is designed for the player to be 2 blocks tall and anything bigger than that breaks the game. The idea of having a huge model is fun until you try to survive with it yourself. Trust me, you won't like the results. But if you don't believe me, just use the [configs](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-configuration)! Big dragons have their own interesting features and bonuses in the configs.
+* I think that all big models in Minecraft look awful and unnatural. The whole gameplay is designed for the player to be 2 blocks tall and anything bigger than that breaks the game. On version 1.21.1, there is an opportunity to become a huge dragon, but this is just a **fun mode**.
 
 ■ **"I've found a bug and I'm ready to thoroughly describe it."**
-* We would appreciate you to send logs, crash files and error descriptions to [issues](https://github.com/DragonSurvivalTeam/DragonSurvival/issues). Please do not forget to specify the version of the mod when this error occurs, single player or multiplayer, what version of forge and geckolib you have. Ideally, if you attach the file from the "crash" or "log" folder in .minecraft.
+* [Read this](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#--mod-doesnt-work).
 
-■ **"Do you have your own game server to play with other dragons?"**
+■ **"Any MC servers?"**
 * You can find many servers with DS in Discord [here](https://ptb.discord.com/channels/486465167572336641/921100297282158602).
 
 ■ **"Are there any good modpacks?"**
 * Use [official search on CF](https://www.curseforge.com/minecraft/mc-mods/dragons-survival/relations/dependents) or [special site](https://www.modpackindex.com/modpack/finder?included_mods=23692). Play as Dragon is my own modpack series with Dragon Survival. 
 
 ■ **"Why don't you add the ability to turn from dragon to human all the time without losing progress?"**
-* The answer is simple: DS is a **mod about being a dragon, not a human!** If you don't like it, use configs - `saveGrowthStage` and `saveAllAbilities`. But how can you call yourself a dragon after that?
-
-■ **"Why are there so few dragon? Where are wyverns, serpents, hydras?"**
-
-* Lost somewhere. Maybe on new versions?
+* DS is a **mod about being a dragon, not a human.** If you don't like it, use configs - `saveGrowthStage` and `saveAllAbilities` or use Dragon Soul what you can find in The End Structures.
 
 ■ **"New dragon species?"**
 
-* The mod is planned strictly for 3 species and it was never planned to expand. BUT. We've worked hard to make it possible for you to add new species yourself. So just take it into your own hands.
+* The official mod has no plans to expand the number of dragon species. If you want more species, [create them yourself](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/RU-%E2%80%90-1.21.1-Create-your-own-Addons-for-Dragon-Survival) on 1.21.1 or install [addons](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#---addons).
 
 ■ **"I don't like the textures/models/animations"**
 * Create your own resource pack. [Instructions](https://www.google.ru/search?q=how+to+make+texture+packs+for+minecraft).
 
 ■ **"I want to create my own skin. Where can I download a model for skins and does it cost any money?"**
-* Uploading your skins to our library is completely free, as long as you create the texture yourself rather than asking the mod author to draw it for you. The library currently contains approximately 2000+ skins that players have made themselves. Be sure to read all the [articles](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization#-skins) about creating skins so you can speed up your work and avoid making common mistakes. If you don't want to draw the skin yourself, you can order the skin for a $100. Better email me before you pay!
+* Uploading your skins to our library is completely free, as long as you create the texture yourself rather than asking the mod author to draw it for you. The library currently contains approximately 2000+ skins that players have made themselves. Be sure to read all the [articles](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/3.-Customization#-skins) about creating skins so you can speed up your work and avoid making common mistakes. If you don't want to draw the skin yourself, you can order the skin for a 100 euro. 
 
 ■ **"Will the magical predators return?"**
 * Alas, I will most likely cancel this content.
@@ -251,7 +170,7 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 * Originally the name of the mod was called "Dragons Survival", but over time we realized that it is difficult to use a name that contains 's . At a vote in discord it was decided to rename the mod to "Dragon Survival", but many things can no longer be renamed, so you can meet different variants of spelling. In general, both options are correct. Play as dragon is the name of a MODPACK, not a MOD. Please do not confuse these two different projects. Because when you ask your DS question and call it Play As Dragon, you're almost guaranteed to get the wrong answer, as DS settings are often very different in modpack and clean version.
 
 ■ **"How do I look for information about mods?"**
-* First of all, check carefully what you can't find inside the game. There's a good chance it was right under your nose. There is nothing wrong if you ask about it, but it is better to look for the information yourself. No matter what exactly you're looking for or what mod it's related to, it's best to resort to this search tactic before asking for something:
+* First of all, check carefully inside the game. There is nothing wrong if you ask about it, but it is better to look for the information yourself. No matter what exactly you're looking for or what mod it's related to, it's best to resort to this search tactic before asking for something:
 
 1. Open the page mods on Curseforge (this is the only place where 80% of the authors put their mods and all the information);
 1. Search there for a link to any Wiki or discord server. Most of the larger mods have their own wikipedia, while the smaller ones describe everything completely on their own CF page;
@@ -262,7 +181,7 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 * Please stop asking about Aternos and other hosts!!! I have nothing against them having my mod, but they are asking for permission to distribute the mod to all sites, not just their own. I don't want to do that! Ask them questions, not me! * _angry noises_ *
 
 ■ **"Why isn't the mod on [...] site/launcher/host?"**
-* I authorize the use Dragon Survival in modpacks via the **Curseforge API**. I don't care what kind of website it will be. I publish my mods on ONLY on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival) and I also allowed our Chinese colleagues to [upload](https://www.mcmod.cn/class/3838.html) the mod to their site because they don't have access to CF.
+* I authorize the use Dragon Survival in modpacks via the **Curseforge API**. I don't care what kind of website it will be. I publish my mods ONLY on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dragons-survival) and I also allowed our Chinese colleagues to [upload](https://www.mcmod.cn/class/3838.html) the mod to their site because they don't have access to CF.
 
 * **NOTE:** The above does **not apply** to **re-uploads**! If you find our mods anywhere else, know that it's a pirated version. We are not responsible for any viruses you find there and we get no benefit from uploading to any resources and will never do so. When you visit CurseForge, all authors get a small percentage of the advertising this site shows. It's not much at all (about 20$ per month), but either way it gives all of us a little more support and a chance to get noticed. Please don't use pirate sites. It only benefits the scammers.
 
@@ -274,7 +193,7 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 * Yes, this mod is based on my [lore](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/4.-Dragon-Species), which was created a long time ago and is gradually being finalized. If you don't like something uses the [configs](https://github.com/DragonSurvivalTeam/DragonSurvival/wiki/1.-Installation,-Configure,-Update#-configuration).
 
 ■ **"Is eating dragons from other mods (like EndDelight) cannibalism?"**
-* No, as they are completely different and dissimilar organisms. All dragons in the mod came from mixing an element with humans. Eating other Dragon Survival dragons and humans would be considered cannibalism.
+* No, as they are completely different and dissimilar organisms. All dragons in the mod came from mixing an Element with Humans. Eating other Dragon Survival dragons and humans would be considered cannibalism.
 
 ***
 
