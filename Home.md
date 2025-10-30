@@ -59,6 +59,8 @@ _■ I've always liked dragons and this wonderful game, but I've been playing al
 
 ■ My main job is drawing dragons. I am an artist and have little to do with programming. When I first started making mods, I decided it was best to focus on what I do best - making models, textures and animations, as well as just managing the project. Communicating with users, writing wikis, making additional content and so on. Over the years, I have spent a **huge** amount of money paying programmers to implement my idea, but at the moment most of them are simply volunteers and fans of the project. If you would also like to participate in the development, send your pull requests to GitHub or write to us on Discord.
 
+***
+
 ■ **Owner and Art Lead**:
 - Black Aures
 
