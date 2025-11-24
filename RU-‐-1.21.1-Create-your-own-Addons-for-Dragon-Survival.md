@@ -1,4 +1,11 @@
-# ● Примеры и полезные ссылки
+
+***
+
+❗❗❗ ■ This article is written in Russian. Please **use a translator** if you need another language. 
+
+***
+
+# ● Примеры
 - Пример для [Open Loader](https://www.curseforge.com/minecraft/mc-mods/open-loader)- Отключение кастомной системы еды драконов из модпака Comfort Edition - [Comfort_No_Dragon_Food.zip](https://github.com/user-attachments/files/19655560/Comfort_No_Dragon_Food.zip) (пещерные драконы не смогут есть свою обугленную еду и будут получать отравление)
 - Пример для Open Loader - Отключение всех дебафов драконов и навыков, связанных с этим, из модпака Comfort Edition - [Comfort_No_Penalties.zip](https://github.com/user-attachments/files/19655642/Comfort_No_Penalties.zip)
 - Пример для Open Loader - Удаление разрушительной силы для древней стадии роста - [No_crushing_for_ancient.zip](https://github.com/user-attachments/files/21210200/No_crushing_for_ancient.zip)
@@ -9,12 +16,14 @@
 [test_cave_dragon.zip (скачать)](https://github.com/user-attachments/files/19170573/test_cave_dragon.zip)
 - Аддон-пример с грифоном - https://curseforge.com/minecraft/mc-mods/dragon-survival-griffin-addon
 - Brain Stealer Dragon - https://www.curseforge.com/minecraft/mc-mods/brain-stealer-dragon-addon
-- Наш сайт для генерации jsons - https://dragonsurvivalteam.github.io/partners/
+
+# ● Полезные ссылки
+- Наш сайт для генерации базовых jsons - https://dragonsurvivalteam.github.io/partners/ (не всегда на 100% корректен)
 - Список кастомных predicates, которые нужно копировать в другие части генератора - https://dragonsurvivalteam.github.io/dragonsurvival/predicates/
-- Статья про создание датапаков в ваниле - 
-https://minecraft.wiki/w/Tutorial:Creating_a_data_pack
+- Статья про создание датапаков в ваниле - https://minecraft.wiki/w/Tutorial:Creating_a_data_pack
 - Список тегов Neoforge - https://github.com/neoforged/NeoForge/blob/1.21.x/src/main/java/net/neoforged/neoforge/common/Tags.java
 - Список и примеры дополнительных параметров для тегов в Neoforge - https://docs.neoforged.net/docs/resources/server/tags/#tag-file-format
+- Мод для удобной работы с датапаками - https://www.curseforge.com/minecraft/mc-mods/open-loader
 
 ***
 
