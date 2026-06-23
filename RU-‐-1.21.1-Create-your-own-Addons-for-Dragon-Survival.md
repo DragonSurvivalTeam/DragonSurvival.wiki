@@ -341,6 +341,24 @@
 
 ***
 
+■ Папки отвечающие за **регистрацию новых частей тела** для редактора:
+
+1. `openloader\packs\YOUR_ADDON\assets\YOUR_ADDON_LANG\lang\en_us.json` - в этой папке можно наименовать части тел - `"skin_part.dragonsurvival.night_striker.night_striker_teeth_1": "teeth_1"`
+
+1. `openloader\packs\YOUR_ADDON\assets\dragonsurvival\textures\dragon\custom\YOUR_BODY` - текстуры для вашего дракона
+
+1. `openloader\packs\YOUR_ADDON\assets\dragonsurvival\skin\parts` - добавление частей тела в редактор
+
+1. `openloader\packs\YOUR_ADDON\assets\dragonsurvival\skin\default_parts\YOUR_BODY` - регистрация того какие части тела дефолтные для каждого возраста
+
+***
+
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/1ed6f288-670d-45ee-9a51-2ccb6a7a9d07" />
+</p>
+
+***
+
 ■ **Домашняя работа** для закрепления:
 
 1. Отключить истощение очков опыта после того как мана закончилась. Оставьте пустым `"mana_handling": {}` для каждого вида дракона. [Результат](https://ptb.discord.com/channels/486465167572336641/959763675055546378/1346986161729703969).
