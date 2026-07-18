@@ -22,7 +22,7 @@
 - Наш сайт для генерации базовых jsons - https://dragonsurvivalteam.github.io/partners/ (не всегда на 100% корректен)
 - Список кастомных predicates, которые нужно копировать в другие части генератора - https://dragonsurvivalteam.github.io/dragonsurvival/predicates/
 - Статья про создание датапаков в ваниле - https://minecraft.wiki/w/Tutorial:Creating_a_data_pack
-- Список тегов Neoforge - https://github.com/neoforged/NeoForge/blob/1.21.x/src/main/java/net/neoforged/neoforge/common/Tags.java
+- Список тегов Neoforge - https://github.com/neoforged/NeoForge/blob/1.21.1/src/main/java/net/neoforged/neoforge/common/Tags.java
 - Список и примеры дополнительных параметров для тегов в Neoforge - https://docs.neoforged.net/docs/resources/server/tags/#tag-file-format
 - Мод для удобной работы с датапаками - https://www.curseforge.com/minecraft/mc-mods/open-loader
 
